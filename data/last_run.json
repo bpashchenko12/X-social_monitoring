@@ -1,35 +1,39 @@
 {
   "degraded": [
-    "27 posts are still pending translation (threshold 25)"
+    "29 posts are still pending translation (threshold 25)"
   ],
   "enrich": null,
   "errors": [],
   "exit_code": 3,
-  "finished_at": "2026-11-29T08:39:01Z",
+  "finished_at": "2026-11-29T16:32:47Z",
   "gates": {
     "errors": [],
     "warnings": []
   },
-  "last_success_at": "2026-11-29T08:39:01Z",
+  "last_success_at": "2026-11-29T16:32:47Z",
   "last_sweep_at": "2026-11-21T11:39:09Z",
-  "mode": "incremental",
+  "mode": "sweep",
   "notes": [
-    "LLM translation is switched off (llm.enabled=false): 46 post(s) wait for manual translation (enrich-export / enrich-import)"
+    "competitors and the industry feed were not scraped in this run (they are refreshed once a day, in the morning run)",
+    "1 query(ies) hit the 200-item cap (macro)",
+    "LLM translation is switched off (llm.enabled=false): 48 post(s) wait for manual translation (enrich-export / enrich-import)"
   ],
-  "pending_after": 46,
+  "pending_after": 48,
   "pending_industry": 19,
-  "scope": "all",
+  "scope": "xm",
   "scrape": {
     "budget_stopped": false,
-    "capped": [],
+    "capped": [
+      "macro"
+    ],
     "failed": [],
-    "items": 1123,
-    "ok": 42,
-    "requests": 42,
-    "spent_usd": 0.5897,
-    "window_days": 2
+    "items": 512,
+    "ok": 6,
+    "requests": 6,
+    "spent_usd": 0.1368,
+    "window_days": 7
   },
-  "started_at": "2026-11-29T08:30:05Z",
+  "started_at": "2026-11-29T16:30:05Z",
   "status": "degraded",
   "stores": {
     "exness": {
@@ -58,9 +62,9 @@
       "relevant": 27
     },
     "xm": {
-      "pending": 9,
-      "posts": 5425,
-      "relevant": 467
+      "pending": 11,
+      "posts": 5471,
+      "relevant": 469
     },
     "xs": {
       "pending": 5,

@@ -1,70 +1,71 @@
 {
-  "degraded": [],
+  "degraded": [
+    "27 posts are still pending translation (threshold 25)"
+  ],
   "enrich": null,
   "errors": [],
-  "exit_code": 0,
-  "finished_at": "2026-11-28T16:32:45Z",
+  "exit_code": 3,
+  "finished_at": "2026-11-29T08:39:01Z",
   "gates": {
     "errors": [],
     "warnings": []
   },
-  "last_success_at": "2026-11-28T16:32:45Z",
+  "last_success_at": "2026-11-29T08:39:01Z",
   "last_sweep_at": "2026-11-21T11:39:09Z",
   "mode": "incremental",
   "notes": [
-    "competitors and the industry feed were not scraped in this run (they are refreshed once a day, in the morning run)",
-    "LLM translation is switched off (llm.enabled=false): 29 post(s) wait for manual translation (enrich-export / enrich-import)"
+    "LLM translation is switched off (llm.enabled=false): 46 post(s) wait for manual translation (enrich-export / enrich-import)"
   ],
-  "pending_after": 29,
-  "pending_industry": 13,
-  "scope": "xm",
+  "pending_after": 46,
+  "pending_industry": 19,
+  "scope": "all",
   "scrape": {
     "budget_stopped": false,
     "capped": [],
     "failed": [],
-    "items": 282,
-    "ok": 6,
-    "requests": 6,
-    "spent_usd": 0.1024,
+    "items": 1123,
+    "ok": 42,
+    "requests": 42,
+    "spent_usd": 0.5897,
     "window_days": 2
   },
-  "started_at": "2026-11-28T16:30:06Z",
-  "status": "ok",
+  "started_at": "2026-11-29T08:30:05Z",
+  "status": "degraded",
   "stores": {
     "exness": {
-      "pending": 3,
-      "posts": 1546,
-      "relevant": 201
+      "pending": 9,
+      "posts": 1587,
+      "relevant": 207
     },
     "hfm": {
-      "pending": 1,
-      "posts": 2120,
-      "relevant": 140
+      "pending": 3,
+      "posts": 2149,
+      "relevant": 142
     },
     "industry": {
-      "pending": 13,
-      "posts": 1065,
-      "relevant": 370
+      "pending": 19,
+      "posts": 1074,
+      "relevant": 376
     },
     "titanfx": {
       "pending": 0,
-      "posts": 2826,
+      "posts": 2832,
       "relevant": 146
     },
     "vantage": {
       "pending": 1,
-      "posts": 5012,
+      "posts": 5172,
       "relevant": 27
     },
     "xm": {
-      "pending": 8,
-      "posts": 5352,
-      "relevant": 466
+      "pending": 9,
+      "posts": 5425,
+      "relevant": 467
     },
     "xs": {
-      "pending": 3,
-      "posts": 4404,
-      "relevant": 69
+      "pending": 5,
+      "posts": 4528,
+      "relevant": 71
     }
   }
 }

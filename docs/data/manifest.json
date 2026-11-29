@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T16:32:44Z",
-  "latest_post_at": "2026-11-28T16:10:05Z",
-  "pending_enrichment": 8,
+  "generated_at": "2026-11-29T08:38:59Z",
+  "latest_post_at": "2026-11-29T08:21:59Z",
+  "pending_enrichment": 9,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -30,7 +30,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 466
+      "posts": 467
     },
     {
       "id": "campaigns",
@@ -193,10 +193,10 @@
     },
     {
       "file": "weeks/2026-W48.json",
-      "max_date": "2026-11-28T16:10:05Z",
+      "max_date": "2026-11-29T08:21:59Z",
       "min_date": "2026-11-22T15:12:15Z",
-      "posts": 960,
-      "relevant_posts": 43,
+      "posts": 1033,
+      "relevant_posts": 44,
       "week": "2026-W48"
     }
   ]

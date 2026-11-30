@@ -5512,11 +5512,11 @@
       "account_handle": "flove_fxtrader",
       "account_name": "えふらぶ@FXトレーダー",
       "bookmarks": 3,
-      "content_en": null,
+      "content_en": "My Vantage account-opening bonus somehow vanished in 2 minutes, so I asked support, and apparently I can't use any promotions at all. I haven't even deposited or done anything, and I'm penalized from the start, which is nuts lol\n\nThey can't disclose the reason, but if I had to guess, maybe I've been blacklisted because of my \"Flove Gold Gap Up Trading\" record: 1 account ban, swap-free removed at 2 firms and a warning at 1...\n\nBy the way, I opened the Vantage account intending to provide copy-trading signals as a replacement for HFM, but with this bad start I'm not sure what to do. If it were only that I can't use bonuses it would be fine, but I want to carefully judge whether I'll actually be able to withdraw.",
       "content_original": "Vantageの口座開設ボーナスがなぜか2分で消滅したのでサポートへ質問したところ、どうやら私は全てのプロモーションを利用できないとのことです。まだ入金すらしてないし、何もしてない状態で最初からペナルティー課されてるとかやばいですよねw\n\n理由は開示できないとのことですが、強いて言えば「Flove Gold Gap Up Trading」の取引で1社垢バン・2社スワップフリー解除・1社警告の実績でブラックリスト入りでもしてるのかもしれませんね・・・\n\nちなみに、VantageではHFMに代わるコピトレのシグナル提供をする想定でひとまず口座作ったのですが、出鼻挫かれたのでどうしようかってところです。ボーナスが使えないだけならまだいいのですが、肝心の出金がちゃんとできそうなのかは慎重に見極めたいですね・・・",
       "created_at": "2026-11-27T21:02:00Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-11-30T14:47:20Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-11-28T08:33:00Z",
       "id": "2126421303100121530",
@@ -5531,7 +5531,7 @@
       "relevant": true,
       "replies": 1,
       "retweets": 3,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {
         "account_types": [
           "口座"
@@ -5777,11 +5777,11 @@
       "account_handle": "manbou_sousai",
       "account_name": "まんぼう総裁(2代目)",
       "bookmarks": 8,
-      "content_en": null,
+      "content_en": "Now let me explain FX pro\n\nhttps://t.co/wluvKtHPew\n\nFirst, FX pro is on top of a mountain in Cyprus 🇨🇾 (I went to see it up close in 2023)\n\nAccording to Finance Magnates data it ranks around 15th in the world\n\nFar higher class than D prime or HFM\n\nFX pro is popular in regions such as Southeast Asia and South Africa https://t.co/n0f9XLPmbR",
       "content_original": "それではFX proを解説します\n\nhttps://t.co/wluvKtHPew\n\nまずFX proはキプロス🇨🇾の山の上にあります(2023年に目の前まで見に行きました)\n\nFinance Magnatesのデータ上では世界ランキング15位ぐらいです\n\nD primeやHFMよりも遥かに格上です\n\nFX proが人気な地域は東南アジアと南アフリカなどです https://t.co/n0f9XLPmbR",
       "created_at": "2026-11-28T04:35:32Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-11-30T14:47:20Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-11-29T08:32:11Z",
       "id": "2126535440752894459",
@@ -5796,7 +5796,7 @@
       "relevant": true,
       "replies": 1,
       "retweets": 0,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {
         "account_types": [
           "Pro"
@@ -6155,11 +6155,11 @@
       "account_handle": "FxBoTraderK",
       "account_name": "FX投機家@オフロードライダー",
       "bookmarks": 2,
-      "content_en": null,
+      "content_en": "I teach FX scalping. It's been 6 years, and even though it's an expensive school, students still keep coming. Someone applied yesterday.\nI ask school students about their FX experience, lifetime P&L and brokers used. One person with 8 years of FX experience lost 8 million yen and trades with overseas brokers. Another with 15 years of experience lost 50 million yen and also trades with overseas brokers.\nI don't think people deposit large sums overseas, but the style is depositing 300,000 yen and getting zero-cut, then 200,000 yen and zero-cut, then 300,000 yen and zero-cut, repeated, losing a total of 8 million yen over 8 years. There are ways to win consistently overseas, but you must hold down leverage and enforce strict money management.\nI scalped at an overseas broker called HFM and got about 20% a month. I strictly set stop-losses at 3% of capital. That's 30,000 yen on 1 million yen of margin\n\nResults of scalping at HFM | FX speculator @ off-road rider @ full-time corporate trader 15 years @FxBoTraderK https://t.co/hHVM3Xk8xI",
       "content_original": "FXのスキャルピングを教えている。もう6年にもなるが、いまだに高額スクールなのに生徒は集まる。昨日応募があった。\nスクールの生徒さんにFX歴や生涯収支、使っている業者を聞いている。FX歴8年で800万円まけて、海外業者をやっている人。FX歴15年で5000万円まけて、海外業者をやっている人がいる。\n海外に大金を入金しないと思うが、30万円いれてゼロカット、また20万円いれてゼロカット、30万円いれてゼロカットを繰り返し、8年で合計800万円まけているスタイル。海外で安定して勝つ方法はあるが、レバレッジを押させて資金管理を徹底する事。\n私は、HFMという海外業者でスキャルピングをして、月利20％くらいの結果を出した。損切りは、資金の3％に徹底。100万円の証拠金に対して3万円です\n\nHFMでスキャルピングした結果｜FX投機家@オフロードライダー@法人専業15年 @FxBoTraderK https://t.co/hHVM3Xk8xI",
       "created_at": "2026-11-28T22:02:52Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-11-30T14:47:20Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-11-29T08:32:11Z",
       "id": "2126799010858205263",
@@ -6174,7 +6174,7 @@
       "relevant": true,
       "replies": 0,
       "retweets": 0,
-      "sentiment": null,
+      "sentiment": "Positive",
       "topic_hits": {
         "deposit_withdrawal": [
           "入金"

@@ -284,11 +284,11 @@
       "account_handle": "hidefxgold03",
       "account_name": "Hide fx",
       "bookmarks": 1,
-      "content_en": null,
+      "content_en": "Gold went above 3,635.51. On the next pullback, can the 4-hour bar finish above it?\n\nAs of 06:58 on November 30, XS's MT5 (XAUUSDs) is at 3,654.32. On the 4-hour chart the price is above the SMA50. Meanwhile, the SMA20 is 3,579.48, still below the SMA50. I read the position of the bars currently visible separately from the alignment of the moving averages that smooth past price action.\n\n[If bars finish above]\nEven if the 1-hour chart pulls back to around 3,635.51, if it leaves a wick and returns upward and the 4-hour close also stays above, next I watch the daily high of 3,685.29. Beyond it is 3,689.71, shown as this week's high. When it reaches the high, I also record where the candle body stays after touching with a wick.\n\n[If it goes back down]\nIf the 4-hour bar ends below 3,635.51 and the next rebound also stops below it, I review from the previous day's high of 3,607.08 down to the SMA20 at 3,579.48. The previous day's high is the level where the rise stopped on the previous trading day. If the decline doesn't stop there either, I check how much of the gain it gave back, from the daily open of 3,568.26 to today's low of 3,557.69.\n\nIn my verification, I record separately the bar that crossed the line and the bar that returned to the line afterward. A lower wick on the 1-hour chart is a trigger for observation. Once the 4-hour bar is confirmed, I add which side of the line its close was on. If I update my judgment on an intermediate bar, it becomes hard to tell later what I based my change of view on. Moving average values change as bars progress, so I draw the levels at the time of checking on the image.\n\nTrade at your own discretion. I share these waiting-approach verification notes in the open chat \"Hide Gold FX Research Group\" in my profile.",
       "content_original": "3,635.51を上回ったゴールド。次に押したとき、4時間足はその上で終われる？\n\n11月30日06:58時点、XSのMT5（XAUUSDs）は3,654.32。4時間足では価格がSMA50の上にあります。一方、SMA20は3,579.48で、まだSMA50の下。いま見えている足の位置と、過去の値動きをならした移動平均の並びを、僕は分けて読みます。\n\n【上で足が終わるなら】\n1時間足で3,635.51付近まで押しても、ヒゲを残して上に戻り、4時間足の終値も上に残るなら、次に見るのは日足高値の3,685.29です。そこを越えた先には、今週高値として表示されている3,689.71があります。高値に届いた場面では、ヒゲで触れたあとに足の実体がどこに残るかまで記録します。\n\n【下に戻るなら】\n4時間足が3,635.51の下で終わり、次の戻りもその下で止まるなら、前日高値3,607.08からSMA20の3,579.48までを見直します。前日高値は前の取引日に上昇が止まった水準。そこでも下げが止まらなければ、日足始値3,568.26から今日の安値3,557.69まで、上げ幅をどこまで返したかを確認します。\n\n僕の検証では、線をまたいだ足と、そのあと線に戻った足を別々に残します。1時間足で下ヒゲが出たところは観察のきっかけ。4時間足が確定したら、その終値が線のどちら側にあったかを追記します。途中の足で判断を更新すると、あとで見返したときに、何を根拠に目線を変えたのか分かりにくくなるからです。移動平均の値は足が進むと変わるので、画像には確認時点の水準を引いておきます。\n\n売買は自分の判断で。こうした待ち方の検証メモは、プロフィールのオープンチャット「Hide Gold FX研究会」で共有しています。",
       "created_at": "2026-11-29T23:31:21Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-11-30T14:47:20Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-11-30T08:38:10Z",
       "id": "2127183663263834614",
@@ -303,7 +303,7 @@
       "relevant": true,
       "replies": 0,
       "retweets": 1,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {
         "environment": [
           "MT5"

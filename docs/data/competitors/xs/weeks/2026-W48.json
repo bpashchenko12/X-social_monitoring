@@ -15473,11 +15473,11 @@
       "account_handle": "ada_MAX_",
       "account_name": "えいちゅん",
       "bookmarks": 2,
-      "content_en": null,
+      "content_en": "The daily-joy cashback: register from here and you get it directly 😁\nHFM            https://t.co/TO2BlILUT6\n\nExness https://t.co/QWNN9mio30\n\nXS                https://t.co/xgd05nuCgj",
       "content_original": "毎日の楽しみキャッシュバックはこちらから登録すると直でもらえます😁\nHFM            https://t.co/TO2BlILUT6\n\nエクスネス https://t.co/QWNN9mio30\n\nXS                https://t.co/xgd05nuCgj",
       "created_at": "2026-11-26T04:12:19Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-11-30T14:47:20Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-11-30T08:38:37Z",
       "id": "2125804822641438898",
@@ -15492,7 +15492,7 @@
       "relevant": true,
       "replies": 6,
       "retweets": 9,
-      "sentiment": null,
+      "sentiment": "Positive",
       "topic_hits": {
         "campaigns": [
           "キャッシュバック"
@@ -22181,11 +22181,11 @@
       "account_handle": "hidefxgold03",
       "account_name": "Hide fx",
       "bookmarks": 3,
-      "content_en": null,
+      "content_en": "3,685.29 and 3,689.71. I don't count the two highs lined up above gold as breaking through one by one.\n\nAs of 06:59 on November 28, XS's MT5 (XAUUSDs) is at 3,654.32. To organize the chart on TradingView, first place the two highs on the 4-hour chart. 3,685.29 is the recent peak and 3,689.71 is this week's high. Since they are traces where the rise stopped at nearby levels, I view them together as an upper wall.\n\n[Saturday term memo: zone]\nA zone is a \"band\" for viewing nearby prices together. In this case, even if price goes above 3,685.29, it's still inside the band until 3,689.71. If you count breaking the lower edge as breaking the upper limit, the verification result changes even for the same scene. I write down the upper and lower edges first so I can review with the same criteria later.\n\n[If testing upward]\nIf the 4-hour close stays above 3,689.71, next I watch between the weekly high and the round number 3,700.00. When pushed back from there, I watch whether it stops above the band that was the upper limit or returns inside the band. Looking at how it pulls back after exceeding the upper limit makes it easier to catch scenes where price kept moving outside the range.\n\n[If the upside is heavy]\nIf it's pushed back from the upper band and the 4-hour bar closes below the SMA50 at 3,635.51, I review the band down to the previous day's high of 3,607.08. The SMA20 at 3,579.48 is below the SMA50, so even when the current price is above both, I want to check where the pullback stops. If it also closes below 3,607.08, I watch for a reaction near the round number 3,600.00.\n\nIn my range verification I record \"entered the band,\" \"closed outside the band,\" and \"returned to the band on the next bar\" separately. When checking closes, I also review the moving averages at the value when that bar was confirmed. Trade at your own discretion.\n\nI share these verification notes in the open chat \"Hide Gold FX Research Group\" in my profile.",
       "content_original": "3,685.29と3,689.71。ゴールドの上に並ぶ二つの高値を、僕は一本ずつ突破したかで数えません。\n\n11月28日06:59時点、XSのMT5（XAUUSDs）は3,654.32。TradingViewでチャートを整理するなら、まず4時間足に二つの高値を置きます。3,685.29は直近の山、3,689.71は今週の高値。近い場所で上昇が止まった跡なので、まとめて上の壁として見ています。\n\n【土曜の用語メモ：ゾーン】\nゾーンは、近い価格をまとめて見る「帯」のこと。今回なら3,685.29を上回っても、3,689.71までは帯の中です。下端を越えた時点で上限を抜けたと数えると、同じ場面でも検証結果が変わります。僕は上端と下端を先に書いて、あとから同じ基準で見返せるようにします。\n\n【上を試すなら】\n4時間足の終値が3,689.71より上に残れば、次は週高値とキリ番3,700.00の間に注目します。そこから押し戻されたときに、上限だった帯の上で止まるか、帯の中に戻るか。上限を越えたあとの戻り方まで見ると、レンジの外で値動きが続いた場面を拾いやすくなります。\n\n【上値が重いなら】\n上の帯から押し返され、4時間足がSMA50の3,635.51を下回って引けるなら、前日高値3,607.08までの帯を見直します。SMA20の3,579.48はSMA50の下にあるので、今の価格が両方の上にある場面でも、戻りがどこで止まるかを確認したいところ。3,607.08も下回って引けるなら、キリ番3,600.00付近で反応が出るかを見ます。\n\n僕のレンジ検証では「帯に入った」「帯の外で引けた」「次の足で帯に戻った」を分けて記録します。終値を確認するときも、移動平均はその足が確定した時点の値で見直します。売買は自分の判断で。\n\nこうした検証メモは、プロフィールのオープンチャット「Hide Gold FX研究会」で共有しています。",
       "created_at": "2026-11-27T23:31:25Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-11-30T14:47:20Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-11-28T08:37:12Z",
       "id": "2126458906943930503",
@@ -22200,7 +22200,7 @@
       "relevant": true,
       "replies": 0,
       "retweets": 1,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {
         "environment": [
           "MT5"
@@ -22404,11 +22404,11 @@
       "account_handle": "fenix_satou",
       "account_name": "ぽっぽlv99",
       "bookmarks": 10,
-      "content_en": null,
+      "content_en": "Well, let me test how fast a large withdrawal of just under 10 million yen goes at XS now. https://t.co/KmaqkLgOp8",
       "content_original": "さて、現在XSで1000万弱の高額出金がどのくらいの速度になるのか検証してみましょうか。 https://t.co/KmaqkLgOp8",
       "created_at": "2026-11-28T00:48:44Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-11-30T14:47:20Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-11-28T08:37:12Z",
       "id": "2126478362088767780",
@@ -22423,7 +22423,7 @@
       "relevant": true,
       "replies": 1,
       "retweets": 1,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {
         "deposit_withdrawal": [
           "出金"
@@ -23340,11 +23340,11 @@
       "account_handle": "m07_sky",
       "account_name": "mai",
       "bookmarks": 1,
-      "content_en": null,
+      "content_en": "It was a Pikachu about XS to S size!! https://t.co/xmo3A16qmQ",
       "content_original": "XS〜Sサイズくらいのピカチュウだった！！ https://t.co/xmo3A16qmQ",
       "created_at": "2026-11-28T04:23:53Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-11-30T14:47:20Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-11-28T08:37:12Z",
       "id": "2126532505755169068",
@@ -23359,7 +23359,7 @@
       "relevant": true,
       "replies": 0,
       "retweets": 0,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {},
       "topics": [
         "macro"
@@ -25108,11 +25108,11 @@
       "account_handle": "manbou_sousai",
       "account_name": "まんぼう総裁(2代目)",
       "bookmarks": 5,
-      "content_en": null,
+      "content_en": "HFM depends on Stavros\n\nXS depends on James and CEO Mohamed\n\nD prime depends on the shareholders, since Kostas has no authority\n\nExness is basically a no-go since Kelly and Artem have no intention of moving\n\nWhether they can think in a Japan-oriented way\nWhether they can think about things medium to long term\n\nOnce you get a rough grasp of the organization, you can tell a little",
       "content_original": "HFMはスタブロス次第な部分がある\n\nXSはジェイムスさん&モハメドCEO次第\n\nD primeはコスタスには権限が無いからシェアホルダー次第\n\nexnessはケリーとアルテムが動く気が無いからまぁ無理\n\n日本🇯🇵寄りの考え方ができるかどうか\n中長期に物事を考えれるかどうか\n\n組織をある程度把握したら少しわかる",
       "created_at": "2026-11-28T20:55:39Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-11-30T14:47:20Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-11-29T08:36:42Z",
       "id": "2126782095800578067",
@@ -25127,7 +25127,7 @@
       "relevant": true,
       "replies": 0,
       "retweets": 0,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {},
       "topics": [
         "macro"
@@ -25388,11 +25388,11 @@
       "account_handle": "hidefxgold03",
       "account_name": "Hide fx",
       "bookmarks": 4,
-      "content_en": null,
+      "content_en": "3,607.08. If I'm reviewing the downside after the week opens, the first thing I mark is the previous day's high.\n\nAs of 06:57 on November 29, XS's MT5 (XAUUSDs) is at 3,654.32. While it's still Sunday, I'm organizing the price zones I want to check on the chart when the week opens. I draw both ends of the week on the daily chart, then check the peaks inside them on the 4-hour chart.\n\n[First, watch 3,600.00 to 3,607.08]\n3,600.00 is a round number, and 3,607.08 is the previous day's high and a peak that remains on the 4-hour chart. When price returns to this band from above, I watch which side of the band the bar is confirmed on, and how far the next bar gets back when it touches the band. If a bar is confirmed inside the band and the next bar also moves back and forth across both sides, I withhold judgment on both up and down.\n\n[Upside: weekly high 3,689.71 to 3,700.00]\nIf the daily bar goes above the weekly high, next I watch the round number 3,700.00. Even if a wick exceeds the weekly high, if that bar is confirmed below 3,689.71, I record separately that it made the high and whether it stayed on the upper side. Even for scenes where it came back after exceeding the weekly high, I can review them against the same price.\n\n[Downside: 3,551.30 to 3,557.69]\nIf a 4-hour bar is confirmed below 3,600.00 and the rebound also stops short, next is the band of the last-24-hour low of 3,557.69 and the previous day's low of 3,551.30. If bars are confirmed on the lower side there too, I check the weekly low of 3,426.61 as a broad daily marker. There is also price movement on the way to the weekly low, so first I watch the bars when price returns to the nearer band.\n\nTrade at your own discretion. I share these price-zone verification notes in the open chat \"Hide Gold FX Research Group\" in my profile.",
       "content_original": "3,607.08。週明けに下を見直すなら、僕が先に印をつけるのは前日高値です。\n\n11月29日06:57時点のXSのMT5（XAUUSDs）は3,654.32。日曜のうちに、週明けのチャートで確かめたい価格帯を整理しておきます。日足で週の両端を引いてから、4時間足でその内側にある山を確認します。\n\n【まず見るのは3,600.00〜3,607.08】\n3,600.00はキリ番で、3,607.08は前日高値であり、4時間足にも残っている山です。上からこの帯に戻ったとき、僕は足が帯のどちら側で確定するか、その次の足が帯に触れたときにどこまで戻せるかを見ます。帯の中で足が確定し、次の足でも両側を行き来するなら、上下どちらの判定も保留です。\n\n【上は週高値3,689.71から3,700.00】\n日足で週高値の上に出たら、次に見るのはキリ番の3,700.00です。週高値をヒゲで越えても、その足が3,689.71の下で確定するなら、高値をつけた記録と、上側にとどまれたかの記録は別に残します。週高値を越えたあとに戻ってきた場面でも、同じ価格を基準に見返せます。\n\n【下は3,551.30〜3,557.69】\n4時間足で3,600.00を下回って確定し、戻りも手前で止まるなら、次は直近24時間の安値3,557.69と前日安値3,551.30の帯。そこでも下側で足が確定するなら、日足の広い目印として週安値3,426.61を確認します。週安値までの途中にも値動きがあるので、まずは手前の帯に戻したときの足を見ます。\n\n売買は自分の判断で。こうした価格帯の検証メモは、プロフィールのオープンチャット「Hide Gold FX研究会」で共有しています。",
       "created_at": "2026-11-28T23:31:10Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-11-30T14:47:20Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-11-29T08:36:42Z",
       "id": "2126821231693607150",
@@ -25407,7 +25407,7 @@
       "relevant": true,
       "replies": 0,
       "retweets": 2,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {
         "environment": [
           "MT5"

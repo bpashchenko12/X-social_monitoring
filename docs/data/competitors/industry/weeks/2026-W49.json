@@ -1,0 +1,155 @@
+{
+  "posts": {
+    "2127165845138984997": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-11-29T22:20:32Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-11-30T08:40:05Z",
+      "id": "2127165845138984997",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-11-30T08:40:05Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-11-30T08:40:05Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/i/status/2127165845138984997",
+      "url_clicks": null
+    },
+    "2127181239711064155": {
+      "account_followers": 6849,
+      "account_handle": "fx_hisasin",
+      "account_name": "FX@ひさしん",
+      "bookmarks": 1,
+      "content_en": null,
+      "content_original": "ふるさと納税って\n海外FXの場合\n利益から経費引いた金額で\n計算するのですよね？",
+      "created_at": "2026-11-29T23:21:43Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-11-30T08:40:05Z",
+      "id": "2127181239711064155",
+      "image_url": null,
+      "impressions": 1752,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-11-30T08:40:05Z",
+      "likes": 13,
+      "metrics_updated_at": "2026-11-30T08:40:05Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {},
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/fx_hisasin/status/2127181239711064155",
+      "url_clicks": null
+    },
+    "2127224896812163390": {
+      "account_followers": 8277,
+      "account_handle": "FxAkiyama",
+      "account_name": "🐕….秋山-Akiyama-",
+      "bookmarks": 22,
+      "content_en": null,
+      "content_original": "配置の考え方（少し辛口）\n•  右上（緩い規制 × 使いやすい）：日本人が実際に使っている人気業者のほぼ全部がここ。XM・Exness・BigBoss・AXIORYなどは日本語対応・入出金・ボーナス・高レバレッジが優秀な一方、日本人が契約する法人はセーシェル・ベリーズ・コモロなどオフショア中心です。\n•  左上（厳格 × 使いやすい）：IC Markets・Pepperstone・FP Marketsなど。グループでTier-1を持っていて比較的マシだが、日本向け高レバレッジ口座は結局オフショア法人になるケースが多い。\n•  左下（厳格 × 使いにくい）：IG・Saxo・Interactive Brokersなど。規制は本物だが、日本人にとってはレバレッジ制限・ボーナスなし・日本語サポートが弱く、海外FXを選ぶ理由が薄れやすい。\n•  右下（緩い × 使いにくい）：サポートや出金面で相対的に評価が低い、またはリスクが高めと判断した業者。\n「グループ全体でFCA/CySECを持っている」という説明が多いですが、実際に日本人が契約する法人の規制で判断しています。配置はあくまで相対的な目安です。\n💹トレーダー目線なら👇\nトータルバランスexness\nhttps://t.co/jv0Z5FPB2O\nゴールド(XAU USD)\nhttps://t.co/AjIkJUPUjG",
+      "created_at": "2026-11-30T02:15:11Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-11-30T08:40:05Z",
+      "id": "2127224896812163390",
+      "image_url": "https://pbs.twimg.com/media/HYVrw45asAA9-eI.jpg",
+      "impressions": 4220,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-11-30T08:40:42Z",
+      "likes": 35,
+      "metrics_updated_at": "2026-11-30T08:40:42Z",
+      "quotes": 1,
+      "relevant": true,
+      "replies": 3,
+      "retweets": 3,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "出金"
+        ],
+        "environment": [
+          "レバレッジ"
+        ],
+        "regulation": [
+          "規制"
+        ],
+        "reputation": [
+          "人気",
+          "サポート",
+          "対応"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment",
+        "deposit_withdrawal",
+        "reputation",
+        "regulation"
+      ],
+      "url": "https://x.com/FxAkiyama/status/2127224896812163390",
+      "url_clicks": null
+    },
+    "2127245032155648453": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-11-30T03:35:12Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-11-30T08:40:05Z",
+      "id": "2127245032155648453",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-11-30T08:40:29Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-11-30T08:40:05Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/i/status/2127245032155648453",
+      "url_clicks": null
+    }
+  },
+  "schema_version": 1,
+  "week": "2026-W49"
+}

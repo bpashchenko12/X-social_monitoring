@@ -4,8 +4,8 @@
     "id": "vantage",
     "name": "Vantage"
   },
-  "generated_at": "2026-11-30T16:32:54Z",
-  "latest_post_at": "2026-11-30T08:27:23Z",
+  "generated_at": "2026-12-01T08:40:14Z",
+  "latest_post_at": "2026-12-01T08:33:09Z",
   "pending_enrichment": 0,
   "schema_version": 1,
   "search": {
@@ -180,17 +180,17 @@
     },
     {
       "file": "weeks/2026-W48.json",
-      "max_date": "2026-11-29T14:41:16Z",
+      "max_date": "2026-11-29T14:42:42Z",
       "min_date": "2026-11-22T15:13:05Z",
-      "posts": 980,
+      "posts": 1004,
       "relevant_posts": 3,
       "week": "2026-W48"
     },
     {
       "file": "weeks/2026-W49.json",
-      "max_date": "2026-11-30T08:27:23Z",
+      "max_date": "2026-12-01T08:33:09Z",
       "min_date": "2026-11-29T15:02:39Z",
-      "posts": 47,
+      "posts": 196,
       "relevant_posts": 2,
       "week": "2026-W49"
     }

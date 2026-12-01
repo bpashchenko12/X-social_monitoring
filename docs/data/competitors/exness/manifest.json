@@ -4,9 +4,9 @@
     "id": "exness",
     "name": "Exness"
   },
-  "generated_at": "2026-11-30T16:32:53Z",
-  "latest_post_at": "2026-11-30T08:27:23Z",
-  "pending_enrichment": 0,
+  "generated_at": "2026-12-01T08:40:14Z",
+  "latest_post_at": "2026-12-01T08:30:00Z",
+  "pending_enrichment": 1,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -34,7 +34,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 210
+      "posts": 211
     },
     {
       "id": "campaigns",
@@ -203,16 +203,16 @@
       "file": "weeks/2026-W48.json",
       "max_date": "2026-11-29T13:47:55Z",
       "min_date": "2026-11-22T15:00:52Z",
-      "posts": 354,
+      "posts": 362,
       "relevant_posts": 30,
       "week": "2026-W48"
     },
     {
       "file": "weeks/2026-W49.json",
-      "max_date": "2026-11-30T08:27:23Z",
+      "max_date": "2026-12-01T08:30:00Z",
       "min_date": "2026-11-29T15:03:45Z",
-      "posts": 26,
-      "relevant_posts": 1,
+      "posts": 82,
+      "relevant_posts": 2,
       "week": "2026-W49"
     }
   ]

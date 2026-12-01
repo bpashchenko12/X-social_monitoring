@@ -17,7 +17,7 @@
       "impressions": null,
       "is_promo": false,
       "lang": null,
-      "last_seen": "2026-11-30T08:40:05Z",
+      "last_seen": "2026-12-01T08:39:44Z",
       "likes": 0,
       "metrics_updated_at": "2026-11-30T08:40:05Z",
       "quotes": 0,
@@ -31,8 +31,40 @@
       "url": "https://x.com/i/status/2127165845138984997",
       "url_clicks": null
     },
+    "2127169986162500022": {
+      "account_followers": 379,
+      "account_handle": "lee0521_lee",
+      "account_name": "XMアフィリエイトのススメ_ポンタ",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "【XMアフィリエイトの節税対策とは？】\n\nXMアフィリエイトは稼げるが故に節税対策が超重要❗️\n確定申告で爆死しないためにも勉強しておこう😅\n\n今回はXMアフィリエイトなど、海外FXアフィリエイト向けの節税対策について、私が実際にやっている方法を交えて解説します🧐\n\n詳細→https://t.co/bDj4j0GxuG https://t.co/iwVaYw3Gcc",
+      "created_at": "2026-11-29T22:37:00Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-01T08:39:44Z",
+      "id": "2127169986162500022",
+      "image_url": "https://pbs.twimg.com/media/HX-lxv_asAAnmX8.jpg",
+      "impressions": 161,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-01T08:40:08Z",
+      "likes": 18,
+      "metrics_updated_at": "2026-12-01T08:40:08Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {},
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/lee0521_lee/status/2127169986162500022",
+      "url_clicks": null
+    },
     "2127181239711064155": {
-      "account_followers": 6849,
+      "account_followers": 6841,
       "account_handle": "fx_hisasin",
       "account_name": "FX@ひさしん",
       "bookmarks": 1,
@@ -45,12 +77,12 @@
       "first_seen": "2026-11-30T08:40:05Z",
       "id": "2127181239711064155",
       "image_url": null,
-      "impressions": 1752,
+      "impressions": 2063,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-11-30T08:40:05Z",
-      "likes": 13,
-      "metrics_updated_at": "2026-11-30T08:40:05Z",
+      "last_seen": "2026-12-01T08:39:44Z",
+      "likes": 15,
+      "metrics_updated_at": "2026-12-01T08:39:44Z",
       "quotes": 0,
       "relevant": true,
       "replies": 1,
@@ -64,10 +96,10 @@
       "url_clicks": null
     },
     "2127224896812163390": {
-      "account_followers": 8277,
+      "account_followers": 8278,
       "account_handle": "FxAkiyama",
       "account_name": "🐕….秋山-Akiyama-",
-      "bookmarks": 22,
+      "bookmarks": 36,
       "content_en": "How I see the positioning (a bit harsh)\n- Top right (loose regulation x easy to use): almost all the popular brokers Japanese people actually use are here. XM, Exness, BigBoss, AXIORY and others excel in Japanese-language support, deposits/withdrawals, bonuses and high leverage, but the entities Japanese clients sign with are mostly offshore, such as Seychelles, Belize and Comoros.\n- Top left (strict x easy to use): IC Markets, Pepperstone, FP Markets and others. They hold Tier-1 licenses at group level and are relatively better, but high-leverage accounts for Japan often end up with an offshore entity anyway.\n- Bottom left (strict x hard to use): IG, Saxo, Interactive Brokers and others. The regulation is real, but for Japanese traders leverage limits, no bonuses and weak Japanese support make it hard to see why they'd choose overseas FX.\n- Bottom right (loose x hard to use): brokers I judge to be rated relatively low on support and withdrawals, or higher risk.\nMany explanations say \"the whole group holds FCA/CySEC,\" but I judge by the regulation of the entity Japanese people actually sign with. The positioning is only a relative guide.\n💹 From a trader's perspective 👇\nBest overall balance: Exness\nhttps://t.co/jv0Z5FPB2O\nGold (XAU USD)\nhttps://t.co/AjIkJUPUjG",
       "content_original": "配置の考え方（少し辛口）\n•  右上（緩い規制 × 使いやすい）：日本人が実際に使っている人気業者のほぼ全部がここ。XM・Exness・BigBoss・AXIORYなどは日本語対応・入出金・ボーナス・高レバレッジが優秀な一方、日本人が契約する法人はセーシェル・ベリーズ・コモロなどオフショア中心です。\n•  左上（厳格 × 使いやすい）：IC Markets・Pepperstone・FP Marketsなど。グループでTier-1を持っていて比較的マシだが、日本向け高レバレッジ口座は結局オフショア法人になるケースが多い。\n•  左下（厳格 × 使いにくい）：IG・Saxo・Interactive Brokersなど。規制は本物だが、日本人にとってはレバレッジ制限・ボーナスなし・日本語サポートが弱く、海外FXを選ぶ理由が薄れやすい。\n•  右下（緩い × 使いにくい）：サポートや出金面で相対的に評価が低い、またはリスクが高めと判断した業者。\n「グループ全体でFCA/CySECを持っている」という説明が多いですが、実際に日本人が契約する法人の規制で判断しています。配置はあくまで相対的な目安です。\n💹トレーダー目線なら👇\nトータルバランスexness\nhttps://t.co/jv0Z5FPB2O\nゴールド(XAU USD)\nhttps://t.co/AjIkJUPUjG",
       "created_at": "2026-11-30T02:15:11Z",
@@ -77,16 +109,16 @@
       "first_seen": "2026-11-30T08:40:05Z",
       "id": "2127224896812163390",
       "image_url": "https://pbs.twimg.com/media/HYVrw45asAA9-eI.jpg",
-      "impressions": 4220,
+      "impressions": 6749,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-11-30T08:40:42Z",
-      "likes": 35,
-      "metrics_updated_at": "2026-11-30T08:40:42Z",
+      "last_seen": "2026-12-01T08:40:14Z",
+      "likes": 45,
+      "metrics_updated_at": "2026-12-01T08:40:14Z",
       "quotes": 1,
       "relevant": true,
-      "replies": 3,
-      "retweets": 3,
+      "replies": 4,
+      "retweets": 4,
       "sentiment": "Neutral",
       "topic_hits": {
         "campaigns": [
@@ -118,6 +150,43 @@
       "url": "https://x.com/FxAkiyama/status/2127224896812163390",
       "url_clicks": null
     },
+    "2127237890715611603": {
+      "account_followers": 3274,
+      "account_handle": "PropFarmGuild",
+      "account_name": "FXをするずんだもん｜Fintokei紹介X",
+      "bookmarks": 1,
+      "content_en": null,
+      "content_original": "そういや明日からの海外FX銀行入出金問題、結局どうなるんですかねw\n\nまぁ1つ言えることはこれまで負けてるなら引退する良いきっかけということ..",
+      "created_at": "2026-11-30T03:06:49Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-01T08:39:44Z",
+      "id": "2127237890715611603",
+      "image_url": null,
+      "impressions": 1962,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-01T08:40:02Z",
+      "likes": 10,
+      "metrics_updated_at": "2026-12-01T08:40:02Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/PropFarmGuild/status/2127237890715611603",
+      "url_clicks": null
+    },
     "2127245032155648453": {
       "account_followers": null,
       "account_handle": "",
@@ -135,7 +204,7 @@
       "impressions": null,
       "is_promo": false,
       "lang": null,
-      "last_seen": "2026-11-30T08:40:29Z",
+      "last_seen": "2026-12-01T08:40:02Z",
       "likes": 0,
       "metrics_updated_at": "2026-11-30T08:40:05Z",
       "quotes": 0,
@@ -147,6 +216,570 @@
         "macro"
       ],
       "url": "https://x.com/i/status/2127245032155648453",
+      "url_clicks": null
+    },
+    "2127247329552159205": {
+      "account_followers": 436,
+      "account_handle": "komyo_tweet",
+      "account_name": "こうみょー",
+      "bookmarks": 21,
+      "content_en": null,
+      "content_original": "🔴12月1日から海外FXと国内銀行で入出金すると日本の全金融機関でブラックリストに載って既にある口座は凍結され新規で口座作りたくても全て断られます\n\n🔵んなわけあるかいっ！🤣日本で生きていかれへんやん！🤣\n\n───────────────\n🔴銀行は危険なんで仮想通貨で迂回させましょう\n\n🔵マネロン対策の法改正なのにわざわざ迂回させて自分から疑われに行ってる！🤣街で警察見ただけで逃げるタイプの人や！🤣\n\n───────────────\n🔵まぁ不安な人は静観でいいんじゃないですか？🤔各銀行個別の対応は分からないですしね💦ことさら不安を煽るような人達はミュートやブロック推奨✋",
+      "created_at": "2026-11-30T03:44:20Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-01T08:39:44Z",
+      "id": "2127247329552159205",
+      "image_url": null,
+      "impressions": 16520,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-01T08:40:14Z",
+      "likes": 49,
+      "metrics_updated_at": "2026-12-01T08:40:14Z",
+      "quotes": 1,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金",
+          "仮想通貨"
+        ],
+        "reputation": [
+          "危険",
+          "対応"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal",
+        "reputation"
+      ],
+      "url": "https://x.com/komyo_tweet/status/2127247329552159205",
+      "url_clicks": null
+    },
+    "2127249418068128253": {
+      "account_followers": 6166,
+      "account_handle": "manbou_sousai",
+      "account_name": "まんぼう総裁(2代目)",
+      "bookmarks": 60,
+      "content_en": null,
+      "content_original": "まだやってない人居ますか？\n\n【カンタンGET】【ハイロー】JFXcomとは？1万円キャッシュバックと特徴を解説 https://t.co/rvZoW59DPq #海外FX #新規口座開設ボーナス @manbou_sousaiより",
+      "created_at": "2026-11-30T03:52:38Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-01T08:39:44Z",
+      "id": "2127249418068128253",
+      "image_url": null,
+      "impressions": 22327,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-01T08:39:50Z",
+      "likes": 41,
+      "metrics_updated_at": "2026-12-01T08:39:50Z",
+      "quotes": 4,
+      "relevant": true,
+      "replies": 4,
+      "retweets": 9,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "キャッシュバック"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns"
+      ],
+      "url": "https://x.com/manbou_sousai/status/2127249418068128253",
+      "url_clicks": null
+    },
+    "2127308478234685703": {
+      "account_followers": 567,
+      "account_handle": "aritell_0317",
+      "account_name": "ありてる",
+      "bookmarks": 104,
+      "content_en": null,
+      "content_original": "海外FX入出金問題続き（その４）\n現時点での法令解釈および自分の考えを整理してみた。\n間違っているかもしれないし、法令解釈も今後の状況によって変わってくるかもしれないが、自分としては下表の考え方で国内銀行口座への出金は継続しようと思う。\n経済産業省のページで法令とかの解説もあるので、ご興味があれば調べてみてください。",
+      "created_at": "2026-11-30T07:47:19Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-01T08:39:44Z",
+      "id": "2127308478234685703",
+      "image_url": "https://pbs.twimg.com/media/HYW3yPIacAAwuPF.jpg",
+      "impressions": 15768,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-01T08:40:02Z",
+      "likes": 113,
+      "metrics_updated_at": "2026-12-01T08:40:02Z",
+      "quotes": 1,
+      "relevant": true,
+      "replies": 3,
+      "retweets": 2,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/aritell_0317/status/2127308478234685703",
+      "url_clicks": null
+    },
+    "2127319516413894836": {
+      "account_followers": 2685,
+      "account_handle": "rondbell2014_fx",
+      "account_name": "武蔵二刀流＠さようならはまた会うためのおまじないヾ(*´∀｀*)ﾉﾏﾀﾈ",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "悲報\nスリートレーダーだけ銀行出金間に合わず😭😭😭\n今日は海外FXの銀行出金における今際の際だった😵‍💫😵‍💫😵‍💫 https://t.co/Fo3ZotQAyu",
+      "created_at": "2026-11-30T08:31:11Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-01T08:39:44Z",
+      "id": "2127319516413894836",
+      "image_url": "https://pbs.twimg.com/media/HYXBy3oa8AAjIaX.jpg",
+      "impressions": 401,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-01T08:40:02Z",
+      "likes": 10,
+      "metrics_updated_at": "2026-12-01T08:40:02Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 2,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/rondbell2014_fx/status/2127319516413894836",
+      "url_clicks": null
+    },
+    "2127380565636927507": {
+      "account_followers": 4677,
+      "account_handle": "nobita810305",
+      "account_name": "チキントレーダーぼる",
+      "bookmarks": 20,
+      "content_en": null,
+      "content_original": "明日からの海外FXの事AIに聞いてみた👩🏻‍🏫\n\n✅ 明日（12月1日）からの変化まとめ\n\n📜 元となる法律：改正資金決済法の経過措置終了\n\n全部の海外FX業者が一斉に完全停止！では無い！\n対象は 海外無登録FX業者向けの国内の収納代行（中継決済会社） です。11月30日までの猶予期間が終わり、登録できない決済代行会社は順次国内銀行送金のルートを閉じていく流れになります\n\n✔ 起こりうること\n\n• 一部業者の「国内銀行振込での入金」が急に使えなくなる\n\n• 出金も一部の銀行ルートが遅延・一時停止する可能性あり\n\n• 仮想通貨・クレカ・その他電子ウォレットルートは明日から即全部停止ではない（ただしこちらも常に変動あり）\n\n• 業者ごとに対応がバラバラ！A社は大丈夫、B社はもう銀行送金廃止みたいな状況になります\n\n⚠️ 絶対に今日〜明日中に確認する優先順位\n\n1. 自分が使っているFX業者の公式サイト・メールのお知らせを確認！（SNSの噂ではなく業者からの正式告知が一番大事）\n\n2. 口座に大きな残高があるなら、必要な分だけ早めに出金申請を出しておく（出金完了まで時間がかかる場合があります）\n\n3. 複数の入出金ルートを用意する！一つのルートに依存しないように\n\n4. 銀行から送金拒否・確認の電話が来るケースも増える可能性があります\n\n🚨 重要な注意点\n\n日本国内で無登録の海外FX業者を利用すること自体は、利用者個人が直ちに罰せられるわけではありませんが、資産の保全・トラブル時の補償が非常に難しいというリスクは常にあります。また暗号資産での入出金にも税金・確定申告の義務が発生します。\nあくまで市場・規制情報の整理であり、投資・送金の最終判断は自己責任でお願いします！",
+      "created_at": "2026-11-30T12:33:46Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-01T08:39:44Z",
+      "id": "2127380565636927507",
+      "image_url": null,
+      "impressions": 6970,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-01T08:40:14Z",
+      "likes": 34,
+      "metrics_updated_at": "2026-12-01T08:40:14Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 2,
+      "retweets": 2,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金",
+          "入金",
+          "仮想通貨",
+          "暗号資産",
+          "ウォレット",
+          "送金"
+        ],
+        "regulation": [
+          "規制",
+          "無登録"
+        ],
+        "reputation": [
+          "対応"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal",
+        "reputation",
+        "regulation"
+      ],
+      "url": "https://x.com/nobita810305/status/2127380565636927507",
+      "url_clicks": null
+    },
+    "2127384983774138514": {
+      "account_followers": 4677,
+      "account_handle": "nobita810305",
+      "account_name": "チキントレーダーぼる",
+      "bookmarks": 8,
+      "content_en": null,
+      "content_original": "海外FXで銀行で入出金してる人🕺\n\n一旦出金しといた方がいいよーー🙋‍♀️\n\n出金から着金までが利確です🙆‍♀️",
+      "created_at": "2026-11-30T12:51:19Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-01T08:39:44Z",
+      "id": "2127384983774138514",
+      "image_url": null,
+      "impressions": 24567,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-01T08:40:02Z",
+      "likes": 69,
+      "metrics_updated_at": "2026-12-01T08:40:02Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 9,
+      "retweets": 2,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金",
+          "着金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/nobita810305/status/2127384983774138514",
+      "url_clicks": null
+    },
+    "2127387185133257099": {
+      "account_followers": 4107,
+      "account_handle": "kaigaitoushibiz",
+      "account_name": "FXCodex.com （ex. みんなで海外FX.com ）",
+      "bookmarks": 10,
+      "content_en": null,
+      "content_original": "海外FXのXM、12月も史上最大のプレゼントキャンペーンを開催🎉\n\n目玉は、通常の必ずもらえる口座開設ボーナス、100%入金ボーナスに追加ボーナスで...\n\n👉最大３２万円の100%ボーナス復活×1000名\n\n※ドル円を1ドル160円で計算\n\n全員プレゼントのカントリーコード JAPAN 限定の必ずもらえる特典も✅ https://t.co/8El5WcR053",
+      "created_at": "2026-11-30T13:00:04Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-01T08:39:44Z",
+      "id": "2127387185133257099",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2127336966144282625/img/gpl5VXxH9ePw3CB3.jpg",
+      "impressions": 5265,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-01T08:40:02Z",
+      "likes": 20,
+      "metrics_updated_at": "2026-12-01T08:40:02Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "キャンペーン",
+          "特典"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/kaigaitoushibiz/status/2127387185133257099",
+      "url_clicks": null
+    },
+    "2127395282744975692": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-11-30T13:32:15Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-01T08:39:44Z",
+      "id": "2127395282744975692",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-01T08:40:02Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-01T08:39:44Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/i/status/2127395282744975692",
+      "url_clicks": null
+    },
+    "2127398802726510748": {
+      "account_followers": 806,
+      "account_handle": "GIN_XAUUSD",
+      "account_name": "銀次郎/GOLD TRADER",
+      "bookmarks": 37,
+      "content_en": null,
+      "content_original": "今、海外FXトレーダーの中で\nバズってる手法\n\nAMD × Liquidity Sweep × BOS × FVG\n\nこれだけで俺も軽く500万は稼いだ。 https://t.co/bW5l5QUirH",
+      "created_at": "2026-11-30T13:46:14Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-01T08:39:44Z",
+      "id": "2127398802726510748",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2121140008975306752/img/7iFznA0Qis3ibQVb.jpg",
+      "impressions": 3768,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-01T08:39:44Z",
+      "likes": 46,
+      "metrics_updated_at": "2026-12-01T08:39:44Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 9,
+      "sentiment": null,
+      "topic_hits": {},
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/GIN_XAUUSD/status/2127398802726510748",
+      "url_clicks": null
+    },
+    "2127402842755629338": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-11-30T14:02:17Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-01T08:39:44Z",
+      "id": "2127402842755629338",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-01T08:39:44Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-01T08:39:44Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/i/status/2127402842755629338",
+      "url_clicks": null
+    },
+    "2127486159769244058": {
+      "account_followers": 1677,
+      "account_handle": "XMTradingNews",
+      "account_name": "XMTrading速報",
+      "bookmarks": 7,
+      "content_en": null,
+      "content_original": "🔥【13,000円分の特典をチェック】\nXMTradingを始める方へ📈\n🎁13,000円分の未入金ボーナス対象 🔑口座開設コード【DXYQ7】\nまずは詳細をチェック👇 https://t.co/vPLA3U7YzX\n※適用条件あり #PR #XMTrading #海外FX",
+      "created_at": "2026-11-30T19:33:21Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-01T08:39:44Z",
+      "id": "2127486159769244058",
+      "image_url": null,
+      "impressions": 2675,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-01T08:40:02Z",
+      "likes": 17,
+      "metrics_updated_at": "2026-12-01T08:40:02Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 3,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "特典"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/XMTradingNews/status/2127486159769244058",
+      "url_clicks": null
+    },
+    "2127528172040409135": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-11-30T22:20:18Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-01T08:39:44Z",
+      "id": "2127528172040409135",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-01T08:39:44Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-01T08:39:44Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/i/status/2127528172040409135",
+      "url_clicks": null
+    },
+    "2127545944514371953": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-11-30T23:30:55Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-01T08:39:44Z",
+      "id": "2127545944514371953",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-01T08:40:14Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-01T08:39:44Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/i/status/2127545944514371953",
+      "url_clicks": null
+    },
+    "2127550214462656737": {
+      "account_followers": 838,
+      "account_handle": "urapinoco",
+      "account_name": "ぴのこ🍄",
+      "bookmarks": 1,
+      "content_en": null,
+      "content_original": "おはぴの🍄\n\n12月入ったああああああ！\n今日から海外FXは銀行入出金できないのか？？？\n変わったのか？？？\n誰が生贄なってみてえええw\n\nトレビューのSALEはあと少しらしいよー！\nまだの人はいっそげー🏃‍♂️ https://t.co/NQR4i3kWG6",
+      "created_at": "2026-11-30T23:47:53Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-01T08:39:44Z",
+      "id": "2127550214462656737",
+      "image_url": "https://pbs.twimg.com/media/HYaTo1GbQAEVRBA.jpg",
+      "impressions": 3142,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-01T08:40:02Z",
+      "likes": 28,
+      "metrics_updated_at": "2026-12-01T08:40:02Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 6,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金"
+        ],
+        "reputation": [
+          "レビュー"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal",
+        "reputation"
+      ],
+      "url": "https://x.com/urapinoco/status/2127550214462656737",
+      "url_clicks": null
+    },
+    "2127550700452548798": {
+      "account_followers": 15275,
+      "account_handle": "karaage_metal2",
+      "account_name": "㈱波動術師からあげ｜投資家",
+      "bookmarks": 1,
+      "content_en": null,
+      "content_original": "明日から海外FX勢はどうするかな？\n口座が総合計プラスなら仮想通貨出金だろうけどね\n\n口座開設型の無料サロンは生き残れなくなるね\nいまから有料サロン乱立するのかな？",
+      "created_at": "2026-11-30T23:49:49Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-01T08:39:44Z",
+      "id": "2127550700452548798",
+      "image_url": null,
+      "impressions": 745,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-01T08:40:02Z",
+      "likes": 16,
+      "metrics_updated_at": "2026-12-01T08:40:02Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 2,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金",
+          "仮想通貨"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/karaage_metal2/status/2127550700452548798",
       "url_clicks": null
     }
   },

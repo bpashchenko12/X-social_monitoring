@@ -4,8 +4,8 @@
     "id": "hfm",
     "name": "HFM"
   },
-  "generated_at": "2026-11-30T16:32:53Z",
-  "latest_post_at": "2026-11-30T07:04:32Z",
+  "generated_at": "2026-12-01T08:40:14Z",
+  "latest_post_at": "2026-12-01T08:04:27Z",
   "pending_enrichment": 0,
   "schema_version": 1,
   "search": {
@@ -212,15 +212,15 @@
       "file": "weeks/2026-W48.json",
       "max_date": "2026-11-29T14:27:36Z",
       "min_date": "2026-11-22T15:52:24Z",
-      "posts": 215,
+      "posts": 220,
       "relevant_posts": 8,
       "week": "2026-W48"
     },
     {
       "file": "weeks/2026-W49.json",
-      "max_date": "2026-11-30T07:04:32Z",
+      "max_date": "2026-12-01T08:04:27Z",
       "min_date": "2026-11-29T16:54:15Z",
-      "posts": 8,
+      "posts": 49,
       "relevant_posts": 1,
       "week": "2026-W49"
     }

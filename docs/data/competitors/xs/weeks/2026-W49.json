@@ -2739,11 +2739,11 @@
       "account_handle": "TraderHAYA",
       "account_name": "HAYA＠FX投資家",
       "bookmarks": 30,
-      "content_en": null,
+      "content_en": "I ran a withdrawal test on XS.com.\n\nNovember 30, 01:49 (7:49 Japan time)\n500,000 → USDT withdrawal\n100,000 → bank withdrawal\n\nNovember 30, 15:40 received 3,132 USDT\nNovember 30, 17:00 bank 100,000 arrived\n\nBoth arrived the same day, so I think withdrawals are working without problems. Though the bank withdrawal had good timing; normally it takes about a day.\n\nNot XS, but there are brokers experiencing bank delays, and I'm checking directly with those brokers on behalf of users.\n\nI'll keep doing surprise tests from tomorrow on.\nToday I won't reveal which brokers are delayed, but from tomorrow I'll publish fairly.\n\nXS accounts can be opened from here\nhttps://t.co/8GNh0pEdz1",
       "content_original": "XS. comにて出金テストをしてみました。\n\n11月30日01:49（日本時間7:49）\n50万→USDT出金\n10万→銀行出金\n\n11月30日15:40　3,132USDT受取\n11月30日17:00　銀行10万着金\n\nどちらも当日に着金しており問題なく出金稼働していると思います。まぁ銀行出金はタイミングがよかったようで本来は中1日くらいかかるもんですが。\n\nただXSではないですが銀行遅延が起きているブローカーもあるようでそちらはユーザーに代わり私が直接ブローカーに確認もしております。\n\n明日以降も抜き打ちでテストはしていきます。\n今日は遅れているブローカーは明かしませんが明日以降は公正に公開していきます。\n\nXSの口座はこちらからどぞ\nhttps://t.co/8GNh0pEdz1",
       "created_at": "2026-11-30T09:26:27Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-01T15:31:50Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-01T08:37:37Z",
       "id": "2127333428546895940",
@@ -2758,7 +2758,7 @@
       "relevant": true,
       "replies": 2,
       "retweets": 3,
-      "sentiment": null,
+      "sentiment": "Positive",
       "topic_hits": {
         "account_types": [
           "口座"

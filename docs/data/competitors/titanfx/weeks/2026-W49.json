@@ -1373,7 +1373,7 @@
       "content_en": "A re-announcement of my article, published last year, explaining how to deposit and withdraw via JPYC⇔USDT⇔XM!\n\nBecause the revised Payment Services Act makes domestic bank transfers for overseas FX difficult from this month, please refer to this article for how to deposit and withdraw with JPYC without going through a domestic exchange!\n\n*If a broker accepts USDT (Polygon) deposits, I think this article will be useful! Recently TitanFX also became able to do it on Polygon before we knew it.\n\n*As noted in the other article, be very careful with the contract address and the units of amount when redeeming JPYC!\n\nPlease take a look and put it to use every day!",
       "content_original": "去年公開したJPYC⇔USDT⇔XMの入出金方法解説記事の再告知です！\n\n資金決済法改正により今月から海外FXの国内銀行送金が厳しくなるので、国内取引所を挟まずにJPYCで入出金する方法については本記事をご参考ください！\n\n※USDT(Polygon)で入金可能な業者なら本記事が参考になるかと思います！最近はいつの間にかTitanFXもPolygonでできるようになりましたね。\n\n※別記事記載の通り、JPYC償還時のコントラクトアドレスや金額の単位にはくれぐれもご注意ください！ \n\n是非ご覧頂き、日々お役立てください！",
       "created_at": "2026-12-01T21:01:00Z",
-      "enriched_at": "2026-12-02T09:11:13Z",
+      "enriched_at": "2026-12-02T09:13:53Z",
       "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-02T08:37:11Z",

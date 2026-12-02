@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T16:32:52Z",
-  "latest_post_at": "2026-12-01T16:01:04Z",
-  "pending_enrichment": 9,
+  "generated_at": "2026-12-02T08:43:15Z",
+  "latest_post_at": "2026-12-02T08:29:30Z",
+  "pending_enrichment": 21,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -30,7 +30,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 490
+      "posts": 502
     },
     {
       "id": "campaigns",
@@ -43,7 +43,7 @@
         "プロモーション"
       ],
       "name": "Campaigns & Cashback",
-      "posts": 194
+      "posts": 196
     },
     {
       "id": "competitions",
@@ -76,7 +76,7 @@
         "IB"
       ],
       "name": "Trading Environment",
-      "posts": 94
+      "posts": 95
     },
     {
       "id": "deposit_withdrawal",
@@ -89,7 +89,7 @@
         "クレジットカード"
       ],
       "name": "Deposit & Withdrawal",
-      "posts": 182
+      "posts": 187
     },
     {
       "id": "account_types",
@@ -107,7 +107,7 @@
         "口座"
       ],
       "name": "Account Types",
-      "posts": 186
+      "posts": 190
     }
   ],
   "weeks": [
@@ -201,10 +201,10 @@
     },
     {
       "file": "weeks/2026-W49.json",
-      "max_date": "2026-12-01T16:01:04Z",
+      "max_date": "2026-12-02T08:29:30Z",
       "min_date": "2026-11-29T15:16:47Z",
-      "posts": 305,
-      "relevant_posts": 19,
+      "posts": 429,
+      "relevant_posts": 31,
       "week": "2026-W49"
     }
   ]

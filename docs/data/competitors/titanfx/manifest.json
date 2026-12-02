@@ -4,9 +4,9 @@
     "id": "titanfx",
     "name": "Titan FX"
   },
-  "generated_at": "2026-12-01T16:32:52Z",
-  "latest_post_at": "2026-12-01T08:00:00Z",
-  "pending_enrichment": 0,
+  "generated_at": "2026-12-02T08:43:15Z",
+  "latest_post_at": "2026-12-02T04:57:47Z",
+  "pending_enrichment": 1,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -35,7 +35,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 149
+      "posts": 150
     },
     {
       "id": "campaigns",
@@ -107,7 +107,7 @@
         "決済"
       ],
       "name": "Deposit & Withdrawal",
-      "posts": 12
+      "posts": 13
     },
     {
       "id": "account_types",
@@ -213,10 +213,10 @@
     },
     {
       "file": "weeks/2026-W49.json",
-      "max_date": "2026-12-01T08:00:00Z",
+      "max_date": "2026-12-02T04:57:47Z",
       "min_date": "2026-11-29T15:53:16Z",
-      "posts": 35,
-      "relevant_posts": 1,
+      "posts": 49,
+      "relevant_posts": 2,
       "week": "2026-W49"
     }
   ]

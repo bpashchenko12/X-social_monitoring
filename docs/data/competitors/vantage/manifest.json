@@ -4,9 +4,9 @@
     "id": "vantage",
     "name": "Vantage"
   },
-  "generated_at": "2026-12-01T16:32:52Z",
-  "latest_post_at": "2026-12-01T08:33:09Z",
-  "pending_enrichment": 0,
+  "generated_at": "2026-12-02T08:43:15Z",
+  "latest_post_at": "2026-12-02T08:13:15Z",
+  "pending_enrichment": 1,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -36,7 +36,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 29
+      "posts": 30
     },
     {
       "id": "campaigns",
@@ -69,7 +69,7 @@
         "イベント"
       ],
       "name": "Competitions & Events",
-      "posts": 4
+      "posts": 5
     },
     {
       "id": "environment",
@@ -109,7 +109,7 @@
         "決済"
       ],
       "name": "Deposit & Withdrawal",
-      "posts": 14
+      "posts": 15
     },
     {
       "id": "account_types",
@@ -188,10 +188,10 @@
     },
     {
       "file": "weeks/2026-W49.json",
-      "max_date": "2026-12-01T08:33:09Z",
+      "max_date": "2026-12-02T08:13:15Z",
       "min_date": "2026-11-29T15:02:39Z",
-      "posts": 196,
-      "relevant_posts": 2,
+      "posts": 317,
+      "relevant_posts": 3,
       "week": "2026-W49"
     }
   ]

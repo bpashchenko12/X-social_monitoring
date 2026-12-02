@@ -4,9 +4,9 @@
     "id": "xs",
     "name": "XS"
   },
-  "generated_at": "2026-12-01T16:32:53Z",
-  "latest_post_at": "2026-12-01T08:31:44Z",
-  "pending_enrichment": 0,
+  "generated_at": "2026-12-02T08:43:15Z",
+  "latest_post_at": "2026-12-02T08:30:23Z",
+  "pending_enrichment": 3,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -35,7 +35,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 74
+      "posts": 77
     },
     {
       "id": "campaigns",
@@ -111,7 +111,7 @@
         "ウォレット"
       ],
       "name": "Deposit & Withdrawal",
-      "posts": 22
+      "posts": 25
     },
     {
       "id": "account_types",
@@ -135,7 +135,7 @@
         "口座"
       ],
       "name": "Account Types",
-      "posts": 18
+      "posts": 19
     }
   ],
   "weeks": [
@@ -197,10 +197,10 @@
     },
     {
       "file": "weeks/2026-W49.json",
-      "max_date": "2026-12-01T08:31:44Z",
+      "max_date": "2026-12-02T08:30:23Z",
       "min_date": "2026-11-29T15:00:04Z",
-      "posts": 240,
-      "relevant_posts": 2,
+      "posts": 388,
+      "relevant_posts": 5,
       "week": "2026-W49"
     }
   ]

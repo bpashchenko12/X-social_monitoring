@@ -1,69 +1,67 @@
 {
-  "degraded": [
-    "34 posts are still pending translation (threshold 25)"
-  ],
+  "degraded": [],
   "enrich": null,
   "errors": [],
-  "exit_code": 3,
-  "finished_at": "2026-12-02T08:43:16Z",
+  "exit_code": 0,
+  "finished_at": "2026-12-02T16:33:10Z",
   "gates": {
     "errors": [],
     "warnings": []
   },
-  "last_success_at": "2026-12-02T08:43:16Z",
+  "last_success_at": "2026-12-02T16:33:10Z",
   "last_sweep_at": "2026-11-30T08:40:43Z",
   "mode": "incremental",
   "notes": [
-    "LLM translation is switched off (llm.enabled=false): 47 post(s) wait for manual translation (enrich-export / enrich-import)"
+    "competitors and the industry feed were not scraped in this run (they are refreshed once a day, in the morning run)",
+    "LLM translation is switched off (llm.enabled=false): 3 post(s) wait for manual translation (enrich-export / enrich-import)"
   ],
-  "pending_after": 47,
-  "pending_industry": 13,
-  "scope": "all",
+  "pending_after": 3,
+  "scope": "xm",
   "scrape": {
     "budget_stopped": false,
     "capped": [],
     "failed": [],
-    "items": 1336,
-    "ok": 42,
-    "requests": 42,
-    "spent_usd": 0.6212,
+    "items": 407,
+    "ok": 6,
+    "requests": 6,
+    "spent_usd": 0.121,
     "window_days": 2
   },
-  "started_at": "2026-12-02T08:30:04Z",
-  "status": "degraded",
+  "started_at": "2026-12-02T16:30:04Z",
+  "status": "ok",
   "stores": {
     "exness": {
-      "pending": 2,
+      "pending": 0,
       "posts": 1727,
       "relevant": 213
     },
     "hfm": {
-      "pending": 6,
+      "pending": 0,
       "posts": 2244,
       "relevant": 149
     },
     "industry": {
-      "pending": 13,
+      "pending": 0,
       "posts": 1117,
       "relevant": 409
     },
     "titanfx": {
-      "pending": 1,
+      "pending": 0,
       "posts": 2890,
       "relevant": 150
     },
     "vantage": {
-      "pending": 1,
+      "pending": 0,
       "posts": 5588,
       "relevant": 30
     },
     "xm": {
-      "pending": 21,
-      "posts": 5936,
-      "relevant": 502
+      "pending": 3,
+      "posts": 6031,
+      "relevant": 505
     },
     "xs": {
-      "pending": 3,
+      "pending": 0,
       "posts": 4975,
       "relevant": 77
     }

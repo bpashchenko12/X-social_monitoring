@@ -1626,11 +1626,11 @@
       "account_handle": "kaigaitoushibiz",
       "account_name": "FXCodex.com （ex. みんなで海外FX.com ）",
       "bookmarks": 32,
-      "content_en": null,
+      "content_en": "Following iForex, Titan FX and others, we have started new account-opening bonuses for overseas FX, exclusive to FXCodex. com 🔰\n\nWeTrade　$50 (about ¥8,000) 🆕\n\niForex　¥20,000\n\nTitanFX　¥4,000　and more\n\n※Calculated at $1 = ¥160\n\nFree sign-up bonuses are not just from XM, HFM, Axiory and the like! WeTrade too! https://t.co/hUEbAU3Cp6",
       "content_original": "アイフォレックスやタイタンFXなどに続いて、FXCodex. com限定の海外FXの新しい口座開設ボーナスを開始🔰\n\nWeTrade　50ドル（約8000円）🆕\n\niForex　2万円\n\nTitanFX　4000円　など\n\n※ドル円を1ドル160円で計算\n\n無料の登録ボーナスは、XMやHFM、アキシオリーなどだけじゃない！ウィートレードでも！ https://t.co/hUEbAU3Cp6",
       "created_at": "2026-12-02T05:26:37Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-03T09:28:39Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-03T08:37:18Z",
       "id": "2127997844661358915",
@@ -1645,7 +1645,7 @@
       "relevant": true,
       "replies": 2,
       "retweets": 4,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {
         "account_types": [
           "口座"
@@ -2070,11 +2070,11 @@
       "account_handle": "eatraderslabo",
       "account_name": "EA Traders Laboの中の人＠年利100％のEAを無料で配布中",
       "bookmarks": 5,
-      "content_en": null,
+      "content_en": "#ParallelScalper performance report\n\nResults of the EA \"Parallel Scalper\", currently running a public forward test on TitanFX ↓\n\nStarting from April 8, 2025 with 1,000,000 in operation, the profit has reached 2,654,168 (265.4%) ✨\n\nAUDCAD price movement has since calmed down and profits keep steadily rising 💡 A market like this all the time would be ideal ^ ^\n\nTrade history is also public via the link in my profile ^ ^ https://t.co/Fso2GDI2N7",
       "content_original": "#ParallelScalper成果報告\n\n現在TitanFXでフォワード公開中のEA「Parallel Scalper」の運用結果↓\n\n2025年4月8日から100万の稼働で2,654,168（265.4%）の利益に✨\n\nAUDCADの値動きはその後落ち着き着実に利益が続伸中💡ずっとこんな相場が理想ですね ^ ^\n\nプロフのリンクで取引履歴も公開中^ ^ https://t.co/Fso2GDI2N7",
       "created_at": "2026-12-03T06:40:05Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-03T09:28:39Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-03T08:37:18Z",
       "id": "2128378722466374018",
@@ -2089,7 +2089,7 @@
       "relevant": true,
       "replies": 1,
       "retweets": 2,
-      "sentiment": null,
+      "sentiment": "Positive",
       "topic_hits": {
         "environment": [
           "EA"

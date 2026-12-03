@@ -4,8 +4,8 @@
     "id": "xs",
     "name": "XS"
   },
-  "generated_at": "2026-12-02T16:33:09Z",
-  "latest_post_at": "2026-12-02T08:30:23Z",
+  "generated_at": "2026-12-03T08:45:15Z",
+  "latest_post_at": "2026-12-03T08:37:13Z",
   "pending_enrichment": 0,
   "schema_version": 1,
   "search": {
@@ -197,9 +197,9 @@
     },
     {
       "file": "weeks/2026-W49.json",
-      "max_date": "2026-12-02T08:30:23Z",
+      "max_date": "2026-12-03T08:37:13Z",
       "min_date": "2026-11-29T15:00:04Z",
-      "posts": 388,
+      "posts": 513,
       "relevant_posts": 5,
       "week": "2026-W49"
     }

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T09:56:11Z",
-  "latest_post_at": "2026-12-04T09:13:05Z",
-  "pending_enrichment": 1,
+  "generated_at": "2026-12-04T16:34:36Z",
+  "latest_post_at": "2026-12-04T15:51:20Z",
+  "pending_enrichment": 2,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -30,7 +30,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 517
+      "posts": 518
     },
     {
       "id": "campaigns",
@@ -89,7 +89,7 @@
         "クレジットカード"
       ],
       "name": "Deposit & Withdrawal",
-      "posts": 193
+      "posts": 194
     },
     {
       "id": "account_types",
@@ -201,10 +201,10 @@
     },
     {
       "file": "weeks/2026-W49.json",
-      "max_date": "2026-12-04T09:13:05Z",
+      "max_date": "2026-12-04T15:51:20Z",
       "min_date": "2026-11-29T15:16:47Z",
-      "posts": 735,
-      "relevant_posts": 46,
+      "posts": 748,
+      "relevant_posts": 47,
       "week": "2026-W49"
     }
   ]

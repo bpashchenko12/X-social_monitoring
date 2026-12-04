@@ -4,9 +4,9 @@
     "id": "titanfx",
     "name": "Titan FX"
   },
-  "generated_at": "2026-12-04T08:58:40Z",
-  "latest_post_at": "2026-12-03T08:10:19Z",
-  "pending_enrichment": 0,
+  "generated_at": "2026-12-04T09:56:11Z",
+  "latest_post_at": "2026-12-04T08:07:37Z",
+  "pending_enrichment": 3,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -35,7 +35,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 152
+      "posts": 155
     },
     {
       "id": "campaigns",
@@ -51,7 +51,7 @@
         "入金キャンペーン"
       ],
       "name": "Campaigns & Cashback",
-      "posts": 20
+      "posts": 22
     },
     {
       "id": "competitions",
@@ -90,7 +90,7 @@
         "Zero Point"
       ],
       "name": "Trading Environment",
-      "posts": 15
+      "posts": 17
     },
     {
       "id": "deposit_withdrawal",
@@ -127,7 +127,7 @@
         "口座"
       ],
       "name": "Account Types",
-      "posts": 11
+      "posts": 12
     }
   ],
   "weeks": [
@@ -213,10 +213,10 @@
     },
     {
       "file": "weeks/2026-W49.json",
-      "max_date": "2026-12-03T08:10:19Z",
+      "max_date": "2026-12-04T08:07:37Z",
       "min_date": "2026-11-29T15:53:16Z",
-      "posts": 69,
-      "relevant_posts": 4,
+      "posts": 75,
+      "relevant_posts": 7,
       "week": "2026-W49"
     }
   ]

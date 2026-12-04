@@ -11,7 +11,7 @@ from tests.support import FakeLLM, mkpost, read_posts, write_posts
 
 CFG = load_config()
 ACFG = auto.load_automation()
-ACFG = dict(ACFG, llm=dict(ACFG["llm"], enabled=True))  # tests exercise the LLM path whatever the live config says
+ACFG = dict(ACFG, llm=dict(ACFG["llm"], enabled=True), scrape_workers=1)  # tests exercise the LLM path and a sequential scrape whatever the live config says
 UTC = timezone.utc
 NOW = datetime(2026, 11, 10, 22, 30, tzinfo=UTC)  # Wed 07:30 JST
 GLOSS = {"terms": {}, "keep": []}

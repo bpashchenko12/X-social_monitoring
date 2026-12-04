@@ -14,6 +14,7 @@ import glob
 import json
 import os
 import shutil
+from concurrent.futures import ThreadPoolExecutor
 import tempfile
 from argparse import Namespace
 from datetime import datetime, time, timedelta
@@ -247,6 +248,30 @@ def _fetch_xm_query(cfg, q, ns, token, since_dt, weeks_dir):
     return meta["cost_usd"]
 
 
+def _prefetch(cfg, comp, today, since, max_age_hours, token, workers):
+    """Run the Apify calls concurrently to warm the raw cache (each call is slow but cheap). The sequential
+    pass in `scrape_live` then reads the cache, so store writes stay single-threaded and any failure is
+    still reported there (errors are ignored here)."""
+    if workers <= 1:
+        return
+    jobs = [(cfg, dict(q["input"]), f"xm/{q['id']}") for q in build_queries(cfg, today, since)]
+    if comp:
+        for c in competitors.all_brand_cfgs(cfg, comp):
+            bid = c["brand"]["id"]
+            jobs += [(c, dict(q["input"]), f"{bid}/{q['id']}") for q in build_queries(c, today)]
+
+    def one(job):
+        c, inp, qid = job
+        try:
+            apify.fetch_items(c["actor"], inp, c, token, yes=True, refresh=False, query_id=qid,
+                              max_age_hours=max_age_hours)
+        except Exception:  # noqa: BLE001 - the sequential pass retries and reports it
+            pass
+
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        list(ex.map(one, jobs))
+
+
 def scrape_live(cfg, comp, acfg, mode, today, token):
     """Fetch XM then every competitor, one query at a time so a single failure costs one query.
     Uses a window-overridden COPY of the config; the canonical `cfg` is untouched."""
@@ -270,6 +295,7 @@ def scrape_live(cfg, comp, acfg, mode, today, token):
         except Exception as e:  # noqa: BLE001 - one failed query must not stop the others
             res["failed"].append({"unit": unit, "error": alert.scrub(f"{type(e).__name__}: {e}")[:300]})
 
+    _prefetch(fetch_cfg, comp, today, since, ns.max_age_hours, token, int(acfg.get("scrape_workers", 1)))
     for q in build_queries(fetch_cfg, today, since):
         attempt(f"xm/{q['id']}", lambda q=q: _fetch_xm_query(fetch_cfg, q, ns, token, since_dt, WEEKS_DIR))
     if comp:

@@ -4,8 +4,8 @@
     "id": "titanfx",
     "name": "Titan FX"
   },
-  "generated_at": "2026-12-04T16:34:37Z",
-  "latest_post_at": "2026-12-04T08:07:37Z",
+  "generated_at": "2026-12-05T09:01:45Z",
+  "latest_post_at": "2026-12-04T08:33:23Z",
   "pending_enrichment": 3,
   "schema_version": 1,
   "search": {
@@ -213,9 +213,9 @@
     },
     {
       "file": "weeks/2026-W49.json",
-      "max_date": "2026-12-04T08:07:37Z",
+      "max_date": "2026-12-04T08:33:23Z",
       "min_date": "2026-11-29T15:53:16Z",
-      "posts": 75,
+      "posts": 77,
       "relevant_posts": 7,
       "week": "2026-W49"
     }

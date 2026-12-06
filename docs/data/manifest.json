@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T16:34:38Z",
-  "latest_post_at": "2026-12-05T14:23:11Z",
-  "pending_enrichment": 8,
+  "generated_at": "2026-12-06T09:01:50Z",
+  "latest_post_at": "2026-12-06T08:15:09Z",
+  "pending_enrichment": 11,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -30,7 +30,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 524
+      "posts": 527
     },
     {
       "id": "campaigns",
@@ -76,7 +76,7 @@
         "IB"
       ],
       "name": "Trading Environment",
-      "posts": 101
+      "posts": 102
     },
     {
       "id": "deposit_withdrawal",
@@ -201,10 +201,10 @@
     },
     {
       "file": "weeks/2026-W49.json",
-      "max_date": "2026-12-05T14:23:11Z",
+      "max_date": "2026-12-06T08:15:09Z",
       "min_date": "2026-11-29T15:16:47Z",
-      "posts": 786,
-      "relevant_posts": 53,
+      "posts": 793,
+      "relevant_posts": 56,
       "week": "2026-W49"
     }
   ]

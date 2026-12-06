@@ -4,8 +4,8 @@
     "id": "hfm",
     "name": "HFM"
   },
-  "generated_at": "2026-12-05T16:34:39Z",
-  "latest_post_at": "2026-12-05T01:11:34Z",
+  "generated_at": "2026-12-06T09:01:50Z",
+  "latest_post_at": "2026-12-06T03:46:36Z",
   "pending_enrichment": 8,
   "schema_version": 1,
   "search": {
@@ -218,9 +218,9 @@
     },
     {
       "file": "weeks/2026-W49.json",
-      "max_date": "2026-12-05T01:11:34Z",
+      "max_date": "2026-12-06T03:46:36Z",
       "min_date": "2026-11-29T16:54:15Z",
-      "posts": 140,
+      "posts": 142,
       "relevant_posts": 22,
       "week": "2026-W49"
     }

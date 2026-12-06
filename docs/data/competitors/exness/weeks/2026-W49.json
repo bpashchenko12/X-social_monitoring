@@ -8727,10 +8727,10 @@
       "url_clicks": null
     },
     "2129020824451788873": {
-      "account_followers": 681,
+      "account_followers": 931,
       "account_handle": "futsu_no_nikki",
       "account_name": "ふつうのサラリーマンの日記",
-      "bookmarks": 23,
+      "bookmarks": 37,
       "content_en": null,
       "content_original": "海外FXなんて手を出すべきじゃなかった\n\n・ゲムフォレックス\n元手資金＋利益全て出金されないまま倒産\n\n・HFM\n詐欺キャンペーン\n\n・ビットキャッスル\n出金拒否＋詐欺キャンペーン\n\n・ヴァンテージ\nエラー起こり過ぎ操作性悪過ぎ\n\n・エクスネス\n出金に時間かかり過ぎ",
       "created_at": "2026-12-05T01:11:34Z",
@@ -8740,16 +8740,16 @@
       "first_seen": "2026-12-05T08:43:34Z",
       "id": "2129020824451788873",
       "image_url": null,
-      "impressions": 15105,
+      "impressions": 37761,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-05T08:43:35Z",
-      "likes": 59,
-      "metrics_updated_at": "2026-12-05T08:43:35Z",
-      "quotes": 3,
+      "last_seen": "2026-12-06T08:43:40Z",
+      "likes": 100,
+      "metrics_updated_at": "2026-12-06T08:43:40Z",
+      "quotes": 5,
       "relevant": true,
-      "replies": 4,
-      "retweets": 3,
+      "replies": 16,
+      "retweets": 6,
       "sentiment": null,
       "topic_hits": {
         "campaigns": [
@@ -8784,7 +8784,7 @@
       "impressions": null,
       "is_promo": false,
       "lang": null,
-      "last_seen": "2026-12-05T08:43:35Z",
+      "last_seen": "2026-12-06T08:43:39Z",
       "likes": 0,
       "metrics_updated_at": "2026-12-05T08:43:35Z",
       "quotes": 0,
@@ -8796,6 +8796,48 @@
         "competitions"
       ],
       "url": "https://x.com/i/status/2129061459976204517",
+      "url_clicks": null
+    },
+    "2129068178697531687": {
+      "account_followers": 2045,
+      "account_handle": "crypto_893",
+      "account_name": "まるふじ🐧くりぷとやくざ",
+      "bookmarks": 2,
+      "content_en": null,
+      "content_original": "🔥🔥🔥BTC上昇相場はエクスネスで🔥🔥🔥\n\n✅スプレッド（取引手数料）7ドル\n\n✅スワップ（資金調達手数料）永久0\n\n取引コストが圧倒的に安いのがエクスネス\n世界最大手のCFDブローカー\n\n取引コストが安いためインフルエンサーは報酬がやすくなってしまうためエクスネスの宣伝はしません\n\n入出金に関しても自動入出金システムで即時\n\nスキャルピングもスイングもエクスネスで\n\nBTCに関してはどこよりも特化しています\n\n入出金に関してもビットバンク間でTRXを直接いけます\n\n是非ご登録ください\n\n📍登録はこちら💁\n\nhttps://t.co/GRgAfXuKUv\n\nパートナーコード　woah87vh8n",
+      "created_at": "2026-12-05T04:19:44Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-06T08:43:37Z",
+      "id": "2129068178697531687",
+      "image_url": null,
+      "impressions": 1563,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-06T08:43:40Z",
+      "likes": 12,
+      "metrics_updated_at": "2026-12-06T08:43:40Z",
+      "quotes": 1,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金",
+          "入出金"
+        ],
+        "environment": [
+          "スプレッド"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/crypto_893/status/2129068178697531687",
       "url_clicks": null
     },
     "2129112718435377203": {
@@ -8922,6 +8964,45 @@
       "url": "https://x.com/i/status/2129123823853391896",
       "url_clicks": null
     },
+    "2129128497633517702": {
+      "account_followers": 2708,
+      "account_handle": "ATSUUFX",
+      "account_name": "ATSUSHI",
+      "bookmarks": 59,
+      "content_en": null,
+      "content_original": "すてぶるペイを海外ブローカーが導入したのが少し話題になってますが、金商法や資金決済法に違反している可能性があります。\n\n現行のJPYC EXからセルフウォレットに着金、あとは利用者が他のトークンに変えて自己責任でブローカーへ送金であれば現在の法律では安全に送れます。\n\nすてぶるペイは直接ブローカーに送ることになるので、違法性が高そうです。\n\nまた加盟店決済サービスなので本来は商品やサービスで支払う利用です。証拠金の入出金に利用すること自体がアウトになるかと。\n\n最も楽なのはバイナンスジャパンなどを利用して、VASPにXMやエクスネスが登録されているブローカーに直接送付することです。トラベルルールに沿って送付しているので安全に送れます。",
+      "created_at": "2026-12-05T08:19:25Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-06T08:43:37Z",
+      "id": "2129128497633517702",
+      "image_url": null,
+      "impressions": 11739,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-06T08:43:40Z",
+      "likes": 65,
+      "metrics_updated_at": "2026-12-06T08:43:40Z",
+      "quotes": 2,
+      "relevant": true,
+      "replies": 3,
+      "retweets": 11,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金",
+          "着金",
+          "入出金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/ATSUUFX/status/2129128497633517702",
+      "url_clicks": null
+    },
     "2129131372908597329": {
       "account_followers": null,
       "account_handle": "",
@@ -8951,6 +9032,38 @@
         "macro"
       ],
       "url": "https://x.com/i/status/2129131372908597329",
+      "url_clicks": null
+    },
+    "2129135575588565406": {
+      "account_followers": 2046,
+      "account_handle": "crypto_893",
+      "account_name": "まるふじ🐧くりぷとやくざ",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "CEXでロングした場合のFR徴収\n\n価格上昇分は考慮してないので実際はもっと取られる\n\n価格が倍になればFR徴収額は倍になる\n価格が3倍になればFR徴収額は3倍になる\n\nそれでもあなたはエクスネスを使いませんか？",
+      "created_at": "2026-12-05T08:47:33Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-06T08:43:37Z",
+      "id": "2129135575588565406",
+      "image_url": null,
+      "impressions": 1043,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-06T08:43:37Z",
+      "likes": 11,
+      "metrics_updated_at": "2026-12-06T08:43:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {},
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/crypto_893/status/2129135575588565406",
       "url_clicks": null
     }
   },

@@ -4,9 +4,9 @@
     "id": "exness",
     "name": "Exness"
   },
-  "generated_at": "2026-12-05T16:34:39Z",
-  "latest_post_at": "2026-12-05T08:30:51Z",
-  "pending_enrichment": 2,
+  "generated_at": "2026-12-06T09:01:51Z",
+  "latest_post_at": "2026-12-05T08:47:33Z",
+  "pending_enrichment": 5,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -34,7 +34,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 221
+      "posts": 224
     },
     {
       "id": "campaigns",
@@ -87,7 +87,7 @@
         "IB"
       ],
       "name": "Trading Environment",
-      "posts": 47
+      "posts": 48
     },
     {
       "id": "deposit_withdrawal",
@@ -104,7 +104,7 @@
         "決済"
       ],
       "name": "Deposit & Withdrawal",
-      "posts": 66
+      "posts": 68
     },
     {
       "id": "account_types",
@@ -209,10 +209,10 @@
     },
     {
       "file": "weeks/2026-W49.json",
-      "max_date": "2026-12-05T08:30:51Z",
+      "max_date": "2026-12-05T08:47:33Z",
       "min_date": "2026-11-29T15:03:45Z",
-      "posts": 286,
-      "relevant_posts": 12,
+      "posts": 289,
+      "relevant_posts": 15,
       "week": "2026-W49"
     }
   ]

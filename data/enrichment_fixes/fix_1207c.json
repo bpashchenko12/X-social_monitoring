@@ -1,0 +1,62 @@
+[
+ {
+  "scope": "xm",
+  "id": "2129365956153549100",
+  "sentiment": "Neutral",
+  "content_en": "【Summary of withdrawing XM affiliate rewards】\n\nTo withdraw affiliate rewards from XM, you can do it with a simple procedure from the partner management screen😃\n \nIn practice there are two options, wire transfer or BitWallet, and I explain the pros and cons of each❌⭕️\n\nDetails→https://t.co/EuLHyRe0aZ https://t.co/BY8ISyF8DT"
+ },
+ {
+  "scope": "xm",
+  "id": "2129858630816260220",
+  "sentiment": "Neutral",
+  "content_en": "With a volatility that naturally has a 70-dollar range, running at full operation, 'Ultima' is steadily ticking out profits in calm conditions and it's numbing my senses lol\n\nI'll do my best to get it to everyone soon!\n\n【Public demo account】\n23860551\nXMTrading-Demo3\nAbcd.123\n\n#Ultima https://t.co/PgQRRlPlSc"
+ },
+ {
+  "scope": "hfm",
+  "id": "2129763588449730572",
+  "sentiment": "Neutral",
+  "content_en": "There's an HFM bonus too, and since I quit my night-shift side job and have no money, I want to run a semi-discretionary EA, but even depositing has become a hassle and I can't get restarted...\n\nIs this the result of the gambling-addiction treatment?"
+ },
+ {
+  "scope": "xs",
+  "id": "2129491636300484719",
+  "sentiment": "Positive",
+  "content_en": "Which exchange is best ultimately depends on the person's trading style.\n\nSo I don't reject domestic ones either.\n\nI was originally a domestic user too, using GMO Coin and DMM Coin.\n\nBut after I lost all trust in domestic operators, I moved to BitMEX, the predecessor of today's Bybit, and when I could no longer use that, to Bybit.\n\nThen from there I moved to Exness and have been using it as my main ever since.\n\nRecently XS in particular wasn't an environment I wanted to trade in, but as the gold conditions kept getting extremely good, I'm using that thoroughly too.\n\nThe reasons I use overseas instead of domestic:\n\n1. Zero-cut and no margin calls are huge\nThe peace of mind of not carrying a negative balance beyond your account balance even if the market moves suddenly is extremely important when trading.\n\n2. Overwhelmingly low costs\nDomestic operators are protected by the government so there's no competition, but overseas operators compete fiercely at the margin.\n\nSo spreads keep getting tighter, and including cashback the effective cost is extremely low.\n\nAs long as you clear the biggest bottleneck of using overseas operators, \"can you actually withdraw (especially large amounts)\", choosing overseas with zero-cut and low costs is the natural outcome."
+ },
+ {
+  "scope": "industry",
+  "id": "2129203888796602500",
+  "sentiment": "Positive",
+  "content_en": "The overseas FX 100% bonus festival, we're doing it again this month!\n\nTraders who open an account with MakeCapital this month can also get a 100% bonus with a cushion⛄\n\nWe run this regularly, but MakeCapital has had no withdrawal troubles! There is also Japanese customer support on X🎧\n\nNow that USDJPY has exceeded 160 yen per dollar, start FX! https://t.co/ewwndpCiKY"
+ },
+ {
+  "scope": "industry",
+  "id": "2129466257934303698",
+  "sentiment": "Negative",
+  "content_en": "Confirming the deposit and having it arrive in a self-wallet from JPYC EX.\n\n↑ That is as far as JPYC's job goes.\n\nAfter that, the user swaps and sends it to an overseas broker at their own responsibility as secondary circulation\n\n↑ This is the self-responsibility Okabe-san talks about.\n\nIn this form as it exists now, things are sorted out within current law.\n\nSkipping that process, so that\ndeposit ⇔ arriving directly at the broker,\n\nbecomes the cross-border collection agency issue that has been much talked about so far,\n\nand it is highly likely to be judged as \"receiving payments in Japan on behalf of an overseas operator\".\n\nPayment of FX (derivative) margin has been removed from the exemptions by the cabinet office ordinance, so it is a type subject to fund transfer business regulation.\n\nI think users should decide whether to use it on the assumption that it is highly likely the FSA will point it out sooner or later.\n\nIt is wonderful that new options are increasing, but this case seemed not to resolve the concerns the overseas FX community has had so far."
+ },
+ {
+  "scope": "industry",
+  "id": "2129521269163114962",
+  "sentiment": "Negative",
+  "content_en": "December, the month where you keep your assets is put in question\n\nSince December began, the scenery has changed one after another\n\nAbout three weeks after the announcement, Rakuten Securities finally explained the cause of the leak\nThe content was not a story that the attack was sophisticated\nIt was a story that the company's own rules were not being followed\n\nIn the same early December, the foundation of the mechanism for putting money into overseas FX also switched\n\nAnd the Nikkei average rose to near 62,000 yen and swung to 59,944 yen by the end of the week\nPrecisely because the market is at a high, \"where to keep your assets\" weighs more than \"what to buy\"\n\n■ What is known so far about the Rakuten Securities leak\n\nThe timeline is as follows\nNovember 17: first report\nNovember 24: second report\nDecember 4: third report\n\nWhat leaked was about 4.41 million items of personal information including names and addresses\nOf those, about 1.19 million were the application-time information of people who did not open an account\n\nLeaks limited to login IDs and the like affected about 11.98 million accounts\n\nThe third report gave two causes\n\nOne was a hole in the defenses of the test environment\nA weakness in an API provided by an external vendor was exploited and a malicious program was embedded\nThe setting to block access that does not go through the firewall was missing in some places\nThe attack began on October 27, and the data was taken out on\nNovember 11 and November 15 to 16\nThe company noticed on November 16, after it had been taken out\n\nThe other was a human problem\nWhen using unprocessed production customer data for testing, internal rules required applying for an exception in advance and taking protective measures\nThis time, that application had not been filed\n\nThere were rules but they weren't followed\n\nOn compensation, it said it would \"consider damage compensation according to each customer's circumstances if damage occurs to deposited assets\". No amount, method or deadline has been presented\n\nWhether to pay a uniform sympathy payment has not been decided\n\nNo press conference has been held even once\nThe Nikkei on December 1 reported that even among major shareholder Mizuho Financial Group there are voices urging a press conference\n\nCustomers' assets have already started to move\n\nAn SBI Securities executive revealed \"there was an asset transfer of several hundred million yen per case from Rakuten Securities\"\n\nRight after announcing the leak, Rakuten Securities made the withdrawal fee for moving investment trusts to other companies (3,300 yen per fund) free\n\nThe response to ease anxiety has ended up widening the exit\n\nThe number of people wishing to join the class action exceeded 85,300 as of December 4. Whether to file the suit will reportedly be decided within this month\n\nThe new services are not in step either\nThe permanent store in Shibuya remains postponed\nFor \"23-hour a day trading\" of US stocks, starting tomorrow December 7 at SBI Securities, Monex Securities and Matsui Securities, only Rakuten Securities has no start date\n\n■ The overseas FX environment has changed too\n\nAnother change is how money gets into overseas FX\n\nUnder the revised Payment Services Act that took effect in June 2026, cross-border collection agency is treated as foreign exchange transactions\nand registration as a fund transfer business became required\nA collection agent is a company that receives deposits from users in Japan on behalf of an overseas operator\n\nThe transitional measures for companies already operating before enforcement ended on November 30\n\nFrom December 1, a collection agent that has neither registered nor applied is operating unregistered\n\nThe FSA has publicly said that registration is not permitted for collection agents for unregistered overseas FX operators\n\nBank transfers themselves have not been uniformly banned\n\nThere is no rule punishing the users themselves either\n\nBut the foundation that has supported the mechanism for easily depositing using domestic bank accounts has definitely become thinner from this December\n\nTo begin with, dealing with unregistered overseas operators is outside the domestic investor protection framework\nEven if a withdrawal dispute arises, there is no system to protect you\nTaxes on profits are also not separate taxation like with registered domestic operators,\nbut are treated as comprehensive taxation\n\nThis is not a story recommending overseas FX\nIt's the opposite. When the entrance narrows, the remaining entrances become more dangerous\nThe most dangerous thing is moving money with the old mindset without knowing the environment has changed\n\n■ The weight of where you keep assets\n\nThe Nikkei average reached 62,157 yen intraday on December 4\nFriday's close was 59,944 yen\nIt is at a high level and a market with big swings continues\nNISA purchases totaled about 6.5 trillion yen across 10 securities companies\nin just the three months from January to March this year\nBoth the number of people starting to invest and the amount of money moving are different from a few years ago\n\nWhen the market is rising, attention tends to go to \"what to buy\" in the short term\n\nBut what this Rakuten Securities incident showed may be the weight of \"where you keep it\"\nIf an accident happens where you keep it,\neven if your market read is right, your assets and information get damaged\n\nFrom now on, \"how information is handled\" and \"how they explain themselves in an accident\" will enter the yardstick for choosing a securities company or operator\n\nNot holding a press conference\nNot presenting the form of compensation\nThat response itself becomes material for customers choosing their next place to keep assets\n\nThe fact that money has actually started to move\nis the proof, I think\n\nYou have to read the market yourself\nBut you can choose where to keep your assets\n\nI feel December became a month when the weight of that choice suddenly became visible"
+ },
+ {
+  "scope": "industry",
+  "id": "2129541835999834451",
+  "sentiment": "Neutral",
+  "content_en": "【Overseas FX】Explaining XS's 5,000 yen account opening bonus & 10,000 yen first deposit bonus【Latest as of December 2026】 https://t.co/E1hdgk3CNl #海外FX #新規口座開設ボーナス from @manbou_sousai"
+ },
+ {
+  "scope": "industry",
+  "id": "2129585724953637342",
+  "sentiment": "Positive",
+  "content_en": "I think the businesses Stable Pay envisions as adopters are ones that find it hard to adopt existing payment methods.\n\nEven for such businesses, if they use Japanese yen bank transfer as the entry point, they can receive payments from Japanese users who aren't used to crypto. That's where this service's value lies.\n\nSo someone like me who already deposits and withdraws in crypto is off target\n\nBut still, the main revenue source of overseas FX is customer deposits, so if the overseas FX population shrinks, the squeeze will come to both traders and affiliates\n\nAmong all that, I think the No. 1 most foolish thing is affiliates bashing services like Stable Pay with shallow knowledge"
+ },
+ {
+  "scope": "industry",
+  "id": "2129799848006402243",
+  "sentiment": "Positive",
+  "content_en": "XS's James is really doing his job\n\nI thought he was only in charge of hosting 💦\n\n【Overseas FX】Explaining XS's 5,000 yen account opening bonus & 10,000 yen first deposit bonus【Latest as of December 2026】 / https://t.co/E1hdgk3CNl https://t.co/si0DjbAHaq"
+ }
+]

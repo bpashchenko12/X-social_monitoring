@@ -1,5 +1,50 @@
 {
   "posts": {
+    "2129763588449730572": {
+      "account_followers": 8866,
+      "account_handle": "aza_qx",
+      "account_name": "ジュリアナ@借金返済哀歌",
+      "bookmarks": 0,
+      "content_en": "There's an HFM bonus too, and since I quit my night-shift side job and have no money, I want to run a semi-discretionary EA, but even depositing has become a hassle and I can't get restarted...\n\nIs this the result of the gambling-addiction treatment?",
+      "content_original": "HFMボーナスもあるし、夜勤バイト辞めてお金ないから半裁量EAを稼働させたいけど、入金すらめんどくさくなってなかなか再開できない…\n\nこれがギャン中治療の成果なのか。",
+      "created_at": "2026-12-07T02:23:03Z",
+      "enriched_at": "2026-12-07T10:22:28Z",
+      "enriched_by": "copilot",
+      "exclude_reason": null,
+      "first_seen": "2026-12-07T09:26:51Z",
+      "id": "2129763588449730572",
+      "image_url": null,
+      "impressions": 1574,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-07T09:26:51Z",
+      "likes": 13,
+      "metrics_updated_at": "2026-12-07T09:26:51Z",
+      "quotes": 1,
+      "relevant": true,
+      "replies": 2,
+      "retweets": 0,
+      "sentiment": "Neutral",
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ],
+        "environment": [
+          "EA"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/aza_qx/status/2129763588449730572",
+      "url_clicks": null
+    },
     "2129767642852651048": {
       "account_followers": null,
       "account_handle": "",

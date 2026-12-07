@@ -4,7 +4,7 @@
     "id": "xs",
     "name": "XS"
   },
-  "generated_at": "2026-12-07T09:17:33Z",
+  "generated_at": "2026-12-07T10:22:30Z",
   "latest_post_at": "2026-12-07T05:49:29Z",
   "pending_enrichment": 0,
   "schema_version": 1,
@@ -35,7 +35,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 91
+      "posts": 92
     },
     {
       "id": "campaigns",
@@ -52,7 +52,7 @@
         "特典"
       ],
       "name": "Campaigns & Cashback",
-      "posts": 15
+      "posts": 16
     },
     {
       "id": "competitions",
@@ -93,7 +93,7 @@
         "コピー取引"
       ],
       "name": "Trading Environment",
-      "posts": 35
+      "posts": 36
     },
     {
       "id": "deposit_withdrawal",
@@ -111,7 +111,7 @@
         "ウォレット"
       ],
       "name": "Deposit & Withdrawal",
-      "posts": 30
+      "posts": 31
     },
     {
       "id": "account_types",
@@ -135,7 +135,7 @@
         "口座"
       ],
       "name": "Account Types",
-      "posts": 23
+      "posts": 24
     }
   ],
   "weeks": [
@@ -199,8 +199,8 @@
       "file": "weeks/2026-W49.json",
       "max_date": "2026-12-06T13:56:12Z",
       "min_date": "2026-11-29T15:00:04Z",
-      "posts": 650,
-      "relevant_posts": 18,
+      "posts": 653,
+      "relevant_posts": 19,
       "week": "2026-W49"
     },
     {

@@ -3,16 +3,19 @@
   "enrich": null,
   "errors": [],
   "exit_code": 0,
-  "finished_at": "2026-12-07T09:17:33Z",
+  "finished_at": "2026-12-07T10:21:43Z",
   "gates": {
     "errors": [],
     "warnings": []
   },
-  "last_success_at": "2026-12-07T09:17:33Z",
+  "last_success_at": "2026-12-07T10:21:43Z",
   "last_sweep_at": "2026-11-30T08:40:43Z",
   "mode": "incremental",
-  "notes": [],
-  "pending_after": 0,
+  "notes": [
+    "LLM translation is switched off (llm.enabled=false): 10 post(s) wait for manual translation (enrich-export / enrich-import)"
+  ],
+  "pending_after": 10,
+  "pending_industry": 6,
   "scope": "all",
   "scrape": {
     "budget_stopped": false,
@@ -24,7 +27,7 @@
     "spent_usd": 0,
     "window_days": 2
   },
-  "started_at": "2026-12-07T09:17:31Z",
+  "started_at": "2026-12-07T10:21:41Z",
   "status": "ok",
   "stores": {
     "exness": {
@@ -33,14 +36,14 @@
       "relevant": 225
     },
     "hfm": {
-      "pending": 0,
-      "posts": 2310,
-      "relevant": 164
+      "pending": 1,
+      "posts": 2311,
+      "relevant": 165
     },
     "industry": {
-      "pending": 0,
-      "posts": 1161,
-      "relevant": 443
+      "pending": 6,
+      "posts": 1167,
+      "relevant": 449
     },
     "titanfx": {
       "pending": 0,
@@ -53,14 +56,14 @@
       "relevant": 32
     },
     "xm": {
-      "pending": 0,
-      "posts": 6305,
-      "relevant": 528
+      "pending": 2,
+      "posts": 6310,
+      "relevant": 530
     },
     "xs": {
-      "pending": 0,
-      "posts": 5250,
-      "relevant": 91
+      "pending": 1,
+      "posts": 5253,
+      "relevant": 92
     }
   }
 }

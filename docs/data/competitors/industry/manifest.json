@@ -5,8 +5,8 @@
     "kind": "industry",
     "name": "Overseas FX industry"
   },
-  "generated_at": "2026-12-07T09:17:33Z",
-  "latest_post_at": "2026-12-06T05:46:35Z",
+  "generated_at": "2026-12-07T10:22:31Z",
+  "latest_post_at": "2026-12-07T04:47:08Z",
   "pending_enrichment": 0,
   "schema_version": 1,
   "search": {
@@ -34,7 +34,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 443
+      "posts": 449
     },
     {
       "id": "campaigns",
@@ -53,7 +53,7 @@
         "賞金"
       ],
       "name": "Campaigns & Cashback",
-      "posts": 100
+      "posts": 103
     },
     {
       "id": "environment",
@@ -102,7 +102,7 @@
         "入出金制限"
       ],
       "name": "Deposit & Withdrawal",
-      "posts": 238
+      "posts": 244
     },
     {
       "id": "reputation",
@@ -128,7 +128,7 @@
         "利用規約"
       ],
       "name": "Reputation & Customer Experience",
-      "posts": 101
+      "posts": 103
     },
     {
       "id": "regulation",
@@ -161,7 +161,7 @@
         "消費者センター"
       ],
       "name": "Regulation, Fraud & Security",
-      "posts": 80
+      "posts": 82
     }
   ],
   "weeks": [
@@ -207,11 +207,19 @@
     },
     {
       "file": "weeks/2026-W49.json",
-      "max_date": "2026-12-06T05:46:35Z",
+      "max_date": "2026-12-06T14:36:17Z",
       "min_date": "2026-11-29T22:20:32Z",
-      "posts": 81,
-      "relevant_posts": 62,
+      "posts": 86,
+      "relevant_posts": 67,
       "week": "2026-W49"
+    },
+    {
+      "file": "weeks/2026-W50.json",
+      "max_date": "2026-12-07T04:47:08Z",
+      "min_date": "2026-12-07T04:47:08Z",
+      "posts": 1,
+      "relevant_posts": 1,
+      "week": "2026-W50"
     }
   ]
 }

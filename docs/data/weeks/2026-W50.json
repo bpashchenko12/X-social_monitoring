@@ -31,6 +31,37 @@
       "url": "https://x.com/i/status/2129612948897398921",
       "url_clicks": null
     },
+    "2129763758490911100": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-07T02:23:43Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no brand token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-07T10:12:13Z",
+      "id": "2129763758490911100",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-07T10:12:13Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-07T10:12:13Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/i/status/2129763758490911100",
+      "url_clicks": null
+    },
     "2129764966148497768": {
       "account_followers": 1650,
       "account_handle": "okayama_detune",
@@ -97,6 +128,74 @@
         "campaigns"
       ],
       "url": "https://x.com/i/status/2129799848006402243",
+      "url_clicks": null
+    },
+    "2129858630816260220": {
+      "account_followers": 1696,
+      "account_handle": "popro_fx",
+      "account_name": "popro",
+      "bookmarks": 2,
+      "content_en": "With a volatility that naturally has a 70-dollar range, running at full operation, 'Ultima' is steadily ticking out profits in calm conditions and it's numbing my senses lol\n\nI'll do my best to get it to everyone soon!\n\n【Public demo account】\n23860551\nXMTrading-Demo3\nAbcd.123\n\n#Ultima https://t.co/PgQRRlPlSc",
+      "content_original": "当たり前に70ドルの値幅のあるボラでフル稼働『Ultima』は無風で淡々と利益刻んできてて感覚が麻痺してくるw\n\n早く皆さんの元に届けられるように頑張ります！\n\n【公開デモ口座】\n23860551\nXMTrading-Demo3\nAbcd.123\n\n#Ultima https://t.co/PgQRRlPlSc",
+      "created_at": "2026-12-07T08:40:43Z",
+      "enriched_at": "2026-12-07T10:22:27Z",
+      "enriched_by": "copilot",
+      "exclude_reason": null,
+      "first_seen": "2026-12-07T10:16:44Z",
+      "id": "2129858630816260220",
+      "image_url": "https://pbs.twimg.com/media/HY7HILlbgAAFopc.jpg",
+      "impressions": 821,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-07T10:16:44Z",
+      "likes": 21,
+      "metrics_updated_at": "2026-12-07T10:16:44Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 1,
+      "sentiment": "Neutral",
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ]
+      },
+      "topics": [
+        "macro",
+        "account_types"
+      ],
+      "url": "https://x.com/popro_fx/status/2129858630816260220",
+      "url_clicks": null
+    },
+    "2129872672242962934": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-07T09:36:30Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no brand token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-07T10:12:13Z",
+      "id": "2129872672242962934",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-07T10:12:13Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-07T10:12:13Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/i/status/2129872672242962934",
       "url_clicks": null
     }
   },

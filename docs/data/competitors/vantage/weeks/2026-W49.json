@@ -14168,11 +14168,11 @@
       "account_handle": "TraderHAYA",
       "account_name": "HAYA＠FX投資家",
       "bookmarks": 2,
-      "content_en": null,
+      "content_en": "Someone asked \"which broker is good for Bitcoin in overseas FX?\", so I put together a summary.\n\nIn terms of spread TitanFX is excellent, but leverage is 100x.\n\nFor bonus accounts, Vantage Trading's spread is excellent and leverage is 1000x. The sell swap is 0 right now too.\n\nXS has 2-3 days of swap-free.\n\nWithout a bonus, XM's KIWAMI account is excellent in spread and leverage.\n\nEach of the three has good points, so I think it's best to use the account that suits you!",
       "content_original": "海外FXでビットコインはどこがいいの？と質問がありましたのでまとめました。\n\nスプレッド的にはTitanFXが優秀ですがレバレッジは100倍です。\n\nボーナス口座ではVantage Tradingのスプレッドが優秀でレバレッジも1000倍ですね。売りのスワップも今は0ですね。\n\nXSは2、3日のスワップフリーがあります。\n\nボーナス無しではXMの極口座がスプレッド、レバレッジ的に優秀ですね。\n\n三者三様で良い部分がありますので自分に合わせた口座を利用するのがよいと思います！",
       "created_at": "2026-12-03T22:13:36Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-07T09:15:28Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-04T09:42:39Z",
       "id": "2128613651200537031",
@@ -14187,7 +14187,7 @@
       "relevant": true,
       "replies": 1,
       "retweets": 1,
-      "sentiment": null,
+      "sentiment": "Positive",
       "topic_hits": {
         "account_types": [
           "口座"
@@ -15206,11 +15206,11 @@
       "account_handle": "futsu_no_nikki",
       "account_name": "ふつうのサラリーマンの日記",
       "bookmarks": 37,
-      "content_en": null,
+      "content_en": "I shouldn't have touched overseas FX\n\n・GEMFOREX\nWent bankrupt with the principal and all profits never withdrawn\n\n・HFM\nScam campaign\n\n・Bitcastle\nWithdrawal refusal + scam campaign\n\n・Vantage\nToo many errors, terrible usability\n\n・Exness\nWithdrawals take far too long",
       "content_original": "海外FXなんて手を出すべきじゃなかった\n\n・ゲムフォレックス\n元手資金＋利益全て出金されないまま倒産\n\n・HFM\n詐欺キャンペーン\n\n・ビットキャッスル\n出金拒否＋詐欺キャンペーン\n\n・ヴァンテージ\nエラー起こり過ぎ操作性悪過ぎ\n\n・エクスネス\n出金に時間かかり過ぎ",
       "created_at": "2026-12-05T01:11:34Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-07T09:15:28Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-05T08:52:37Z",
       "id": "2129020824451788873",
@@ -15225,7 +15225,7 @@
       "relevant": true,
       "replies": 16,
       "retweets": 6,
-      "sentiment": null,
+      "sentiment": "Negative",
       "topic_hits": {
         "campaigns": [
           "キャンペーン"

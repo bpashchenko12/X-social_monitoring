@@ -36,11 +36,11 @@
       "account_handle": "okayama_detune",
       "account_name": "パッキー @岡山サバゲー",
       "bookmarks": 0,
-      "content_en": null,
+      "content_en": "XM sold too 🎅\n\nWith this bonus boom?, I wonder if I should sell a bit more...,,,\n\n#ECのXMに近づく👣 https://t.co/RIuUOv1ymq",
       "content_original": "XMも売れました🎅\n\nこのボーナス景気？にもう少し何か売ろうかな、、、\n\n#ECのXMに近づく👣 https://t.co/RIuUOv1ymq",
       "created_at": "2026-12-07T02:28:31Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-07T09:15:27Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-07T08:34:37Z",
       "id": "2129764966148497768",
@@ -55,7 +55,7 @@
       "relevant": true,
       "replies": 0,
       "retweets": 0,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {
         "campaigns": [
           "ボーナス"

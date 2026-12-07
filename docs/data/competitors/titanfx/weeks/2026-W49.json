@@ -2101,11 +2101,11 @@
       "account_handle": "eatraderslabo",
       "account_name": "EA Traders Laboの中の人＠年利100％のEAを無料で配布中",
       "bookmarks": 5,
-      "content_en": null,
+      "content_en": "I received word from someone inside the Titan FX Research Lab that EA distribution to those who applied for the EA hadn't been done…💦\n\nIf there are others who were missed in distribution, I'd appreciate it if you could email or DM again m(_ _)m",
       "content_original": "Titan FX研究所の内部の方から連絡が来ましたが、EAの申請をくださった方へのEA配布ができていなかったようです…💦\n\n他にも配布漏れのある方がいらした際は、再度メールやDMをいただけますと幸いですm(_ _)m",
       "created_at": "2026-12-03T06:38:17Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-07T09:15:28Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-04T09:38:07Z",
       "id": "2128378268009349280",
@@ -2120,7 +2120,7 @@
       "relevant": true,
       "replies": 0,
       "retweets": 2,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {
         "environment": [
           "EA"
@@ -2268,11 +2268,11 @@
       "account_handle": "TraderHAYA",
       "account_name": "HAYA＠FX投資家",
       "bookmarks": 2,
-      "content_en": null,
+      "content_en": "Someone asked \"which broker is good for Bitcoin in overseas FX?\", so I put together a summary.\n\nIn terms of spread TitanFX is excellent, but leverage is 100x.\n\nFor bonus accounts, Vantage Trading's spread is excellent and leverage is 1000x. The sell swap is 0 right now too.\n\nXS has 2-3 days of swap-free.\n\nWithout a bonus, XM's KIWAMI account is excellent in spread and leverage.\n\nEach of the three has good points, so I think it's best to use the account that suits you!",
       "content_original": "海外FXでビットコインはどこがいいの？と質問がありましたのでまとめました。\n\nスプレッド的にはTitanFXが優秀ですがレバレッジは100倍です。\n\nボーナス口座ではVantage Tradingのスプレッドが優秀でレバレッジも1000倍ですね。売りのスワップも今は0ですね。\n\nXSは2、3日のスワップフリーがあります。\n\nボーナス無しではXMの極口座がスプレッド、レバレッジ的に優秀ですね。\n\n三者三様で良い部分がありますので自分に合わせた口座を利用するのがよいと思います！",
       "created_at": "2026-12-03T22:13:36Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-07T09:15:28Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-04T09:38:07Z",
       "id": "2128613651200537031",
@@ -2287,7 +2287,7 @@
       "relevant": true,
       "replies": 1,
       "retweets": 1,
-      "sentiment": null,
+      "sentiment": "Positive",
       "topic_hits": {
         "account_types": [
           "口座"
@@ -2314,11 +2314,11 @@
       "account_handle": "debandatakeda",
       "account_name": "出番だ武田くん@FX",
       "bookmarks": 36,
-      "content_en": null,
+      "content_en": "Whoa, another near free-money campaign came from TitanFX.\n\nWhat's so hot about this campaign is\n↓ (in the replies)\n\nhttps://t.co/2mLHBAt9ZI",
       "content_original": "おいおい、またまたTitanFXからほぼお金配り案件来たよ。\n\nこのキャンペーンの何がアツいかというと\n↓（リプ欄）\n\nhttps://t.co/2mLHBAt9ZI",
       "created_at": "2026-12-04T05:38:59Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-07T09:15:28Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-04T09:38:07Z",
       "id": "2128725734231613664",
@@ -2333,7 +2333,7 @@
       "relevant": true,
       "replies": 3,
       "retweets": 6,
-      "sentiment": null,
+      "sentiment": "Positive",
       "topic_hits": {
         "campaigns": [
           "キャンペーン"

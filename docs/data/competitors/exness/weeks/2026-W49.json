@@ -8727,10 +8727,10 @@
       "url_clicks": null
     },
     "2129020824451788873": {
-      "account_followers": 931,
+      "account_followers": 1011,
       "account_handle": "futsu_no_nikki",
       "account_name": "ふつうのサラリーマンの日記",
-      "bookmarks": 37,
+      "bookmarks": 38,
       "content_en": null,
       "content_original": "海外FXなんて手を出すべきじゃなかった\n\n・ゲムフォレックス\n元手資金＋利益全て出金されないまま倒産\n\n・HFM\n詐欺キャンペーン\n\n・ビットキャッスル\n出金拒否＋詐欺キャンペーン\n\n・ヴァンテージ\nエラー起こり過ぎ操作性悪過ぎ\n\n・エクスネス\n出金に時間かかり過ぎ",
       "created_at": "2026-12-05T01:11:34Z",
@@ -8740,12 +8740,12 @@
       "first_seen": "2026-12-05T08:43:34Z",
       "id": "2129020824451788873",
       "image_url": null,
-      "impressions": 37761,
+      "impressions": 40537,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-06T08:43:40Z",
-      "likes": 100,
-      "metrics_updated_at": "2026-12-06T08:43:40Z",
+      "last_seen": "2026-12-07T08:43:39Z",
+      "likes": 106,
+      "metrics_updated_at": "2026-12-07T08:43:39Z",
       "quotes": 5,
       "relevant": true,
       "replies": 16,
@@ -9064,6 +9064,56 @@
         "macro"
       ],
       "url": "https://x.com/crypto_893/status/2129135575588565406",
+      "url_clicks": null
+    },
+    "2129491636300484719": {
+      "account_followers": 17956,
+      "account_handle": "fenix_satou",
+      "account_name": "ぽっぽlv99",
+      "bookmarks": 10,
+      "content_en": null,
+      "content_original": "どこの取引所がいいかは、結局その人のトレードスタイル次第だよね。\n\nだから国内は否定もしない。\n\n俺も元々は国内派で、GMOコインとかDMMコインを使ってた。\n\nでも国内業者に全く信用が置けなくなってからは、今のBybitの前身にあたるBitMEXに移って、そこが使えなくなってからBybitへ。\n\nで、そこからExnessに移行してずっとメインで使ってる。\n\n最近は特にXSが取引したいと思える環境じゃなかったんだけど、どんどんゴールドの条件がめちゃくちゃ良くなったから、そこもしっかり使い込んでる感じかな。\n\nなんで国内じゃなくて海外を使うかっていうと\n\n1. ゼロカット・追証なしがデカすぎる\n相場が急変しても口座残高以上のマイナスを背負わないっていう安心感は、トレードする上でめちゃくちゃ大きい。\n\n2. 圧倒的なコストの安さ\n国内は政府に守られてて競争が起きないけど、海外は業者同士がギリギリのところでバチバチに競争してる。\n\nだからスプレッドもどんどん狭くなるし、キャッシュバックも含めれば実質コストはめちゃくちゃ安い。\n\n海外業者を使う上で一番ネックになる「出金（特に高額出金）がちゃんとできるか」っていう問題さえクリアできていれば、ゼロカットがあってコストも安い海外を選ぶのは当然の流れだよねって話。",
+      "created_at": "2026-12-06T08:22:24Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-07T08:43:39Z",
+      "id": "2129491636300484719",
+      "image_url": null,
+      "impressions": 5300,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-07T08:43:38Z",
+      "likes": 55,
+      "metrics_updated_at": "2026-12-07T08:43:38Z",
+      "quotes": 1,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "campaigns": [
+          "キャッシュバック"
+        ],
+        "deposit_withdrawal": [
+          "出金"
+        ],
+        "environment": [
+          "スプレッド",
+          "ゼロカット"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment",
+        "deposit_withdrawal",
+        "account_types"
+      ],
+      "url": "https://x.com/fenix_satou/status/2129491636300484719",
       "url_clicks": null
     }
   },

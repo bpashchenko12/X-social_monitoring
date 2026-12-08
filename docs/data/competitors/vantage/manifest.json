@@ -4,8 +4,8 @@
     "id": "vantage",
     "name": "Vantage"
   },
-  "generated_at": "2026-12-07T16:34:41Z",
-  "latest_post_at": "2026-12-07T06:10:50Z",
+  "generated_at": "2026-12-08T09:01:55Z",
+  "latest_post_at": "2026-12-08T05:20:15Z",
   "pending_enrichment": 0,
   "schema_version": 1,
   "search": {
@@ -196,9 +196,9 @@
     },
     {
       "file": "weeks/2026-W50.json",
-      "max_date": "2026-12-07T06:10:50Z",
+      "max_date": "2026-12-08T05:20:15Z",
       "min_date": "2026-12-06T15:01:30Z",
-      "posts": 3,
+      "posts": 4,
       "relevant_posts": 0,
       "week": "2026-W50"
     }

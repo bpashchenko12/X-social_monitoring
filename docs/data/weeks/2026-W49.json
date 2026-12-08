@@ -25111,6 +25111,37 @@
       "url": "https://x.com/i/status/2129495361253417351",
       "url_clicks": null
     },
+    "2129522889426870699": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-06T10:26:36Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "bare 'XM' without trading context (other meaning, e.g. product code)",
+      "first_seen": "2026-12-08T08:34:38Z",
+      "id": "2129522889426870699",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-08T08:34:38Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-08T08:34:38Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/i/status/2129522889426870699",
+      "url_clicks": null
+    },
     "2129536046824390768": {
       "account_followers": null,
       "account_handle": "",
@@ -25171,6 +25202,37 @@
         "environment"
       ],
       "url": "https://x.com/i/status/2129549955501277372",
+      "url_clicks": null
+    },
+    "2129560971462992365": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-06T12:57:55Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "bare 'XM' without trading context (other meaning, e.g. product code)",
+      "first_seen": "2026-12-08T08:34:38Z",
+      "id": "2129560971462992365",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-08T08:34:38Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-08T08:34:38Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/i/status/2129560971462992365",
       "url_clicks": null
     },
     "2129566665138745741": {

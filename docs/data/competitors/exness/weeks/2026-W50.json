@@ -1,0 +1,74 @@
+{
+  "posts": {
+    "2129799848006402243": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-07T04:47:08Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Exness token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-08T08:43:41Z",
+      "id": "2129799848006402243",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-08T08:43:41Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-08T08:43:41Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/i/status/2129799848006402243",
+      "url_clicks": null
+    },
+    "2129857077032161645": {
+      "account_followers": 1016,
+      "account_handle": "futsu_no_nikki",
+      "account_name": "ふつうのサラリーマンの日記",
+      "bookmarks": 1,
+      "content_en": null,
+      "content_original": "エクスネス銀行出金できました\n長かった\n\nなんとか50万、5万、3万返済できました\n\nでも引き落としできなかったので\n督促ハガキは来るでしょう\n\n妻が見るよりも先に回収しないと\n\nせめて方向性が決まってから報告したい",
+      "created_at": "2026-12-07T08:34:32Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-08T08:43:41Z",
+      "id": "2129857077032161645",
+      "image_url": null,
+      "impressions": 3108,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-08T08:43:41Z",
+      "likes": 22,
+      "metrics_updated_at": "2026-12-08T08:43:41Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/futsu_no_nikki/status/2129857077032161645",
+      "url_clicks": null
+    }
+  },
+  "schema_version": 1,
+  "week": "2026-W50"
+}

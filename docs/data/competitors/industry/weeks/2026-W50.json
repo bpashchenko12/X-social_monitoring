@@ -1,5 +1,46 @@
 {
   "posts": {
+    "2129682595504112066": {
+      "account_followers": 10292,
+      "account_handle": "flove_fxtrader",
+      "account_name": "えふらぶ@FXトレーダー",
+      "bookmarks": 13,
+      "content_en": null,
+      "content_original": "7月に公開したJPYC出金トラブル解説記事の再告知です！\n\n私自身今でも海外FXの入出金では基本的に国内取引所を挟まずにJPYCを使ってます！\n\n新旧コントラクトアドレス違い【目次2】、ステーブルコインなのに急変動【目次3-4】で不利益を被ったことはあったのですが、これらに気を付けてれば今のところは安定して入出金できてます！\n\nこれからJPYCを入出金で使いたいという方は、是非本記事記載の罠について目を通して頂くことをおすすめします！",
+      "created_at": "2026-12-06T21:01:13Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-08T09:01:51Z",
+      "id": "2129682595504112066",
+      "image_url": null,
+      "impressions": 1675,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-08T09:01:51Z",
+      "likes": 39,
+      "metrics_updated_at": "2026-12-08T09:01:51Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 3,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金"
+        ],
+        "reputation": [
+          "おすすめ"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal",
+        "reputation"
+      ],
+      "url": "https://x.com/flove_fxtrader/status/2129682595504112066",
+      "url_clicks": null
+    },
     "2129799848006402243": {
       "account_followers": 6224,
       "account_handle": "manbou_sousai",
@@ -39,6 +80,43 @@
         "deposit_withdrawal"
       ],
       "url": "https://x.com/manbou_sousai/status/2129799848006402243",
+      "url_clicks": null
+    },
+    "2130147289641705849": {
+      "account_followers": 1377,
+      "account_handle": "RenatoICT",
+      "account_name": "Renato/ICT FXトレーダー",
+      "bookmarks": 6,
+      "content_en": null,
+      "content_original": "僕の講座に入ってまだ5ヶ月ほどの受講生が、YouTubeチャンネルを運営していると教えてもらいました（添付画像）。\n\n講座内ではまだ初心者として学んでいる段階なのに、外ではまるでプロのように振る舞い、人に教える立場になっています。\n\nDiscordも運営しており、海外FX業者への口座開設・入金を条件に講義や教材を提供しています。(アフィリエイトビジネス)\n\nそして最悪なことに、CRTをICTのコンセプトとして教えています💦😱\n\n受講生がYouTubeやDiscordで自分の学びやトレードを発信すること自体には、何の問題もありません。\n\nしかし、学ぶことと、人に教えることは全く別の話です。\n\n人に教える以上、正しい知識を伝える責任があります。\n\nなお、現時点では僕のコースの教材を無断で使用・転載している事実は確認できていないため、名前の公表は控えます。",
+      "created_at": "2026-12-08T03:47:44Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-08T09:01:51Z",
+      "id": "2130147289641705849",
+      "image_url": "https://pbs.twimg.com/media/HY_Nqt3aUAAuE0g.jpg",
+      "impressions": 1823,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-08T09:01:51Z",
+      "likes": 18,
+      "metrics_updated_at": "2026-12-08T09:01:51Z",
+      "quotes": 1,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/RenatoICT/status/2130147289641705849",
       "url_clicks": null
     }
   },

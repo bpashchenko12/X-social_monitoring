@@ -79,7 +79,7 @@
       "impressions": null,
       "is_promo": false,
       "lang": null,
-      "last_seen": "2026-12-07T08:52:43Z",
+      "last_seen": "2026-12-08T08:52:44Z",
       "likes": 0,
       "metrics_updated_at": "2026-12-07T08:52:43Z",
       "quotes": 0,
@@ -91,6 +91,37 @@
         "macro"
       ],
       "url": "https://x.com/i/status/2129820911247519833",
+      "url_clicks": null
+    },
+    "2130170570872635523": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-08T05:20:15Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "bare 'Vantage' without trading context (other meaning)",
+      "first_seen": "2026-12-08T08:52:44Z",
+      "id": "2130170570872635523",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-08T08:52:44Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-08T08:52:44Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/i/status/2130170570872635523",
       "url_clicks": null
     }
   },

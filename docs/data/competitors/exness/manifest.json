@@ -4,9 +4,9 @@
     "id": "exness",
     "name": "Exness"
   },
-  "generated_at": "2026-12-07T16:34:41Z",
-  "latest_post_at": "2026-12-06T08:22:24Z",
-  "pending_enrichment": 0,
+  "generated_at": "2026-12-08T09:01:55Z",
+  "latest_post_at": "2026-12-07T08:34:32Z",
+  "pending_enrichment": 1,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -34,7 +34,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 225
+      "posts": 226
     },
     {
       "id": "campaigns",
@@ -104,7 +104,7 @@
         "決済"
       ],
       "name": "Deposit & Withdrawal",
-      "posts": 69
+      "posts": 70
     },
     {
       "id": "account_types",
@@ -214,6 +214,14 @@
       "posts": 290,
       "relevant_posts": 16,
       "week": "2026-W49"
+    },
+    {
+      "file": "weeks/2026-W50.json",
+      "max_date": "2026-12-07T08:34:32Z",
+      "min_date": "2026-12-07T04:47:08Z",
+      "posts": 2,
+      "relevant_posts": 1,
+      "week": "2026-W50"
     }
   ]
 }

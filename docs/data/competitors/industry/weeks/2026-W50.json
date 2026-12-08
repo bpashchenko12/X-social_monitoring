@@ -5,11 +5,11 @@
       "account_handle": "flove_fxtrader",
       "account_name": "えふらぶ@FXトレーダー",
       "bookmarks": 13,
-      "content_en": null,
+      "content_en": "A re-announcement of the explainer article on JPYC withdrawal troubles I published in July!\n\nEven now, I basically use JPYC for overseas FX deposits and withdrawals without going through a domestic exchange!\n\nI have suffered losses from the old/new contract address difference [Contents 2] and from sudden fluctuations despite it being a stablecoin [Contents 3-4], but as long as I watch out for these, I've been able to deposit and withdraw stably so far!\n\nFor those who want to use JPYC for deposits and withdrawals from now on, I definitely recommend reading the pitfalls described in this article!",
       "content_original": "7月に公開したJPYC出金トラブル解説記事の再告知です！\n\n私自身今でも海外FXの入出金では基本的に国内取引所を挟まずにJPYCを使ってます！\n\n新旧コントラクトアドレス違い【目次2】、ステーブルコインなのに急変動【目次3-4】で不利益を被ったことはあったのですが、これらに気を付けてれば今のところは安定して入出金できてます！\n\nこれからJPYCを入出金で使いたいという方は、是非本記事記載の罠について目を通して頂くことをおすすめします！",
       "created_at": "2026-12-06T21:01:13Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-08T10:14:13Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-08T09:01:51Z",
       "id": "2129682595504112066",
@@ -24,7 +24,7 @@
       "relevant": true,
       "replies": 0,
       "retweets": 3,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {
         "deposit_withdrawal": [
           "出金"
@@ -87,11 +87,11 @@
       "account_handle": "RenatoICT",
       "account_name": "Renato/ICT FXトレーダー",
       "bookmarks": 6,
-      "content_en": null,
+      "content_en": "I was told that a student who joined my course only about 5 months ago is running a YouTube channel (attached image).\n\nWithin the course they're still learning as a beginner, yet outside they act as if they were a professional, in the position of teaching others.\n\nThey also run a Discord, and provide lectures and materials on the condition of opening an account and depositing with an overseas FX broker. (affiliate business)\n\nAnd worst of all, they teach CRT as an ICT concept 💦😱\n\nThere is no problem at all with students sharing their own learning and trades on YouTube or Discord.\n\nHowever, learning and teaching others are two completely different things.\n\nIf you teach others, you have a responsibility to convey correct knowledge.\n\nAs of now I have not been able to confirm that they are using or reposting my course materials without permission, so I am refraining from publishing their name.",
       "content_original": "僕の講座に入ってまだ5ヶ月ほどの受講生が、YouTubeチャンネルを運営していると教えてもらいました（添付画像）。\n\n講座内ではまだ初心者として学んでいる段階なのに、外ではまるでプロのように振る舞い、人に教える立場になっています。\n\nDiscordも運営しており、海外FX業者への口座開設・入金を条件に講義や教材を提供しています。(アフィリエイトビジネス)\n\nそして最悪なことに、CRTをICTのコンセプトとして教えています💦😱\n\n受講生がYouTubeやDiscordで自分の学びやトレードを発信すること自体には、何の問題もありません。\n\nしかし、学ぶことと、人に教えることは全く別の話です。\n\n人に教える以上、正しい知識を伝える責任があります。\n\nなお、現時点では僕のコースの教材を無断で使用・転載している事実は確認できていないため、名前の公表は控えます。",
       "created_at": "2026-12-08T03:47:44Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-08T10:14:13Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-08T09:01:51Z",
       "id": "2130147289641705849",
@@ -106,7 +106,7 @@
       "relevant": true,
       "replies": 1,
       "retweets": 0,
-      "sentiment": null,
+      "sentiment": "Negative",
       "topic_hits": {
         "deposit_withdrawal": [
           "入金"

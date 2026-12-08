@@ -36,11 +36,11 @@
       "account_handle": "futsu_no_nikki",
       "account_name": "ふつうのサラリーマンの日記",
       "bookmarks": 1,
-      "content_en": null,
+      "content_en": "I managed to withdraw to my bank from Exness\nIt took long\n\nSomehow I managed to repay 500,000, 50,000 and 30,000 yen\n\nBut since the direct debit failed,\na collection notice postcard will probably come\n\nI have to collect it before my wife sees it\n\nI want to report at least after the direction has been decided",
       "content_original": "エクスネス銀行出金できました\n長かった\n\nなんとか50万、5万、3万返済できました\n\nでも引き落としできなかったので\n督促ハガキは来るでしょう\n\n妻が見るよりも先に回収しないと\n\nせめて方向性が決まってから報告したい",
       "created_at": "2026-12-07T08:34:32Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-08T10:14:12Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-08T08:43:41Z",
       "id": "2129857077032161645",
@@ -55,7 +55,7 @@
       "relevant": true,
       "replies": 0,
       "retweets": 0,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {
         "deposit_withdrawal": [
           "出金"

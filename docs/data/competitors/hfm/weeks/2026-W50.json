@@ -174,11 +174,11 @@
       "account_handle": "anikn1105",
       "account_name": "Anikin",
       "bookmarks": 40,
-      "content_en": null,
+      "content_en": "【Aniki EA early release underway】\n\nRight now my students are getting to use it ahead of everyone else.\n\nCopy trading is still in testing, so I'm keeping the EA's name under wraps.\n\nWhat I was most particular about in making this EA.\n\nIt's not blowing up the account, before winning.\n\nMany EAs out there win nicely at first, but blow up once a certain period passes or as soon as the market environment changes.\n\nChasing short-term profit is meaningless if you blow the account in the end.\n\nSo I started by making an \"EA that doesn't blow up\".\n\nOn top of that, I built it around a certain turning point of several years. And then backtested it for 17 years from 2010 to 2026.\n\nLosing years: zero.\n\nFurthermore, I shifted the start date by 3 months at a time and tested 67 patterns.\n\nZero stop-outs no matter when it starts.\n\nOne thing I want to tell you here.\n\nThese results are not fitted to a particular market or a period of data.\n\nI've verified it repeatedly over a long period while changing the start date.\n\nOf course, past results don't guarantee the future.\n\nThat's why I'm still testing carefully.\n\nSurviving a long time rather than one big win.\n\nNot blowing up before winning.\n\nThis is what I valued most in this EA's development.\n\nI'll announce it again once the copy trading is ready.\n\nPlease make your HFM account first👇\n\nhttps://t.co/8rT3GOdOm0",
       "content_original": "【Aniki EA 先行リリース中】\n\n現在、生徒には先行して使ってもらっとる。\n\nコピトレはまだテスト中やから、EAの名前は伏せとく。\n\n今回のEA制作で一番こだわったこと。\n\nそれは、勝つことより先に、飛ばさんこと。\n\n世に出回っとるEAは、最初こそ調子よく勝っとっても、ある時期を過ぎたり、相場環境が変わった途端に飛んでしまうものも多い。\n\n目先の利益を追いかけても、最後に口座を飛ばしたら意味がない。\n\nだから俺は、まず「飛ばないEA」を作ることから始めた。\n\nその上で、ある数年を期に作成。そして\n2010年から2026年まで17年間をバックテスト検証。\n\nマイナスの年はゼロ。\n\nさらに、開始時期を3か月ずつずらして67パターンをテスト。\n\nどの時期から始めてもロスカットはゼロ。\n\nここで一つ伝えておきたい。\n\n今回の結果は、特定の相場や一時期のデータに合わせ込んだものではない。\n\n長期間、開始時期を変えながら検証を重ねてきた。\n\nもちろん、過去の結果が未来を保証するわけやない。\n\nだからこそ、今も慎重にテストを続けとる。\n\n一発の爆益より、長く生き残ること。\n\n勝つより先に、飛ばん。\n\nこれが今回のEA開発で一番大切にしたことや。\n\nコピトレの準備が整ったら改めて案内する。\n\n先にHFMの口座だけ作っといてくれ👇\n\nhttps://t.co/8rT3GOdOm0",
       "created_at": "2026-12-07T08:57:05Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-08T10:14:12Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-08T08:39:10Z",
       "id": "2129862750440689902",
@@ -193,7 +193,7 @@
       "relevant": true,
       "replies": 16,
       "retweets": 11,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {
         "account_types": [
           "口座"
@@ -277,11 +277,11 @@
       "account_handle": "fkd1000over",
       "account_name": "🐦‍⬛ふかだ@2026年12月借金完済👏（仮）",
       "bookmarks": 21,
-      "content_en": null,
+      "content_en": "【Must-see for traders】I made a chaos map of overseas FX brokers!\n\nI'd been putting it together for myself, but then it occurred to me that \"maybe everyone actually wants to see this kind of thing...\", so I'm sharing it 😊\n\nAs of December 2026, I made a chaos map of the overseas FX brokers that Fukada (me) has a reasonable grasp of.\n\nTo compare all 37 Japanese-supported companies fairly, I organized them into 4 areas based on the 【Standard account (Gold priority, USDJPY)】.\n\n📌 Structure of the 4 images\nImage 1: How to read the map & ground rules (start here!)\nImage 2: Overview map of all 37 companies\nImage 3: Enlarged left area (tight-spread battleground, trading environment focus)\nImage 4: Enlarged right area (rich bonuses, own unique path)\n\n💡 Points I was particular about\n・Solid outlines (\"solid line: 21 major companies\") and dotted outlines (\"dotted line: 16 needing checks\") let you see at a glance how much information there is and how trustworthy they are\n\n・Famous ultra-tight accounts on the wide-spread side, such as XM's KIWAMI and HFM's KATANA, are covered with a 【Separate category】badge!\n\nPlease save it and look back at it when searching for a broker that suits your own trading style (cost-focused / bonus-focused, etc.)👇\n\n#OverseasFX #FXTrading #Gold #XAUUSD",
       "content_original": "【トレーダー必見】海外FXブローカーカオスマップ作ったよ！\n\n自分用にまとめてたんだけど、ふと考えたら『実はみんなもこういうの見たいんじゃないかな…』と思ったので共有するよ😊\n\n2026年12月時点で、ふかだが一定把握している海外FXブローカーのカオスマップを作ってみたよ。\n\n日本語対応の全37社を公平に比較できるように【スタンダード口座（Gold優先・ドル円）】基準で4エリアに整理してるよ。\n\n📌 画像4枚の構成\n1枚目：マップの見方＆前提ルール（まずここから！）\n2枚目：全37社の全体俯瞰マップ\n3枚目：左側エリア（狭スプ激戦区・取引環境重視）の拡大\n4枚目：右側エリア（ボーナス充実・独自路線）の拡大\n\n💡 こだわりポイント\n・枠線の「実線（主要21社）」と「点線（要確認16社）」で情報量や安心度も一目でわかるようにしたよ\n\n・XMのKIWAMI極やHFMのKATANAなど、広スプ側だけど有名な極狭口座は【別枠】バッジでフォロー済み！\n\n自分のトレードスタイル（低コスト重視／ボーナス重視など）に合う業者探しに、ぜひ保存して見返してみてね👇\n\n#海外FX #FXトレード #ゴールド #XAUUSD",
       "created_at": "2026-12-07T11:44:40Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-08T10:14:12Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-08T08:39:08Z",
       "id": "2129904923538244060",
@@ -296,7 +296,7 @@
       "relevant": true,
       "replies": 3,
       "retweets": 1,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {
         "account_types": [
           "Katana",

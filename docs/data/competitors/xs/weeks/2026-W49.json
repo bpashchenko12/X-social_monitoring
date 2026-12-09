@@ -16539,11 +16539,11 @@
       "account_handle": "Bloody_Kitty_",
       "account_name": "黒キティ 闇のEA錬金術",
       "bookmarks": 1,
-      "content_en": null,
+      "content_en": "XS: When you open an account, you are automatically enrolled in a civil liability insurance program underwritten by Lloyd's of London. Your funds are covered at no cost, and if you suffer financial loss caused by XS's negligence, carelessness, fraud or failure to provide services, you are covered up to USD 5 million.\nXS https://t.co/AQwBzibl0I",
       "content_original": "XS　口座開設すると、ロイズ・オブ・ロンドンが受託する民事賠償責任保険プログラムに自動的に加入。資金は無料で補償対象になり XS の過失、怠慢、不正行為、サービスの不履行が原因で金銭的損失が発生した場合、最高500万USドルまで補償される\nXS https://t.co/AQwBzibl0I",
       "created_at": "2026-12-03T11:46:54Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-09T09:56:59Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-09T08:49:03Z",
       "id": "2128455934964125994",
@@ -16558,7 +16558,7 @@
       "relevant": true,
       "replies": 0,
       "retweets": 0,
-      "sentiment": null,
+      "sentiment": "Positive",
       "topic_hits": {
         "account_types": [
           "口座"

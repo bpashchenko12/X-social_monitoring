@@ -5,11 +5,11 @@
       "account_handle": "Myforex_CS",
       "account_name": "Myforex | 最新のマーケット情報を配信",
       "bookmarks": 18,
-      "content_en": null,
+      "content_en": "【Notable】Domestic bank transfer support at 9 overseas FX brokers: overview\n\nAs of November 24, before the grace period ended, we asked 9 overseas FX brokers about their domestic bank transfer support from December onward.\n\n🔹Continuing / no change planned: Exness, HFM, Titan FX, XMTrading, XS, Vantage\n🔹Undecided / under consideration: BigBoss, FXGT, ThreeTrader\n\nEven among the brokers marked as continuing, there are differences in how they guide customers, such as what they do in an emergency and alternative methods.\n\nFull answers from each company here👇\nhttps://t.co/RSf1lUwIhO",
       "content_original": "【注目】海外FX9社、銀行送金の対応一覧\n\n猶予期間が明ける前の11月24日時点で、海外FX9社に12月以降の国内銀行送金について確認しました。\n\n🔹継続／変更予定なし：Exness、HFM、Titan FX、XMTrading、XS、Vantage\n🔹未定／検討中：BigBoss、FXGT、ThreeTrader\n\n継続とした業者でも、万が一の場合の対応や代替手段など、案内方法に違いがあります。\n\n各社の回答全文はこちら👇\nhttps://t.co/RSf1lUwIhO",
       "created_at": "2026-12-08T10:53:39Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-09T09:56:59Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-09T08:48:08Z",
       "id": "2130254474346418447",
@@ -24,7 +24,7 @@
       "relevant": true,
       "replies": 1,
       "retweets": 4,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {},
       "topics": [
         "macro"

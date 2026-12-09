@@ -6180,11 +6180,11 @@
       "account_handle": "futsu_no_nikki",
       "account_name": "ふつうのサラリーマンの日記",
       "bookmarks": 1,
-      "content_en": null,
+      "content_en": "Having gone half mad, I finally managed to take profit\n\nbut it's under maintenance so I can't withdraw\n\nWhy is it always like this\n\nCan I really withdraw from Exness\nIt's my first withdrawal",
       "content_original": "気が狂いながらもやっとの思いで利確した分\n\nメンテナンス中で出金できない\n\nなんでいつもこーなるの\n\n本当に出金できるのエクスネス\n初めての出金なのに",
       "created_at": "2026-12-02T23:52:31Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-09T09:56:59Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-09T08:43:37Z",
       "id": "2128276153626702101",
@@ -6199,7 +6199,7 @@
       "relevant": true,
       "replies": 2,
       "retweets": 0,
-      "sentiment": null,
+      "sentiment": "Negative",
       "topic_hits": {
         "deposit_withdrawal": [
           "出金"
@@ -9108,11 +9108,11 @@
       "account_handle": "FxAkiyama",
       "account_name": "🐕….秋山-Akiyama-",
       "bookmarks": 0,
-      "content_en": null,
+      "content_en": "XS and exness\n42K makes me want to buy https://t.co/tlnsHZMQry",
       "content_original": "XSとexness\n42Kは買いたくなる https://t.co/tlnsHZMQry",
       "created_at": "2026-12-05T14:29:47Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-09T09:56:59Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-09T08:43:37Z",
       "id": "2129221703364731030",
@@ -9127,7 +9127,7 @@
       "relevant": true,
       "replies": 1,
       "retweets": 0,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {},
       "topics": [
         "macro"

@@ -3,50 +3,50 @@
   "enrich": null,
   "errors": [],
   "exit_code": 0,
-  "finished_at": "2026-12-09T08:50:17Z",
+  "finished_at": "2026-12-09T16:30:53Z",
   "gates": {
     "errors": [],
     "warnings": []
   },
-  "last_success_at": "2026-12-09T08:50:17Z",
+  "last_success_at": "2026-12-09T16:30:53Z",
   "last_sweep_at": "2026-12-09T08:50:17Z",
-  "mode": "sweep",
+  "mode": "incremental",
   "notes": [
-    "LLM translation is switched off (llm.enabled=false): 33 post(s) wait for manual translation (enrich-export / enrich-import)"
+    "competitors and the industry feed were not scraped in this run (they are refreshed once a day, in the morning run)",
+    "LLM translation is switched off (llm.enabled=false): 3 post(s) wait for manual translation (enrich-export / enrich-import)"
   ],
-  "pending_after": 33,
-  "pending_industry": 16,
-  "scope": "all",
+  "pending_after": 3,
+  "scope": "xm",
   "scrape": {
     "budget_stopped": false,
     "capped": [],
     "failed": [],
-    "items": 355,
-    "ok": 42,
-    "requests": 42,
-    "spent_usd": 0.4773,
-    "window_days": 7
+    "items": 25,
+    "ok": 6,
+    "requests": 6,
+    "spent_usd": 0.0644,
+    "window_days": 2
   },
-  "started_at": "2026-12-09T08:30:03Z",
+  "started_at": "2026-12-09T16:30:04Z",
   "status": "ok",
   "stores": {
     "exness": {
-      "pending": 5,
+      "pending": 0,
       "posts": 1899,
       "relevant": 231
     },
     "hfm": {
-      "pending": 3,
+      "pending": 0,
       "posts": 2343,
       "relevant": 170
     },
     "industry": {
-      "pending": 16,
+      "pending": 0,
       "posts": 1187,
       "relevant": 467
     },
     "titanfx": {
-      "pending": 1,
+      "pending": 0,
       "posts": 2923,
       "relevant": 156
     },
@@ -56,12 +56,12 @@
       "relevant": 32
     },
     "xm": {
-      "pending": 5,
-      "posts": 6339,
-      "relevant": 541
+      "pending": 3,
+      "posts": 6350,
+      "relevant": 544
     },
     "xs": {
-      "pending": 3,
+      "pending": 0,
       "posts": 5282,
       "relevant": 95
     }

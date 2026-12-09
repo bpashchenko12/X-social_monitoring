@@ -4,9 +4,9 @@
     "id": "titanfx",
     "name": "Titan FX"
   },
-  "generated_at": "2026-12-08T16:30:27Z",
-  "latest_post_at": "2026-12-06T05:54:25Z",
-  "pending_enrichment": 0,
+  "generated_at": "2026-12-09T08:50:16Z",
+  "latest_post_at": "2026-12-08T10:53:39Z",
+  "pending_enrichment": 1,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -35,7 +35,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 155
+      "posts": 156
     },
     {
       "id": "campaigns",
@@ -213,11 +213,19 @@
     },
     {
       "file": "weeks/2026-W49.json",
-      "max_date": "2026-12-06T05:54:25Z",
+      "max_date": "2026-12-06T11:53:31Z",
       "min_date": "2026-11-29T15:53:16Z",
-      "posts": 80,
+      "posts": 81,
       "relevant_posts": 7,
       "week": "2026-W49"
+    },
+    {
+      "file": "weeks/2026-W50.json",
+      "max_date": "2026-12-08T10:53:39Z",
+      "min_date": "2026-12-08T10:53:39Z",
+      "posts": 1,
+      "relevant_posts": 1,
+      "week": "2026-W50"
     }
   ]
 }

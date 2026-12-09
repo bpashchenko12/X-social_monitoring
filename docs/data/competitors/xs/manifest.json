@@ -4,9 +4,9 @@
     "id": "xs",
     "name": "XS"
   },
-  "generated_at": "2026-12-08T16:30:27Z",
-  "latest_post_at": "2026-12-07T05:49:29Z",
-  "pending_enrichment": 0,
+  "generated_at": "2026-12-09T08:50:17Z",
+  "latest_post_at": "2026-12-09T08:30:33Z",
+  "pending_enrichment": 3,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -35,7 +35,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 92
+      "posts": 95
     },
     {
       "id": "campaigns",
@@ -52,7 +52,7 @@
         "特典"
       ],
       "name": "Campaigns & Cashback",
-      "posts": 16
+      "posts": 17
     },
     {
       "id": "competitions",
@@ -135,7 +135,7 @@
         "口座"
       ],
       "name": "Account Types",
-      "posts": 24
+      "posts": 26
     }
   ],
   "weeks": [
@@ -199,16 +199,16 @@
       "file": "weeks/2026-W49.json",
       "max_date": "2026-12-06T13:56:12Z",
       "min_date": "2026-11-29T15:00:04Z",
-      "posts": 653,
-      "relevant_posts": 19,
+      "posts": 656,
+      "relevant_posts": 20,
       "week": "2026-W49"
     },
     {
       "file": "weeks/2026-W50.json",
-      "max_date": "2026-12-07T05:49:29Z",
+      "max_date": "2026-12-09T08:30:33Z",
       "min_date": "2026-12-06T19:13:43Z",
-      "posts": 13,
-      "relevant_posts": 1,
+      "posts": 39,
+      "relevant_posts": 3,
       "week": "2026-W50"
     }
   ]

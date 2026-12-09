@@ -3,31 +3,31 @@
     {
       "color": "#e8590c",
       "id": "hfm",
-      "latest_post_at": "2026-12-08T07:04:50Z",
+      "latest_post_at": "2026-12-09T07:57:01Z",
       "name": "HFM",
       "path": "competitors/hfm",
-      "posts": 167
+      "posts": 170
     },
     {
       "color": "#0c8599",
       "id": "exness",
-      "latest_post_at": "2026-12-07T08:34:32Z",
+      "latest_post_at": "2026-12-09T06:27:23Z",
       "name": "Exness",
       "path": "competitors/exness",
-      "posts": 226
+      "posts": 231
     },
     {
       "color": "#5f3dc4",
       "id": "titanfx",
-      "latest_post_at": "2026-12-06T05:54:25Z",
+      "latest_post_at": "2026-12-08T10:53:39Z",
       "name": "Titan FX",
       "path": "competitors/titanfx",
-      "posts": 155
+      "posts": 156
     },
     {
       "color": "#d6336c",
       "id": "vantage",
-      "latest_post_at": "2026-12-08T05:20:15Z",
+      "latest_post_at": "2026-12-08T12:08:04Z",
       "name": "Vantage",
       "path": "competitors/vantage",
       "posts": 32
@@ -35,21 +35,21 @@
     {
       "color": "#1c7ed6",
       "id": "xs",
-      "latest_post_at": "2026-12-07T05:49:29Z",
+      "latest_post_at": "2026-12-09T08:30:33Z",
       "name": "XS",
       "path": "competitors/xs",
-      "posts": 92
+      "posts": 95
     }
   ],
-  "generated_at": "2026-12-08T16:30:28Z",
+  "generated_at": "2026-12-09T08:50:17Z",
   "industry": {
     "color": "#2b8a3e",
     "id": "industry",
-    "latest_post_at": "2026-12-08T03:47:44Z",
+    "latest_post_at": "2026-12-09T01:48:32Z",
     "name": "Overseas FX industry",
     "path": "competitors/industry",
-    "posts": 451
+    "posts": 467
   },
-  "latest_post_at": "2026-12-08T07:04:50Z",
+  "latest_post_at": "2026-12-09T08:30:33Z",
   "schema_version": 1
 }

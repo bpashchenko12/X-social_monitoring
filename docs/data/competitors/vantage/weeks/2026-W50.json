@@ -93,6 +93,37 @@
       "url": "https://x.com/i/status/2129820911247519833",
       "url_clicks": null
     },
+    "2130132656923046377": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-08T02:49:36Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Vantage token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-09T08:48:54Z",
+      "id": "2130132656923046377",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-09T08:48:54Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-09T08:48:54Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2130132656923046377",
+      "url_clicks": null
+    },
     "2130170570872635523": {
       "account_followers": null,
       "account_handle": "",
@@ -122,6 +153,37 @@
         "macro"
       ],
       "url": "https://x.com/i/status/2130170570872635523",
+      "url_clicks": null
+    },
+    "2130273202933059619": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-08T12:08:04Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Vantage token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-09T08:48:54Z",
+      "id": "2130273202933059619",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-09T08:48:54Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-09T08:48:54Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2130273202933059619",
       "url_clicks": null
     }
   },

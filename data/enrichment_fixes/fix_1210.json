@@ -1,0 +1,104 @@
+[
+ {
+  "scope": "xm",
+  "id": "2130199823282552961",
+  "sentiment": "Positive",
+  "content_en": "【XMTrading Breaking News】\nThe 0-minute rule has been applied to XM's trading cashback exclusively for Overseas FX Fan Club 🎊\nYou can read the comparison table on note!\nFor cashback details, see the comments 👇 https://t.co/V0Awqrkbnx"
+ },
+ {
+  "scope": "xm",
+  "id": "2130239996062040212",
+  "sentiment": "Negative",
+  "content_en": "Seeing all the reactions to Ultima, I have mixed feelings that everyone is still dreaming of Nanpin-style (averaging-down) strategies.\n\nThe demo is 1 million yen at 0.01 lots on XM's garbage spreads, but the recommended setup is 3 million yen at 0.01 lots, so for real use it would probably be something like a micro account with 100,000 yen at 0.1 lots. Or a \"X0,000 yen challenge\" with limited losses.\n\n#Ultima https://t.co/EoQUmwdyxT"
+ },
+ {
+  "scope": "xm",
+  "id": "2130270919079649660",
+  "sentiment": "Negative",
+  "content_en": "Is domestic bank transfer for overseas FX finally ending?\nI found out not from insiders... but from the FSA's published materials\n\nThis is bad bad bad bad bad bad bad bad bad bad bad bad bad!!\n\n⬇️\nAs of November 30,\n\nthe \"period during which they could continue without registration\" for payment companies that handle bank transfers to overseas FX has ended\n\nThe FSA's response is brutal 😭\n\nCompanies that provide collection agency services for unregistered overseas brokers\n\"will not be granted registration even if they apply\"\n\nIn other words, it's only a matter of time before bank transfers stop...\n\nXM, HFM and Exness\nhaven't announced an end yet\n\nBut none of them has said \"we will continue\" either\n\nMan, this is seriously bad lol 😭\n\nBut as a loophole, there's a ray of hope:\n\n\"Prepare another deposit method before it stops\"\n\nI've put the loophole and the 3 things to do in the replies ⬇️"
+ },
+ {
+  "scope": "xm",
+  "id": "2130503453445357810",
+  "sentiment": "Positive",
+  "content_en": "At long last, the wait is over! Overseas FX broker XMTrading!\nNo-deposit new account opening bonus! 100% deposit bonus up to $2000! New Year's gift lottery campaign now running! Until December 11. Tie-up partner coupon code required to receive the perks 💯GJ4FM\n*New and additional accounts can also be opened on weekends and holidays from the XM app! https://t.co/WeI9DyMgbQ https://t.co/8wZUDiRXyc"
+ },
+ {
+  "scope": "hfm",
+  "id": "2130676859411255583",
+  "sentiment": "Positive",
+  "content_en": "📣How to use the bonus revival campaign ID for HFM's 100% bonus\n\nIf you enter 279285 and recreate your bonus account, the 100% bonus will be revived from 12/12 (Sat).\n\nYou can also receive a gift of up to 20,000 yen.\n\n👉There is also an account opening bonus exclusively for first-time FX traders https://t.co/Eej7yP0fN6"
+ },
+ {
+  "scope": "exness",
+  "id": "2130650467621621946",
+  "sentiment": "Positive",
+  "content_en": "It's impossible with domestic FX... but with overseas FX you can earn and withdraw anywhere in the world!\nLet's build trading skills.\nexness👇\nhttps://t.co/gjBOSzBPh6\nXS👇\nhttps://t.co/W5SQCfYyEf https://t.co/q0iV0Us5v3"
+ },
+ {
+  "scope": "vantage",
+  "id": "2130254474346418447",
+  "sentiment": "Neutral",
+  "content_en": "【Notable】Domestic bank transfer support at 9 overseas FX brokers: overview\n\nAs of November 24, before the grace period ended, we asked 9 overseas FX brokers about their domestic bank transfer support from December onward.\n\n🔹Continuing / no change planned: Exness, HFM, Titan FX, XMTrading, XS, Vantage\n🔹Undecided / under consideration: BigBoss, FXGT, ThreeTrader\n\nEven among the brokers marked as continuing, there are differences in how they guide customers, such as what they do in an emergency and alternative methods.\n\nFull answers from each company here👇\nhttps://t.co/RSf1lUwIhO"
+ },
+ {
+  "scope": "xs",
+  "id": "2130650467621621946",
+  "sentiment": "Positive",
+  "content_en": "It's impossible with domestic FX... but with overseas FX you can earn and withdraw anywhere in the world!\nLet's build trading skills.\nexness👇\nhttps://t.co/gjBOSzBPh6\nXS👇\nhttps://t.co/W5SQCfYyEf https://t.co/q0iV0Us5v3"
+ },
+ {
+  "scope": "xs",
+  "id": "2130852551499374800",
+  "sentiment": "Negative",
+  "content_en": "I measured XS's execution delay on a real account and it was 300ms–400ms\nEAs with narrow TP/SL such as scalping will be affected, so it needs careful testing"
+ },
+ {
+  "scope": "industry",
+  "id": "2130503453445357810",
+  "sentiment": "Positive",
+  "content_en": "At long last, the wait is over! Overseas FX broker XMTrading!\nNo-deposit new account opening bonus! 100% deposit bonus up to $2000! New Year's gift lottery campaign now running! Until December 11. Tie-up partner coupon code required to receive the perks 💯GJ4FM\n*New and additional accounts can also be opened on weekends and holidays from the XM app! https://t.co/WeI9DyMgbQ https://t.co/8wZUDiRXyc"
+ },
+ {
+  "scope": "industry",
+  "id": "2130548561368789245",
+  "sentiment": "Neutral",
+  "content_en": "【December 2026 latest edition】A thorough explanation of the campaigns, bonuses and perks of overseas FX broker \"Traders Trust\"!\n\nBlog updated https://t.co/ZTbD649FTh"
+ },
+ {
+  "scope": "industry",
+  "id": "2130583881183383753",
+  "sentiment": "Neutral",
+  "content_en": "【Notable】Which is right? XRP vs USDC transfers\n\n\"SBI VC Trade's USDC\" is a candidate for crypto deposits and withdrawals at overseas FX brokers. We compared it with the conventional XRP route in terms of effort, cost and restrictions.\n\n📌In short\n・If you want less hassle: USDC\n・If you prioritize ease of transfer: XRP\n\n👇Whether to prioritize less hassle or transfer speed, check the article for a detailed comparison. https://t.co/1HONKo67ZU"
+ },
+ {
+  "scope": "industry",
+  "id": "2130632242938716579",
+  "sentiment": "Neutral",
+  "content_en": "【Notable】Which domestic exchange should you use for overseas FX deposits and withdrawals?\n\nThe leading exchanges differ depending on the 3 routes: via overseas exchange, personal wallet, and direct transfer.\n\nWe've summarized the details of each company in an article (as of December 3)\nhttps://t.co/ZJHmiIvLaA https://t.co/7KkWNHg23a"
+ },
+ {
+  "scope": "industry",
+  "id": "2130633160144929175",
+  "sentiment": "Neutral",
+  "content_en": "There are two things I want you to know before you start trading, to protect your important funds.\n\n① Check whether the FX company (broker) is registered with Japan's Financial Services Agency\n\nFX companies registered in Japan are subject to strict rules to protect investors, such as trust preservation.\n\nOn the other hand, with unregistered overseas FX brokers, when a withdrawal trouble or dispute occurs, it is difficult to receive the same protection as with a registered domestic company, and you may end up having to accept the loss in silence.\n\nWhether the broker was introduced by someone or you found it yourself, first check whether it is registered with the FSA.\n\n*You can check by searching \"FSA list of registered companies\".\n\n② Understand how affiliate (referral) programs work\n\nEven among affiliates, reward structures vary.\n\nSome pay the referrer according to the trading volume (lots) of the referred person. Also, depending on the reward structure, a customer's loss can lead to the referrer's profit.\n\nIt's a world where even experienced people often lose money.\nIt's even harder for beginners to profit consistently.\nEven so, if you are encouraging beginners without enough knowledge or experience to open a real account, deposit and trade, please calmly think about whether the real purpose is education or earning referral rewards.\n\nBefore casually opening an account because \"I can learn for free\", it's important to understand who profits, and how.\n\nBeing free is not necessarily the same as putting your interests first.\n\nTo protect your important funds, please acquire the right knowledge and become able to judge for yourself.\n\nPlease spread this post so that as many people as possible acquire the right knowledge and protect their important funds.\n\nFor the health of the trading industry and the protection of beginners, I ask for everyone's cooperation."
+ },
+ {
+  "scope": "industry",
+  "id": "2130650467621621946",
+  "sentiment": "Positive",
+  "content_en": "It's impossible with domestic FX... but with overseas FX you can earn and withdraw anywhere in the world!\nLet's build trading skills.\nexness👇\nhttps://t.co/gjBOSzBPh6\nXS👇\nhttps://t.co/W5SQCfYyEf https://t.co/q0iV0Us5v3"
+ },
+ {
+  "scope": "industry",
+  "id": "2130666683979505871",
+  "sentiment": "Negative",
+  "content_en": "*Caution! This is a post asking to borrow money\n\nI'm sorry for following others.\nI'm also writing this out of desperation.\nI'm looking for someone who can lend 2 million yen.\n\n【Reason for wanting to borrow】\nThe principal of the financial institution I'm currently borrowing from hardly decreases, so I want to consolidate it with someone trustworthy. I want to rebuild my life and give the wedding ceremony and ring that I've kept waiting. Because of this, since we're both working, I want to reduce my wife's working hours and stop our child from being left alone.\n\n【Origin of the debt】\nAn overseas FX company stopped my withdrawals; I had planned that money for our wedding funds, and out of impatience and my own lack of ability I couldn't recover afterwards, went into the negative and ended up in debt.\n\n【Repayment plan】\n60 monthly payments of 50,000 yen\n\n【What I can provide】\nID, pay slips, withholding tax slip, residence certificate, evidence such as emails from the overseas FX company\nEmergency contact\nEmployment verification at my workplace\nPreparing an IOU by mail\n\n【What I cannot provide】\nGuarantor\nCollateral\n\nI want to make sure there are real benefits for anyone who lends, so that they won't regret lending.\nI know it's very difficult since I'm a nobody with no guarantor or collateral.\nIf there is anyone who would hear me out first and then consider it, could I ask to consult in chat?\n\nThank you for reading this far.\n\n #PleaseLendMeMoney\n #InFinancialTrouble"
+ },
+ {
+  "scope": "industry",
+  "id": "2130676859411255583",
+  "sentiment": "Positive",
+  "content_en": "📣How to use the bonus revival campaign ID for HFM's 100% bonus\n\nIf you enter 279285 and recreate your bonus account, the 100% bonus will be revived from 12/12 (Sat).\n\nYou can also receive a gift of up to 20,000 yen.\n\n👉There is also an account opening bonus exclusively for first-time FX traders https://t.co/Eej7yP0fN6"
+ }
+]

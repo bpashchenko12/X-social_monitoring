@@ -302,11 +302,11 @@
       "account_handle": "FxAkiyama",
       "account_name": "🐕….秋山-Akiyama-",
       "bookmarks": 4,
-      "content_en": null,
+      "content_en": "It's impossible with domestic FX... but with overseas FX you can earn and withdraw anywhere in the world!\nLet's build trading skills.\nexness👇\nhttps://t.co/gjBOSzBPh6\nXS👇\nhttps://t.co/W5SQCfYyEf https://t.co/q0iV0Us5v3",
       "content_original": "国内FXじゃ無理だけど…海外FXなら世界中何処でも稼ぎ出金できますよ！\nトレードスキルを身につけましょう。\nexness👇\nhttps://t.co/gjBOSzBPh6\nXS👇\nhttps://t.co/W5SQCfYyEf https://t.co/q0iV0Us5v3",
       "created_at": "2026-12-09T13:07:11Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-10T13:29:12Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-10T08:31:14Z",
       "id": "2130650467621621946",
@@ -321,7 +321,7 @@
       "relevant": true,
       "replies": 0,
       "retweets": 0,
-      "sentiment": null,
+      "sentiment": "Positive",
       "topic_hits": {
         "deposit_withdrawal": [
           "出金"

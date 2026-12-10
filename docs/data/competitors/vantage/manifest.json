@@ -4,9 +4,9 @@
     "id": "vantage",
     "name": "Vantage"
   },
-  "generated_at": "2026-12-10T08:33:42Z",
+  "generated_at": "2026-12-10T13:29:14Z",
   "latest_post_at": "2026-12-10T07:58:07Z",
-  "pending_enrichment": 1,
+  "pending_enrichment": 0,
   "schema_version": 1,
   "search": {
     "brand": [

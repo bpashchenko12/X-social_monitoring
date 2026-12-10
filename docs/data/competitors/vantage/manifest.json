@@ -4,9 +4,9 @@
     "id": "vantage",
     "name": "Vantage"
   },
-  "generated_at": "2026-12-09T16:30:52Z",
-  "latest_post_at": "2026-12-08T12:08:04Z",
-  "pending_enrichment": 0,
+  "generated_at": "2026-12-10T08:33:42Z",
+  "latest_post_at": "2026-12-10T07:58:07Z",
+  "pending_enrichment": 1,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -36,7 +36,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 32
+      "posts": 33
     },
     {
       "id": "campaigns",
@@ -196,10 +196,10 @@
     },
     {
       "file": "weeks/2026-W50.json",
-      "max_date": "2026-12-08T12:08:04Z",
+      "max_date": "2026-12-10T07:58:07Z",
       "min_date": "2026-12-06T15:01:30Z",
-      "posts": 6,
-      "relevant_posts": 0,
+      "posts": 28,
+      "relevant_posts": 1,
       "week": "2026-W50"
     }
   ]

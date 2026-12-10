@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T16:30:52Z",
-  "latest_post_at": "2026-12-09T16:02:55Z",
-  "pending_enrichment": 3,
+  "generated_at": "2026-12-10T08:33:41Z",
+  "latest_post_at": "2026-12-09T16:39:14Z",
+  "pending_enrichment": 4,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -30,7 +30,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 544
+      "posts": 545
     },
     {
       "id": "campaigns",
@@ -107,7 +107,7 @@
         "口座"
       ],
       "name": "Account Types",
-      "posts": 207
+      "posts": 208
     }
   ],
   "weeks": [
@@ -209,10 +209,10 @@
     },
     {
       "file": "weeks/2026-W50.json",
-      "max_date": "2026-12-09T16:02:55Z",
+      "max_date": "2026-12-09T16:39:14Z",
       "min_date": "2026-12-06T16:14:43Z",
-      "posts": 42,
-      "relevant_posts": 16,
+      "posts": 49,
+      "relevant_posts": 17,
       "week": "2026-W50"
     }
   ]

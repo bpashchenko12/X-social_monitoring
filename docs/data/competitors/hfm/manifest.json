@@ -4,9 +4,9 @@
     "id": "hfm",
     "name": "HFM"
   },
-  "generated_at": "2026-12-09T16:30:52Z",
-  "latest_post_at": "2026-12-09T07:57:01Z",
-  "pending_enrichment": 0,
+  "generated_at": "2026-12-10T08:33:42Z",
+  "latest_post_at": "2026-12-09T22:38:01Z",
+  "pending_enrichment": 1,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -35,7 +35,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 170
+      "posts": 171
     },
     {
       "id": "campaigns",
@@ -51,7 +51,7 @@
         "HFMロイヤルティ"
       ],
       "name": "Campaigns & Cashback",
-      "posts": 64
+      "posts": 65
     },
     {
       "id": "competitions",
@@ -124,7 +124,7 @@
         "口座"
       ],
       "name": "Account Types",
-      "posts": 58
+      "posts": 59
     }
   ],
   "weeks": [
@@ -226,10 +226,10 @@
     },
     {
       "file": "weeks/2026-W50.json",
-      "max_date": "2026-12-09T07:57:01Z",
+      "max_date": "2026-12-09T22:38:01Z",
       "min_date": "2026-12-06T22:37:53Z",
-      "posts": 29,
-      "relevant_posts": 6,
+      "posts": 44,
+      "relevant_posts": 7,
       "week": "2026-W50"
     }
   ]

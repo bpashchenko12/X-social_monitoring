@@ -463,11 +463,11 @@
       "account_handle": "bil_lio_n",
       "account_name": "あけび",
       "bookmarks": 0,
-      "content_en": null,
+      "content_en": "Exness's servers are completely dead",
       "content_original": "exnessが完全にサーバー終わってる",
       "created_at": "2026-12-10T13:49:35Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-11T08:34:07Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-11T08:31:06Z",
       "id": "2131023524878061876",
@@ -482,7 +482,7 @@
       "relevant": true,
       "replies": 3,
       "retweets": 1,
-      "sentiment": null,
+      "sentiment": "Negative",
       "topic_hits": {
         "environment": [
           "サーバー"
@@ -500,11 +500,11 @@
       "account_handle": "Gold15M",
       "account_name": "Gold15分足のM",
       "bookmarks": 0,
-      "content_en": null,
+      "content_en": "It's this time again\nMy cycle EA runs really badly on Exness, so I'll try to see if I can improve it from next week",
       "content_original": "またこんな時間ですわ\nサイクルEAがExnessで回すとめっさ調子悪いので改善出来るか来週からやってみます",
       "created_at": "2026-12-10T16:42:23Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-11T08:34:07Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-11T08:31:06Z",
       "id": "2131067013103759824",
@@ -519,7 +519,7 @@
       "relevant": true,
       "replies": 0,
       "retweets": 0,
-      "sentiment": null,
+      "sentiment": "Negative",
       "topic_hits": {
         "environment": [
           "EA"

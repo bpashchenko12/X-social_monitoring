@@ -1,0 +1,56 @@
+[
+ {
+  "scope": "xm",
+  "id": "2130537419380543954",
+  "sentiment": "Positive",
+  "content_en": "Closing everything at once after stacking up a total of 0.52 lots\n\nIf you're doing a 10,000-yen challenge, doing this makes it grow steadily, better than gambling recklessly\n\nAnd you also earn TariTali rewards\n\nOriginally I started adding opposite trades because of XM's 5-minute position hold restriction\n\nBut simply accumulating positions is fun https://t.co/0T2P4QrBaW"
+ },
+ {
+  "scope": "xm",
+  "id": "2130675769794064745",
+  "sentiment": "Neutral",
+  "content_en": "By the way,\nit's not a useful reference, but just in case.\n\nSince I'm at work, I do everything on a single mobile phone.\nAnalysis, GMO demo\nEasier to see on a phone.\n\nFor real trading I use\nxmtrading\nMT5 🫡"
+ },
+ {
+  "scope": "xm",
+  "id": "2130930197256094169",
+  "sentiment": "Negative",
+  "content_en": "Still no processing-completion email from XM...\n\nI blew it... I withdrew the full amount so I can't trade either 💦 And for some reason I can't cancel it either 😔\n\nI should have withdrawn in crypto instead of being weirdly stingy over 'it's free of fees if it's over 400,000!'..."
+ },
+ {
+  "scope": "exness",
+  "id": "2131023524878061876",
+  "sentiment": "Negative",
+  "content_en": "Exness's servers are completely dead"
+ },
+ {
+  "scope": "exness",
+  "id": "2131067013103759824",
+  "sentiment": "Negative",
+  "content_en": "It's this time again\nMy cycle EA runs really badly on Exness, so I'll try to see if I can improve it from next week"
+ },
+ {
+  "scope": "industry",
+  "id": "2130664654955520062",
+  "sentiment": "Neutral",
+  "content_en": "My FXCM account has finished migrating to AVATRADE\n\n#OverseasFX https://t.co/O9CmXLcHIx"
+ },
+ {
+  "scope": "industry",
+  "id": "2130862710770561148",
+  "sentiment": "Positive",
+  "content_en": "This is the real thrill of overseas FX.\n\nOnce you can read the market, it's possible to go from a few thousand yen to nearly 1 million yen."
+ },
+ {
+  "scope": "industry",
+  "id": "2130935168462737513",
+  "sentiment": "Neutral",
+  "content_en": "Sometimes people recommend trading with super low leverage, but if you're going to do that, then rather than using an overseas FX broker I'd use a domestic FX broker with low fees and no withdrawal refusals.\n\nI'd understand something like using low leverage for the 1st position on the premise of pyramiding, but if you keep low leverage all the time, there's no point in doing overseas FX.\n\nThat's why I like all the high-leverage warriors, and I want to raise my chart analysis accuracy as far as possible so that I can trade on the premise of high leverage myself.\n\nI'm not wholeheartedly endorsing trading recklessly with high leverage like an idiot; I want to do managed high-leverage trading.\n\nIn order to grow funds as much as possible in as short a time as possible."
+ },
+ {
+  "scope": "industry",
+  "id": "2131275132157260279",
+  "sentiment": "Negative",
+  "content_en": "Everyone, absolutely do not do overseas FX.\nEven if you win 100 million yen and then get hit with a withdrawal refusal, you're left with 50 million yen in debt.\n\nIn the first place, with super high leverage, winning is almost impossible given how the human brain is built.\n\nAlso, \"people living overseas use overseas FX\" is a big lie. What is called overseas FX is global FX, and people overseas use local accounts."
+ }
+]

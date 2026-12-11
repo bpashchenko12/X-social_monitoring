@@ -3,37 +3,37 @@
   "enrich": null,
   "errors": [],
   "exit_code": 0,
-  "finished_at": "2026-12-10T16:31:03Z",
+  "finished_at": "2026-12-11T08:32:28Z",
   "gates": {
     "errors": [],
     "warnings": []
   },
-  "last_success_at": "2026-12-10T16:31:03Z",
+  "last_success_at": "2026-12-11T08:32:28Z",
   "last_sweep_at": "2026-12-09T08:50:17Z",
   "mode": "incremental",
   "notes": [
-    "competitors and the industry feed were not scraped in this run (they are refreshed once a day, in the morning run)",
-    "LLM translation is switched off (llm.enabled=false): 3 post(s) wait for manual translation (enrich-export / enrich-import)"
+    "LLM translation is switched off (llm.enabled=false): 9 post(s) wait for manual translation (enrich-export / enrich-import)"
   ],
-  "pending_after": 3,
-  "scope": "xm",
+  "pending_after": 9,
+  "pending_industry": 4,
+  "scope": "all",
   "scrape": {
     "budget_stopped": false,
     "capped": [],
     "failed": [],
-    "items": 11,
-    "ok": 6,
-    "requests": 6,
-    "spent_usd": 0.0624,
+    "items": 25,
+    "ok": 42,
+    "requests": 42,
+    "spent_usd": 0.4316,
     "window_days": 2
   },
-  "started_at": "2026-12-10T16:30:03Z",
+  "started_at": "2026-12-11T08:30:02Z",
   "status": "ok",
   "stores": {
     "exness": {
-      "pending": 0,
-      "posts": 1908,
-      "relevant": 232
+      "pending": 2,
+      "posts": 1910,
+      "relevant": 234
     },
     "hfm": {
       "pending": 0,
@@ -41,9 +41,9 @@
       "relevant": 171
     },
     "industry": {
-      "pending": 0,
-      "posts": 1195,
-      "relevant": 475
+      "pending": 4,
+      "posts": 1206,
+      "relevant": 479
     },
     "titanfx": {
       "pending": 0,
@@ -57,7 +57,7 @@
     },
     "xm": {
       "pending": 3,
-      "posts": 6360,
+      "posts": 6363,
       "relevant": 548
     },
     "xs": {

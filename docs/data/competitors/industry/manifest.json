@@ -5,9 +5,9 @@
     "kind": "industry",
     "name": "Overseas FX industry"
   },
-  "generated_at": "2026-12-10T16:31:03Z",
-  "latest_post_at": "2026-12-09T14:52:04Z",
-  "pending_enrichment": 0,
+  "generated_at": "2026-12-11T08:32:28Z",
+  "latest_post_at": "2026-12-11T06:29:23Z",
+  "pending_enrichment": 4,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -34,7 +34,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 475
+      "posts": 479
     },
     {
       "id": "campaigns",
@@ -102,7 +102,7 @@
         "入出金制限"
       ],
       "name": "Deposit & Withdrawal",
-      "posts": 264
+      "posts": 266
     },
     {
       "id": "reputation",
@@ -215,10 +215,10 @@
     },
     {
       "file": "weeks/2026-W50.json",
-      "max_date": "2026-12-09T14:52:04Z",
+      "max_date": "2026-12-11T06:29:23Z",
       "min_date": "2026-12-06T21:01:13Z",
-      "posts": 25,
-      "relevant_posts": 23,
+      "posts": 36,
+      "relevant_posts": 27,
       "week": "2026-W50"
     }
   ]

@@ -457,6 +457,80 @@
       ],
       "url": "https://x.com/i/status/2130939101201539265",
       "url_clicks": null
+    },
+    "2131023524878061876": {
+      "account_followers": 15871,
+      "account_handle": "bil_lio_n",
+      "account_name": "あけび",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "exnessが完全にサーバー終わってる",
+      "created_at": "2026-12-10T13:49:35Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-11T08:31:06Z",
+      "id": "2131023524878061876",
+      "image_url": null,
+      "impressions": 3898,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-11T08:31:06Z",
+      "likes": 20,
+      "metrics_updated_at": "2026-12-11T08:31:06Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 3,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "environment": [
+          "サーバー"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment"
+      ],
+      "url": "https://x.com/bil_lio_n/status/2131023524878061876",
+      "url_clicks": null
+    },
+    "2131067013103759824": {
+      "account_followers": 887,
+      "account_handle": "Gold15M",
+      "account_name": "Gold15分足のM",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "またこんな時間ですわ\nサイクルEAがExnessで回すとめっさ調子悪いので改善出来るか来週からやってみます",
+      "created_at": "2026-12-10T16:42:23Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-11T08:31:06Z",
+      "id": "2131067013103759824",
+      "image_url": null,
+      "impressions": 711,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-11T08:31:06Z",
+      "likes": 21,
+      "metrics_updated_at": "2026-12-11T08:31:06Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "environment": [
+          "EA"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment"
+      ],
+      "url": "https://x.com/Gold15M/status/2131067013103759824",
+      "url_clicks": null
     }
   },
   "schema_version": 1,

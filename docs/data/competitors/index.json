@@ -11,10 +11,10 @@
     {
       "color": "#0c8599",
       "id": "exness",
-      "latest_post_at": "2026-12-10T08:14:07Z",
+      "latest_post_at": "2026-12-10T16:42:23Z",
       "name": "Exness",
       "path": "competitors/exness",
-      "posts": 232
+      "posts": 234
     },
     {
       "color": "#5f3dc4",
@@ -41,15 +41,15 @@
       "posts": 97
     }
   ],
-  "generated_at": "2026-12-10T16:31:03Z",
+  "generated_at": "2026-12-11T08:32:28Z",
   "industry": {
     "color": "#2b8a3e",
     "id": "industry",
-    "latest_post_at": "2026-12-09T14:52:04Z",
+    "latest_post_at": "2026-12-11T06:29:23Z",
     "name": "Overseas FX industry",
     "path": "competitors/industry",
-    "posts": 475
+    "posts": 479
   },
-  "latest_post_at": "2026-12-10T08:25:18Z",
+  "latest_post_at": "2026-12-11T06:29:23Z",
   "schema_version": 1
 }

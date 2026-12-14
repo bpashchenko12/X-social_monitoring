@@ -4,9 +4,9 @@
     "id": "vantage",
     "name": "Vantage"
   },
-  "generated_at": "2026-12-11T16:30:56Z",
-  "latest_post_at": "2026-12-10T07:58:07Z",
-  "pending_enrichment": 0,
+  "generated_at": "2026-12-14T08:42:28Z",
+  "latest_post_at": "2026-12-14T08:30:00Z",
+  "pending_enrichment": 1,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -36,7 +36,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 33
+      "posts": 34
     },
     {
       "id": "campaigns",
@@ -53,7 +53,7 @@
         "ミッション"
       ],
       "name": "Campaigns & Cashback",
-      "posts": 3
+      "posts": 4
     },
     {
       "id": "competitions",
@@ -92,7 +92,7 @@
         "IB"
       ],
       "name": "Trading Environment",
-      "posts": 5
+      "posts": 6
     },
     {
       "id": "deposit_withdrawal",
@@ -109,7 +109,7 @@
         "決済"
       ],
       "name": "Deposit & Withdrawal",
-      "posts": 16
+      "posts": 17
     },
     {
       "id": "account_types",
@@ -196,11 +196,19 @@
     },
     {
       "file": "weeks/2026-W50.json",
-      "max_date": "2026-12-10T07:58:07Z",
+      "max_date": "2026-12-13T14:38:56Z",
       "min_date": "2026-12-06T15:01:30Z",
-      "posts": 28,
+      "posts": 189,
       "relevant_posts": 1,
       "week": "2026-W50"
+    },
+    {
+      "file": "weeks/2026-W51.json",
+      "max_date": "2026-12-14T08:30:00Z",
+      "min_date": "2026-12-13T15:15:00Z",
+      "posts": 63,
+      "relevant_posts": 1,
+      "week": "2026-W51"
     }
   ]
 }

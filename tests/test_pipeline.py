@@ -30,13 +30,13 @@ class QueryTests(unittest.TestCase):
 
     def test_macro_query(self):
         self.assertEqual(self.q["macro"]["query"],
-                         "(XMTrading OR XMトレーディング OR XM) lang:ja -filter:retweets min_faves:10 since:2026-10-08")
+                         "(XMTrading OR XMトレーディング OR XM) lang:ja -filter:retweets min_faves:0 since:2026-10-08")
 
     def test_topic_query_matches_proposal(self):
         self.assertEqual(
             self.q["competitions"]["query"],
             "(XMTrading OR XMトレーディング OR XM) (コンテスト OR コンペ OR 大会 OR トレードバトル) "
-            "lang:ja -filter:retweets min_faves:10 since:2026-10-08")
+            "lang:ja -filter:retweets min_faves:0 since:2026-10-08")
 
     def test_no_until_and_inputs(self):
         for q in self.q.values():
@@ -364,7 +364,7 @@ class CompetitorTests(unittest.TestCase):
                              ["macro", "campaigns", "competitions", "environment", "deposit_withdrawal", "account_types"])
             for q in qs:
                 self.assertTrue(q["query"].startswith("("), q["query"])
-                self.assertIn("lang:ja -filter:retweets min_faves:10 since:2026-10-13", q["query"])
+                self.assertIn("lang:ja -filter:retweets min_faves:0 since:2026-10-13", q["query"])
                 self.assertLessEqual(len(q["query"]), 480)
         q = {x["id"]: x["query"] for x in build_queries(self.cfgs["exness"], date(2026, 10, 20))}
         self.assertTrue(q["macro"].startswith("(Exness OR エクスネス) lang:ja"))

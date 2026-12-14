@@ -4,8 +4,8 @@
     "id": "hfm",
     "name": "HFM"
   },
-  "generated_at": "2026-12-14T10:53:04Z",
-  "latest_post_at": "2026-12-14T07:48:39Z",
+  "generated_at": "2026-12-14T11:27:29Z",
+  "latest_post_at": "2026-12-14T11:00:05Z",
   "pending_enrichment": 0,
   "schema_version": 1,
   "search": {
@@ -18,14 +18,14 @@
     "initial_backfill_days": 30,
     "language": "ja",
     "max_items": 200,
-    "min_faves": 10,
+    "min_faves": 0,
     "queries": {
-      "account_types": "(HFM OR \"HF Markets\" OR HotForex) (InfinityX OR インフィニティ OR Cent OR セント口座 OR Zero OR ゼロ口座 OR Pro OR プロ口座 OR Premium OR プレミアム口座 OR Katana OR \"Katana口座\" OR \"HFMコピー口座\" OR 口座) -広島 -ラジオ lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "campaigns": "(HFM OR \"HF Markets\" OR HotForex) (ボーナス OR 入金ボーナス OR キャッシュバック OR プロモ OR プロモーション OR キャンペーン OR リワード OR ロイヤルティ OR \"HFMロイヤルティ\") -広島 -ラジオ lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "competitions": "(HFM OR \"HF Markets\" OR HotForex) (コンテスト OR デモコンテスト OR トレーダーズアワード OR トレードコンテスト OR 大会 OR トレードイベント OR 取引イベント) -広島 -ラジオ lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "deposit_withdrawal": "(HFM OR \"HF Markets\" OR HotForex) (出金 OR 着金 OR 入金 OR 入金方法 OR 銀行 OR クレカ OR クレジットカード OR bitwallet OR 入出金) -広島 -ラジオ lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "environment": "(HFM OR \"HF Markets\" OR HotForex) (スプレッド OR 滑る OR スリッページ OR サーバー OR 鯖落ち OR MT4 OR MT5 OR レバレッジ OR アプリ OR 取引条件 OR 約定 OR ゼロカット OR EA OR IB OR \"HFMアプリ\") -広島 -ラジオ lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "macro": "(HFM OR \"HF Markets\" OR HotForex) -広島 -ラジオ lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>"
+      "account_types": "(HFM OR \"HF Markets\" OR HotForex) (InfinityX OR インフィニティ OR Cent OR セント口座 OR Zero OR ゼロ口座 OR Pro OR プロ口座 OR Premium OR プレミアム口座 OR Katana OR \"Katana口座\" OR \"HFMコピー口座\" OR 口座) -広島 -ラジオ lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "campaigns": "(HFM OR \"HF Markets\" OR HotForex) (ボーナス OR 入金ボーナス OR キャッシュバック OR プロモ OR プロモーション OR キャンペーン OR リワード OR ロイヤルティ OR \"HFMロイヤルティ\") -広島 -ラジオ lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "competitions": "(HFM OR \"HF Markets\" OR HotForex) (コンテスト OR デモコンテスト OR トレーダーズアワード OR トレードコンテスト OR 大会 OR トレードイベント OR 取引イベント) -広島 -ラジオ lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "deposit_withdrawal": "(HFM OR \"HF Markets\" OR HotForex) (出金 OR 着金 OR 入金 OR 入金方法 OR 銀行 OR クレカ OR クレジットカード OR bitwallet OR 入出金) -広島 -ラジオ lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "environment": "(HFM OR \"HF Markets\" OR HotForex) (スプレッド OR 滑る OR スリッページ OR サーバー OR 鯖落ち OR MT4 OR MT5 OR レバレッジ OR アプリ OR 取引条件 OR 約定 OR ゼロカット OR EA OR IB OR \"HFMアプリ\") -広島 -ラジオ lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "macro": "(HFM OR \"HF Markets\" OR HotForex) -広島 -ラジオ lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>"
     },
     "sort": "Latest + Top",
     "window_days": 7
@@ -35,7 +35,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 175
+      "posts": 254
     },
     {
       "id": "campaigns",
@@ -51,7 +51,7 @@
         "HFMロイヤルティ"
       ],
       "name": "Campaigns & Cashback",
-      "posts": 65
+      "posts": 85
     },
     {
       "id": "competitions",
@@ -87,7 +87,7 @@
         "HFMアプリ"
       ],
       "name": "Trading Environment",
-      "posts": 35
+      "posts": 68
     },
     {
       "id": "deposit_withdrawal",
@@ -103,7 +103,7 @@
         "入出金"
       ],
       "name": "Deposit & Withdrawal",
-      "posts": 58
+      "posts": 85
     },
     {
       "id": "account_types",
@@ -124,7 +124,7 @@
         "口座"
       ],
       "name": "Account Types",
-      "posts": 60
+      "posts": 96
     }
   ],
   "weeks": [
@@ -228,16 +228,16 @@
       "file": "weeks/2026-W50.json",
       "max_date": "2026-12-13T14:07:23Z",
       "min_date": "2026-12-06T22:37:53Z",
-      "posts": 63,
-      "relevant_posts": 10,
+      "posts": 170,
+      "relevant_posts": 64,
       "week": "2026-W50"
     },
     {
       "file": "weeks/2026-W51.json",
-      "max_date": "2026-12-14T07:48:39Z",
-      "min_date": "2026-12-13T20:31:15Z",
-      "posts": 6,
-      "relevant_posts": 1,
+      "max_date": "2026-12-14T11:00:05Z",
+      "min_date": "2026-12-13T15:25:43Z",
+      "posts": 83,
+      "relevant_posts": 26,
       "week": "2026-W51"
     }
   ]

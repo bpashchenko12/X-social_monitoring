@@ -14,7 +14,7 @@
       "text_terms": {
         "strong": ["HF Markets", "HFMarkets", "HotForex", "HFMアプリ", "HFMロイヤルティ", "HFMコピー"],
         "bare": ["HFM"],
-        "context_extra": ["コピトレ", "コピートレード", "垢BAN", "垢バン", "アカBAN", "アカウント停止", "アカウント凍結", "没収"]
+        "context_extra": ["XM", "Exness", "コピトレ", "コピートレード", "垢BAN", "垢バン", "アカBAN", "アカウント停止", "アカウント凍結", "没収"]
       },
       "non_matches": [],
       "exclude_terms": ["広島", "ラジオ"],

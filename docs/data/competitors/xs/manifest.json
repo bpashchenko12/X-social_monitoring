@@ -4,7 +4,7 @@
     "id": "xs",
     "name": "XS"
   },
-  "generated_at": "2026-12-14T10:53:04Z",
+  "generated_at": "2026-12-14T11:27:29Z",
   "latest_post_at": "2026-12-14T08:37:53Z",
   "pending_enrichment": 0,
   "schema_version": 1,
@@ -18,14 +18,14 @@
     "initial_backfill_days": 30,
     "language": "ja",
     "max_items": 200,
-    "min_faves": 10,
+    "min_faves": 0,
     "queries": {
-      "account_types": "(XS OR XS.com OR エックスエス) (スタンダード OR スタンダード口座 OR Standard OR セント口座 OR Cent OR プロ口座 OR Pro OR エリート OR エリート口座 OR Elite OR クラシック OR クラシック口座 OR Classic OR エクストラ OR エクストラ口座 OR Extra OR 口座) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "campaigns": "(XS OR XS.com OR エックスエス) (ボーナス OR 入金ボーナス OR キャッシュバック OR プロモ OR プロモーション OR キャンペーン OR リワード OR 賞金 OR 抽選会 OR 特典) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "competitions": "(XS OR XS.com OR エックスエス) (コンテスト OR トレード大会 OR デモ口座トレード大会 OR デモトレード大会 OR リアルトレード大会 OR 大会 OR トレードコンペ OR コンペ OR チャレンジ OR イベント OR 抽選会) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "deposit_withdrawal": "(XS OR XS.com OR エックスエス) (出金 OR 着金 OR 入金 OR 入金方法 OR 銀行 OR クレカ OR クレジットカード OR bitwallet OR 入出金 OR 決済 OR ウォレット) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "environment": "(XS OR XS.com OR エックスエス) (スプレッド OR 滑る OR スリッページ OR サーバー OR 鯖落ち OR MT4 OR MT5 OR レバレッジ OR アプリ OR 取引条件 OR 約定 OR ゼロカット OR EA OR IB OR コピートレード OR コピー取引) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "macro": "(XS OR XS.com OR エックスエス) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>"
+      "account_types": "(XS OR XS.com OR エックスエス) (スタンダード OR スタンダード口座 OR Standard OR セント口座 OR Cent OR プロ口座 OR Pro OR エリート OR エリート口座 OR Elite OR クラシック OR クラシック口座 OR Classic OR エクストラ OR エクストラ口座 OR Extra OR 口座) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "campaigns": "(XS OR XS.com OR エックスエス) (ボーナス OR 入金ボーナス OR キャッシュバック OR プロモ OR プロモーション OR キャンペーン OR リワード OR 賞金 OR 抽選会 OR 特典) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "competitions": "(XS OR XS.com OR エックスエス) (コンテスト OR トレード大会 OR デモ口座トレード大会 OR デモトレード大会 OR リアルトレード大会 OR 大会 OR トレードコンペ OR コンペ OR チャレンジ OR イベント OR 抽選会) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "deposit_withdrawal": "(XS OR XS.com OR エックスエス) (出金 OR 着金 OR 入金 OR 入金方法 OR 銀行 OR クレカ OR クレジットカード OR bitwallet OR 入出金 OR 決済 OR ウォレット) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "environment": "(XS OR XS.com OR エックスエス) (スプレッド OR 滑る OR スリッページ OR サーバー OR 鯖落ち OR MT4 OR MT5 OR レバレッジ OR アプリ OR 取引条件 OR 約定 OR ゼロカット OR EA OR IB OR コピートレード OR コピー取引) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "macro": "(XS OR XS.com OR エックスエス) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>"
     },
     "sort": "Latest + Top",
     "window_days": 7

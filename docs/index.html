@@ -624,7 +624,7 @@ body.modal-open{overflow:hidden}
   Object.assign(I18N.en, {
     navInd: "Industry", titleInd: "Overseas FX Industry X Monitor", subtitleInd: "Japanese posts about the overseas FX industry (海外FX) - ranked by engagement",
     hMacroInd: "Overall Top Overseas FX Posts", topicMacroInd: "Overall Overseas FX", qBrandOnlyInd: "none - every post that mentions the base term",
-    footerInd: "Industry data comes from the same pipeline as the XM Monitor, but the base term is 海外FX instead of a brand name: Japanese posts with at least 10 likes whose own text contains 海外FX. It shows what users discuss about the offshore-FX industry as a whole; it is not about any single broker. Sentiment is the tone toward the overseas FX industry, not toward XM. Translations are machine-generated and the most-liked posts are translated first, so some posts can show \"Translation pending\". Impressions = X view count at the last fetch. Times are shown in JST.",
+    footerInd: "Industry data comes from the same pipeline as the XM Monitor, but the base term is 海外FX instead of a brand name: Japanese posts whose own text contains 海外FX. It shows what users discuss about the offshore-FX industry as a whole; it is not about any single broker. Sentiment is the tone toward the overseas FX industry, not toward XM. Translations are machine-generated and the most-liked posts are translated first, so some posts can show \"Translation pending\". Impressions = X view count at the last fetch. Times are shown in JST.",
     qAfterTxtInd: "Each post is checked again: the text itself must contain 海外FX (a match on the author's name or handle alone does not count). A post is listed under a topic when its own text contains one of that topic's words (see \"Matched keywords\"), so topic counts add up to more than the total. Posts can mention several brokers or none; this view is about the industry as a whole.",
     navXm: "XM Monitor", navComp: "Competitors", titleComp: "Competitor X Mention Monitor", subtitleComp: "Japanese posts mentioning competing brokers - ranked by engagement",
     ovTab: "Overview", official: "Official", officialTip: "Posted by the brand's own X account", hideOfficial: "Hide official accounts",
@@ -635,13 +635,13 @@ body.modal-open{overflow:hidden}
     ovTrendImp: "Impressions per day (JST)", ovMatrixHintImp: "Share of each brand's impressions. Click a number to open the posts.",
     ovSentImp: (p, n, u) => `${p}% positive \u00b7 ${n}% negative \u00b7 ${u}% neutral (by impressions)`,
     ovTrend: "Posts per day (JST)", ovTop: "Posts across competitors", ovTopNone: "No competitor posts in this date range.",
-    footerComp: "Competitor data comes from the same pipeline as the XM Monitor: Japanese posts with at least 10 likes whose own text names the brand. \"Official\" marks posts from the brand's own X account; they are kept but can be hidden. Sentiment is the tone toward the named brand; translations are machine-generated. Impressions = X view count at the last fetch. Times are shown in JST.",
+    footerComp: "Competitor data comes from the same pipeline as the XM Monitor: Japanese posts whose own text names the brand. \"Official\" marks posts from the brand's own X account; they are kept but can be hidden. Sentiment is the tone toward the named brand; translations are machine-generated. Impressions = X view count at the last fetch. Times are shown in JST.",
     qAfterTxtBrand: (n) => `Each post is checked again: the text itself must contain ${n}, and a bare short name counts only next to a trading word. Look-alike meanings (for example a radio station with the same initials) are dropped and not published. Posts from the brand's own official account are always kept and marked Official. A post is listed under a topic when its own text contains one of that topic's words (see "Matched keywords"), so topic counts add up to more than the total.`,
   });
   Object.assign(I18N.ja, {
     navInd: "業界", titleInd: "海外FX業界 X モニター", subtitleInd: "海外FXに関する日本語投稿 ― エンゲージメント順",
     hMacroInd: "海外FX全体の投稿（上位）", topicMacroInd: "海外FX全体", qBrandOnlyInd: "なし（基本ワードを含むすべての投稿）",
-    footerInd: "業界データはXMモニターと同じパイプラインで収集していますが、ブランド名ではなく「海外FX」を基本ワードにしています（いいね10件以上で、本文に「海外FX」を含む日本語投稿）。海外FX業界全体についてユーザーが何を話題にしているかを示し、特定のブローカーに関するものではありません。センチメントはXMではなく海外FX業界に対するトーン、翻訳は機械翻訳です。いいねの多い投稿から順に翻訳するため、「翻訳待ち」と表示される投稿があります。インプレッション＝最終取得時点の表示回数。時刻はJSTです。",
+    footerInd: "業界データはXMモニターと同じパイプラインで収集していますが、ブランド名ではなく「海外FX」を基本ワードにしています（本文に「海外FX」を含む日本語投稿）。海外FX業界全体についてユーザーが何を話題にしているかを示し、特定のブローカーに関するものではありません。センチメントはXMではなく海外FX業界に対するトーン、翻訳は機械翻訳です。いいねの多い投稿から順に翻訳するため、「翻訳待ち」と表示される投稿があります。インプレッション＝最終取得時点の表示回数。時刻はJSTです。",
     qAfterTxtInd: "取得した各投稿を再確認します。本文に「海外FX」が含まれることが条件で、投稿者名やハンドル名の一致だけでは対象になりません。投稿は、本文にそのトピックのワードが含まれる場合に該当トピックへ分類されるため（「該当キーワード」列を参照）、トピック別件数の合計は全体を上回ります。複数のブローカー、またはブローカー名なしの投稿も含まれます。この画面はブランドではなく業界全体を対象としています。",
     navXm: "XM モニター", navComp: "競合比較", titleComp: "競合 X メンションモニター", subtitleComp: "競合ブローカーを言及する日本語投稿 ― エンゲージメント順",
     ovTab: "概要", official: "公式", officialTip: "ブランド公式Xアカウントの投稿", hideOfficial: "公式アカウントを非表示",
@@ -652,7 +652,7 @@ body.modal-open{overflow:hidden}
     ovTrendImp: "日別インプレッション数（JST）", ovMatrixHintImp: "各ブランドのインプレッションに占める割合です。数字をクリックすると投稿を表示します。",
     ovSentImp: (p, n, u) => `ポジティブ${p}% \u00b7 ネガティブ${n}% \u00b7 中立${u}%（インプレッション基準）`,
     ovTrend: "日別投稿数（JST）", ovTop: "競合の投稿一覧", ovTopNone: "この期間の競合投稿はありません。",
-    footerComp: "競合データはXMモニターと同じパイプラインで収集しています（いいね10件以上で、本文にブランド名を含む日本語投稿）。「公式」はブランド公式Xアカウントの投稿で、保持されますが非表示にできます。センチメントは該当ブランドに対するトーン、翻訳は機械翻訳です。インプレッション＝最終取得時点の表示回数。時刻はJSTです。",
+    footerComp: "競合データはXMモニターと同じパイプラインで収集しています（本文にブランド名を含む日本語投稿）。「公式」はブランド公式Xアカウントの投稿で、保持されますが非表示にできます。センチメントは該当ブランドに対するトーン、翻訳は機械翻訳です。インプレッション＝最終取得時点の表示回数。時刻はJSTです。",
     qAfterTxtBrand: (n) => `取得した各投稿を再確認します。本文に${n}が含まれること、短い名称のみの場合は取引関連語と一緒の場合のみ対象です。同じ頭文字の別の意味（例：ラジオ局）は除外し、公開しません。ブランド公式アカウントの投稿は常に保持し「公式」と表示します。投稿は、本文にそのトピックのワードが含まれる場合に該当トピックへ分類されるため（「該当キーワード」列を参照）、トピック別件数の合計は全体を上回ります。`,
   });
   const savedLang = (() => { try { return localStorage.getItem("xm_lang"); } catch (e) { return null; } })();

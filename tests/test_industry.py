@@ -44,7 +44,7 @@ class IndustryConfigTests(unittest.TestCase):
             self.assertTrue(s.startswith('("海外FX")'), s)
             self.assertIn("lang:ja", s)
             self.assertIn("-filter:retweets", s)
-            self.assertIn("min_faves:10", s)
+            self.assertIn("min_faves:0", s)
             self.assertLessEqual(len(s), competitors.MAX_QUERY_CHARS)
             self.assertNotIn("XM", s)
 

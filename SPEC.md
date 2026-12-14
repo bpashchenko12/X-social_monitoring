@@ -53,7 +53,7 @@ The dashboard asks for an e-mail and a shared password first. The password is ch
 
 ## 4. Phase 1 test parameters
 
-- Threshold: `min_faves:10` (more than 10 likes), past 7 days, Japanese.
+- Threshold: `min_faves:0` (no like floor), past 7 days, Japanese.
 - 100 posts per query x 6 queries (1 macro + 5 topics) = max 600 posts.
 - Output: dashboard tabs (one per query) + CSV export per tab (stand-in for the 6 spreadsheet tabs).
 - Purpose: evaluate real volume and decide final thresholds. All thresholds live in `config/queries.json`.
@@ -61,7 +61,7 @@ The dashboard asks for an e-mail and a shared password first. The password is ch
 ## 5. Data source and cost control
 
 Actor: `xquik/x-tweet-scraper`, pay-per-result $0.00015 per delivered tweet (about $0.15 per 1,000) plus a few cents of Apify platform usage, no start fee, no minimum per query, works on every Apify plan including FREE.
-Input used: `searchTerms: [<query>]`, `queryType: "Latest + Top"`, `maxItems: 200`. Language, likes threshold and date window are expressed in the X query itself (`lang:ja`, `min_faves:10`, `since:`).
+Input used: `searchTerms: [<query>]`, `queryType: "Latest + Top"`, `maxItems: 200`. Language, likes threshold and date window are expressed in the X query itself (`lang:ja`, `min_faves:0`, `since:`).
 
 Actor history: `apidojo/tweet-scraper` was the first choice but on a FREE Apify plan it runs in demo mode (5 runs/month, 10 items, then placeholder rows), so it was replaced. `api-ninja` ($15/1k on FREE) and `kaitoeasyapi` (free-user limits, mock rows) were rejected. The actor is a config value (`actor`, `price_per_1k_usd`, `min_billed_items`, `run_overhead_usd`); the pipeline accepts both `author.userName` and `author.username`.
 
@@ -237,7 +237,7 @@ Only posts returned by the scraper are published. Test inputs in `tests/fixtures
 A third dashboard tab, "Industry", shows what Japanese users post about the offshore-FX industry as a whole (requested by Nozawa-san, with the new December regulation in mind). It is not a broker: it is a pseudo-brand in `config/competitors.json` with `"kind": "industry"`, id `industry`, `query_terms` / `text_terms.strong` = `海外FX`, and keeps its own store `docs/data/competitors/industry/`.
 
 - Topics (tabs): Overall (macro), Campaigns & Cashback, Trading Environment, Deposit & Withdrawal, Reputation & Customer Experience, Regulation, Fraud & Security. The first four come from the base taxonomy (only the ones listed in the entry's `topics`), the last two are the entry's `extra_topics`. The keyword lists come from the project file "Competitors and Industry Queries". XM-only topics (Competitions, Account Types) are not used.
-- Queries: `("海外FX") (kw OR kw ...) lang:ja -filter:retweets min_faves:10 since:...`, six per run (about $0.04 each, cap 200 items). Relevance: the post text itself must contain 海外FX (NFKC-normalised, so full-width letters and hashtags count); an author name/handle match alone does not.
+- Queries: `("海外FX") (kw OR kw ...) lang:ja -filter:retweets min_faves:0 since:...`, six per run (about $0.04 each, cap 200 items). Relevance: the post text itself must contain 海外FX (NFKC-normalised, so full-width letters and hashtags count); an author name/handle match alone does not.
 - `competitors/index.json` lists it under its own `industry` key, never in `brands`, so the Competitors overview and older dashboards never mix it in. The tab appears only when the key exists; deep links to a missing view fall back to XM Monitor.
 - Sentiment is the tone toward the overseas-FX industry (praise/trust/benefits = Positive; complaints, scam warnings, regulation worries = Negative; factual or promotional = Neutral), not toward XM. The prompt addition (`translate.INDUSTRY_PROMPT`) is used only for batches that contain an industry post.
 - Volume control: the feed carries about 15 relevant posts a day. At most `llm.max_industry_posts_per_run` (40) industry-only posts are translated per run, most-liked first, after XM and competitor posts; the rest stay "Translation pending" in the dashboard and are picked up later. The industry backlog never raises the pending-translation alert (it is reported as `pending_industry`).

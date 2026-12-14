@@ -5,7 +5,7 @@
     "kind": "industry",
     "name": "Overseas FX industry"
   },
-  "generated_at": "2026-12-14T10:53:05Z",
+  "generated_at": "2026-12-14T11:27:30Z",
   "latest_post_at": "2026-12-14T03:32:10Z",
   "pending_enrichment": 0,
   "schema_version": 1,
@@ -17,14 +17,14 @@
     "initial_backfill_days": 30,
     "language": "ja",
     "max_items": 200,
-    "min_faves": 10,
+    "min_faves": 0,
     "queries": {
-      "campaigns": "(\"海外FX\") (ボーナス OR キャッシュバック OR プロモ OR キャンペーン OR リワード OR ロイヤルティ OR ポイント OR 特典 OR ミッション OR 紹介 OR 抽選 OR 賞金) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "deposit_withdrawal": "(\"海外FX\") (出金 OR 着金 OR 入金 OR 銀行 OR クレジットカード OR デビットカード OR bitwallet OR STICPAY OR 仮想通貨 OR 暗号資産 OR ウォレット OR 決済 OR 送金 OR 返金 OR 手数料 OR 入出金制限) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "environment": "(\"海外FX\") (スプレッド OR スリッページ OR 約定 OR リクオート OR サーバー OR 障害 OR MT4 OR MT5 OR レバレッジ OR アプリ OR TradingView OR 取引条件 OR ゼロカット OR 追証 OR ロスカット OR EA OR IB OR 自動売買 OR コピートレード) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "macro": "(\"海外FX\") lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "regulation": "(\"海外FX\") (金融ライセンス OR 規制 OR 金融庁 OR 無登録 OR 監督 OR 信託保全 OR 分別管理 OR 投資者保護 OR 詐欺 OR 偽サイト OR なりすまし OR ハッカー OR ハッキング OR 不正アクセス OR 不正ログイン OR 乗っ取り OR 個人情報流出 OR 情報漏洩 OR マルウェア OR ウイルス OR フィッシング OR 資金持ち逃げ OR 夜逃げ OR 業者が飛ぶ OR 弁護士 OR 消費者センター) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "reputation": "(\"海外FX\") (口コミ OR 評判 OR レビュー OR 体験談 OR 感想 OR おすすめ OR 人気 OR 信頼 OR 安全 OR 危険 OR 怪しい OR サポート OR 問い合わせ OR 対応 OR 返信 OR 本人確認 OR KYC OR 口座凍結 OR 利用規約) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>"
+      "campaigns": "(\"海外FX\") (ボーナス OR キャッシュバック OR プロモ OR キャンペーン OR リワード OR ロイヤルティ OR ポイント OR 特典 OR ミッション OR 紹介 OR 抽選 OR 賞金) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "deposit_withdrawal": "(\"海外FX\") (出金 OR 着金 OR 入金 OR 銀行 OR クレジットカード OR デビットカード OR bitwallet OR STICPAY OR 仮想通貨 OR 暗号資産 OR ウォレット OR 決済 OR 送金 OR 返金 OR 手数料 OR 入出金制限) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "environment": "(\"海外FX\") (スプレッド OR スリッページ OR 約定 OR リクオート OR サーバー OR 障害 OR MT4 OR MT5 OR レバレッジ OR アプリ OR TradingView OR 取引条件 OR ゼロカット OR 追証 OR ロスカット OR EA OR IB OR 自動売買 OR コピートレード) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "macro": "(\"海外FX\") lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "regulation": "(\"海外FX\") (金融ライセンス OR 規制 OR 金融庁 OR 無登録 OR 監督 OR 信託保全 OR 分別管理 OR 投資者保護 OR 詐欺 OR 偽サイト OR なりすまし OR ハッカー OR ハッキング OR 不正アクセス OR 不正ログイン OR 乗っ取り OR 個人情報流出 OR 情報漏洩 OR マルウェア OR ウイルス OR フィッシング OR 資金持ち逃げ OR 夜逃げ OR 業者が飛ぶ OR 弁護士 OR 消費者センター) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "reputation": "(\"海外FX\") (口コミ OR 評判 OR レビュー OR 体験談 OR 感想 OR おすすめ OR 人気 OR 信頼 OR 安全 OR 危険 OR 怪しい OR サポート OR 問い合わせ OR 対応 OR 返信 OR 本人確認 OR KYC OR 口座凍結 OR 利用規約) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>"
     },
     "sort": "Latest + Top",
     "window_days": 7

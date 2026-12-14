@@ -4,7 +4,7 @@
     "id": "titanfx",
     "name": "Titan FX"
   },
-  "generated_at": "2026-12-14T10:53:04Z",
+  "generated_at": "2026-12-14T11:27:29Z",
   "latest_post_at": "2026-12-14T07:54:16Z",
   "pending_enrichment": 0,
   "schema_version": 1,
@@ -18,14 +18,14 @@
     "initial_backfill_days": 30,
     "language": "ja",
     "max_items": 200,
-    "min_faves": 10,
+    "min_faves": 0,
     "queries": {
-      "account_types": "(TitanFX OR \"Titan FX\" OR \"タイタンFX\") (\"Zeroスタンダード\" OR ゼロスタンダード OR \"Zeroスタンダード口座\" OR \"Zeroブレード\" OR ゼロブレード OR \"Zeroブレード口座\" OR \"Zeroマイクロ\" OR ゼロマイクロ OR \"Zeroマイクロ口座\" OR スタンダード口座 OR ブレード口座 OR マイクロ口座 OR 口座) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "campaigns": "(TitanFX OR \"Titan FX\" OR \"タイタンFX\") (ボーナス OR 入金ボーナス OR キャッシュバック OR 無限キャッシュバック OR プロモ OR プロモーション OR キャンペーン OR ポイント祭 OR 入金キャンペーン) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "competitions": "(TitanFX OR \"Titan FX\" OR \"タイタンFX\") (コンテスト OR \"TITAN FXコンテスト\" OR デモトレードチャレンジ OR ボーダレス OR トレーディングコンペ OR トレードコンテスト OR トーナメント OR 大会 OR トレードバトル) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "deposit_withdrawal": "(TitanFX OR \"Titan FX\" OR \"タイタンFX\") (出金 OR 着金 OR 入金 OR 入金方法 OR 銀行 OR クレカ OR クレジットカード OR bitwallet OR 入出金 OR 決済) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "environment": "(TitanFX OR \"Titan FX\" OR \"タイタンFX\") (スプレッド OR 滑る OR スリッページ OR サーバー OR 鯖落ち OR MT4 OR MT5 OR レバレッジ OR アプリ OR \"Titan FX Social\" OR 取引条件 OR 約定 OR ゼロカット OR EA OR IB OR \"Zero Point\") lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "macro": "(TitanFX OR \"Titan FX\" OR \"タイタンFX\") lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>"
+      "account_types": "(TitanFX OR \"Titan FX\" OR \"タイタンFX\") (\"Zeroスタンダード\" OR ゼロスタンダード OR \"Zeroスタンダード口座\" OR \"Zeroブレード\" OR ゼロブレード OR \"Zeroブレード口座\" OR \"Zeroマイクロ\" OR ゼロマイクロ OR \"Zeroマイクロ口座\" OR スタンダード口座 OR ブレード口座 OR マイクロ口座 OR 口座) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "campaigns": "(TitanFX OR \"Titan FX\" OR \"タイタンFX\") (ボーナス OR 入金ボーナス OR キャッシュバック OR 無限キャッシュバック OR プロモ OR プロモーション OR キャンペーン OR ポイント祭 OR 入金キャンペーン) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "competitions": "(TitanFX OR \"Titan FX\" OR \"タイタンFX\") (コンテスト OR \"TITAN FXコンテスト\" OR デモトレードチャレンジ OR ボーダレス OR トレーディングコンペ OR トレードコンテスト OR トーナメント OR 大会 OR トレードバトル) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "deposit_withdrawal": "(TitanFX OR \"Titan FX\" OR \"タイタンFX\") (出金 OR 着金 OR 入金 OR 入金方法 OR 銀行 OR クレカ OR クレジットカード OR bitwallet OR 入出金 OR 決済) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "environment": "(TitanFX OR \"Titan FX\" OR \"タイタンFX\") (スプレッド OR 滑る OR スリッページ OR サーバー OR 鯖落ち OR MT4 OR MT5 OR レバレッジ OR アプリ OR \"Titan FX Social\" OR 取引条件 OR 約定 OR ゼロカット OR EA OR IB OR \"Zero Point\") lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "macro": "(TitanFX OR \"Titan FX\" OR \"タイタンFX\") lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>"
     },
     "sort": "Latest + Top",
     "window_days": 7

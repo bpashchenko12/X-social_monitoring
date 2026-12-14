@@ -4,7 +4,7 @@
     "id": "exness",
     "name": "Exness"
   },
-  "generated_at": "2026-12-14T10:53:04Z",
+  "generated_at": "2026-12-14T11:27:29Z",
   "latest_post_at": "2026-12-14T08:31:01Z",
   "pending_enrichment": 0,
   "schema_version": 1,
@@ -17,14 +17,14 @@
     "initial_backfill_days": 30,
     "language": "ja",
     "max_items": 200,
-    "min_faves": 10,
+    "min_faves": 0,
     "queries": {
-      "account_types": "(Exness OR エクスネス) (スタンダード OR スタンダード口座 OR スタンダードセント OR スタンダードセント口座 OR ロースプレッド OR ロースプレッド口座 OR \"Raw Spread\" OR ゼロ口座 OR Zero OR プロ口座 OR Pro OR 口座) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "campaigns": "(Exness OR エクスネス) (ボーナス OR 入金ボーナス OR キャッシュバック OR プロモ OR プロモーション OR キャンペーン OR リワード OR \"Exness Rewards\" OR リワードプログラム) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "competitions": "(Exness OR エクスネス) (コンテスト OR コンペ OR コンペティション OR 大会 OR トレード大会 OR トレードチャレンジ OR イベント OR チャレンジ) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "deposit_withdrawal": "(Exness OR エクスネス) (出金 OR 着金 OR 入金 OR 入金方法 OR 銀行 OR クレカ OR クレジットカード OR bitwallet OR 入出金 OR 決済) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "environment": "(Exness OR エクスネス) (スプレッド OR 滑る OR スリッページ OR サーバー OR 鯖落ち OR MT4 OR MT5 OR レバレッジ OR アプリ OR \"Exness Trade\" OR 取引条件 OR 約定 OR ゼロカット OR EA OR IB) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>",
-      "macro": "(Exness OR エクスネス) lang:ja -filter:retweets min_faves:10 since:<run date - 7 days>"
+      "account_types": "(Exness OR エクスネス) (スタンダード OR スタンダード口座 OR スタンダードセント OR スタンダードセント口座 OR ロースプレッド OR ロースプレッド口座 OR \"Raw Spread\" OR ゼロ口座 OR Zero OR プロ口座 OR Pro OR 口座) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "campaigns": "(Exness OR エクスネス) (ボーナス OR 入金ボーナス OR キャッシュバック OR プロモ OR プロモーション OR キャンペーン OR リワード OR \"Exness Rewards\" OR リワードプログラム) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "competitions": "(Exness OR エクスネス) (コンテスト OR コンペ OR コンペティション OR 大会 OR トレード大会 OR トレードチャレンジ OR イベント OR チャレンジ) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "deposit_withdrawal": "(Exness OR エクスネス) (出金 OR 着金 OR 入金 OR 入金方法 OR 銀行 OR クレカ OR クレジットカード OR bitwallet OR 入出金 OR 決済) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "environment": "(Exness OR エクスネス) (スプレッド OR 滑る OR スリッページ OR サーバー OR 鯖落ち OR MT4 OR MT5 OR レバレッジ OR アプリ OR \"Exness Trade\" OR 取引条件 OR 約定 OR ゼロカット OR EA OR IB) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>",
+      "macro": "(Exness OR エクスネス) lang:ja -filter:retweets min_faves:0 since:<run date - 7 days>"
     },
     "sort": "Latest + Top",
     "window_days": 7

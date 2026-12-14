@@ -2261,3 +2261,9 @@
 {"actor": "xquik~x-tweet-scraper", "cost_usd": 0.0183, "input_hash": "f3870dde09f84a64", "items": 55, "query_id": "hfm/environment", "ts": "2026-12-14T11:01:45Z"}
 {"actor": "xquik~x-tweet-scraper", "cost_usd": 0.0238, "input_hash": "8eec1515e0edaca1", "items": 92, "query_id": "hfm/deposit_withdrawal", "ts": "2026-12-14T11:02:52Z"}
 {"actor": "xquik~x-tweet-scraper", "cost_usd": 0.017, "input_hash": "104c33a376c19289", "items": 47, "query_id": "hfm/account_types", "ts": "2026-12-14T11:03:28Z"}
+{"actor": "xquik~x-tweet-scraper", "cost_usd": 0.04, "input_hash": "7c62824affdcbc80", "items": 200, "query_id": "xm/macro", "ts": "2026-12-14T16:31:29Z"}
+{"actor": "xquik~x-tweet-scraper", "cost_usd": 0.04, "input_hash": "fd7da4969f587b28", "items": 200, "query_id": "xm/competitions", "ts": "2026-12-14T16:34:08Z"}
+{"actor": "xquik~x-tweet-scraper", "cost_usd": 0.04, "input_hash": "0931f69ea55fe305", "items": 200, "query_id": "xm/account_types", "ts": "2026-12-14T16:34:18Z"}
+{"actor": "xquik~x-tweet-scraper", "cost_usd": 0.04, "input_hash": "906c6b227a2ce7e8", "items": 200, "query_id": "xm/deposit_withdrawal", "ts": "2026-12-14T16:34:18Z"}
+{"actor": "xquik~x-tweet-scraper", "cost_usd": 0.0382, "input_hash": "050d13cf268f0c5c", "items": 188, "query_id": "xm/environment", "ts": "2026-12-14T16:34:37Z"}
+{"actor": "xquik~x-tweet-scraper", "cost_usd": 0.0349, "input_hash": "a9d7f227f6553049", "items": 166, "query_id": "xm/campaigns", "ts": "2026-12-14T16:34:38Z"}

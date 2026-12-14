@@ -285,11 +285,11 @@
       "account_handle": "manbou_sousai",
       "account_name": "まんぼう総裁(2代目)",
       "bookmarks": 57,
-      "content_en": null,
+      "content_en": "XM is still No. 1 in the Japanese market (though it has declined compared with its heyday)\n\nHFM leads the race for 2nd place, competing with Exness\n\n3rd is XS, a single rider trailing behind\n\n4th and below are brokers with long-established customer bases such as TITAN FX and Axiory\n\nThis is the analysis from the Cyprus 🇨🇾 side",
       "content_original": "XMが日本市場No.1なのは依然として変わらず(ただし、全盛期に比べて落ちてきたのはある)\n\n2位争いはHFMが優勢でexnessと競ってる\n\n3位は後方一騎のXS\n\n4位以下は長年やってて顧客基盤があるTITAN FXやaxioryなど\n\nキプロス🇨🇾方面ではこのような分析ですね",
       "created_at": "2026-12-13T00:03:27Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-14T10:52:52Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-14T08:39:30Z",
       "id": "2131902786287833485",
@@ -304,7 +304,7 @@
       "relevant": true,
       "replies": 5,
       "retweets": 5,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {},
       "topics": [
         "macro"

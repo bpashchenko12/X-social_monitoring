@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:27:29Z",
+  "generated_at": "2026-12-14T11:51:43Z",
   "latest_post_at": "2026-12-14T08:30:01Z",
   "pending_enrichment": 0,
   "schema_version": 1,
@@ -30,7 +30,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 562
+      "posts": 557
     },
     {
       "id": "campaigns",
@@ -107,7 +107,7 @@
         "口座"
       ],
       "name": "Account Types",
-      "posts": 216
+      "posts": 215
     }
   ],
   "weeks": [
@@ -188,7 +188,7 @@
       "max_date": "2026-11-22T14:36:30Z",
       "min_date": "2026-11-15T15:01:28Z",
       "posts": 1010,
-      "relevant_posts": 41,
+      "relevant_posts": 39,
       "week": "2026-W47"
     },
     {
@@ -212,7 +212,7 @@
       "max_date": "2026-12-13T14:19:34Z",
       "min_date": "2026-12-06T16:14:43Z",
       "posts": 184,
-      "relevant_posts": 31,
+      "relevant_posts": 29,
       "week": "2026-W50"
     },
     {
@@ -220,7 +220,7 @@
       "max_date": "2026-12-14T08:30:01Z",
       "min_date": "2026-12-13T15:18:27Z",
       "posts": 54,
-      "relevant_posts": 3,
+      "relevant_posts": 2,
       "week": "2026-W51"
     }
   ]

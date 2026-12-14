@@ -68,6 +68,11 @@ class RelevanceTests(unittest.TestCase):
         self.assertFalse(check_relevance("SiriusXM を聴く", CFG["brand_non_matches"])[0])
         self.assertTrue(check_relevance("SiriusXM とXMTrading", CFG["brand_non_matches"])[0])
 
+    def test_known_lookalikes_excluded(self):
+        for t in ["シリウスXMパトリオットの番組 資金", "#XMチャンピオンシップ ラジコン", "エントリー機のXM-5です",
+                  "E&CのXMを買うつもり ポジ #XMプラ"]:
+            self.assertFalse(check_relevance(t, CFG["brand_non_matches"])[0], t)
+
     def test_promo(self):
         self.assertTrue(is_promo("ボーナス #PR"))
         self.assertTrue(is_promo("https://affx.click/abc"))

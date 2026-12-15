@@ -4,9 +4,9 @@
     "id": "exness",
     "name": "Exness"
   },
-  "generated_at": "2026-12-14T16:34:39Z",
-  "latest_post_at": "2026-12-14T08:31:01Z",
-  "pending_enrichment": 0,
+  "generated_at": "2026-12-15T08:39:23Z",
+  "latest_post_at": "2026-12-15T08:32:37Z",
+  "pending_enrichment": 47,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -34,7 +34,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 238
+      "posts": 285
     },
     {
       "id": "campaigns",
@@ -50,7 +50,7 @@
         "リワードプログラム"
       ],
       "name": "Campaigns & Cashback",
-      "posts": 21
+      "posts": 27
     },
     {
       "id": "competitions",
@@ -65,7 +65,7 @@
         "チャレンジ"
       ],
       "name": "Competitions & Events",
-      "posts": 6
+      "posts": 7
     },
     {
       "id": "environment",
@@ -87,7 +87,7 @@
         "IB"
       ],
       "name": "Trading Environment",
-      "posts": 51
+      "posts": 74
     },
     {
       "id": "deposit_withdrawal",
@@ -104,7 +104,7 @@
         "決済"
       ],
       "name": "Deposit & Withdrawal",
-      "posts": 75
+      "posts": 90
     },
     {
       "id": "account_types",
@@ -123,7 +123,7 @@
         "口座"
       ],
       "name": "Account Types",
-      "posts": 40
+      "posts": 51
     }
   ],
   "weeks": [
@@ -217,18 +217,18 @@
     },
     {
       "file": "weeks/2026-W50.json",
-      "max_date": "2026-12-13T14:11:30Z",
+      "max_date": "2026-12-13T14:19:31Z",
       "min_date": "2026-12-07T04:47:08Z",
-      "posts": 65,
-      "relevant_posts": 10,
+      "posts": 128,
+      "relevant_posts": 21,
       "week": "2026-W50"
     },
     {
       "file": "weeks/2026-W51.json",
-      "max_date": "2026-12-14T08:31:01Z",
+      "max_date": "2026-12-15T08:32:37Z",
       "min_date": "2026-12-13T15:10:57Z",
-      "posts": 29,
-      "relevant_posts": 1,
+      "posts": 314,
+      "relevant_posts": 37,
       "week": "2026-W51"
     }
   ]

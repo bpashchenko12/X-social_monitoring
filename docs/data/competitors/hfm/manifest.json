@@ -4,9 +4,9 @@
     "id": "hfm",
     "name": "HFM"
   },
-  "generated_at": "2026-12-14T16:34:39Z",
-  "latest_post_at": "2026-12-14T11:00:05Z",
-  "pending_enrichment": 0,
+  "generated_at": "2026-12-15T08:39:23Z",
+  "latest_post_at": "2026-12-15T08:30:21Z",
+  "pending_enrichment": 44,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -35,7 +35,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 254
+      "posts": 298
     },
     {
       "id": "campaigns",
@@ -51,7 +51,7 @@
         "HFMロイヤルティ"
       ],
       "name": "Campaigns & Cashback",
-      "posts": 85
+      "posts": 103
     },
     {
       "id": "competitions",
@@ -65,7 +65,7 @@
         "取引イベント"
       ],
       "name": "Competitions & Events",
-      "posts": 6
+      "posts": 8
     },
     {
       "id": "environment",
@@ -87,7 +87,7 @@
         "HFMアプリ"
       ],
       "name": "Trading Environment",
-      "posts": 68
+      "posts": 84
     },
     {
       "id": "deposit_withdrawal",
@@ -103,7 +103,7 @@
         "入出金"
       ],
       "name": "Deposit & Withdrawal",
-      "posts": 85
+      "posts": 109
     },
     {
       "id": "account_types",
@@ -124,7 +124,7 @@
         "口座"
       ],
       "name": "Account Types",
-      "posts": 96
+      "posts": 110
     }
   ],
   "weeks": [
@@ -228,16 +228,16 @@
       "file": "weeks/2026-W50.json",
       "max_date": "2026-12-13T14:07:23Z",
       "min_date": "2026-12-06T22:37:53Z",
-      "posts": 170,
+      "posts": 174,
       "relevant_posts": 64,
       "week": "2026-W50"
     },
     {
       "file": "weeks/2026-W51.json",
-      "max_date": "2026-12-14T11:00:05Z",
+      "max_date": "2026-12-15T08:30:21Z",
       "min_date": "2026-12-13T15:25:43Z",
-      "posts": 83,
-      "relevant_posts": 26,
+      "posts": 207,
+      "relevant_posts": 70,
       "week": "2026-W51"
     }
   ]

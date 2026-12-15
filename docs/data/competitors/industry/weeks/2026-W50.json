@@ -1734,6 +1734,68 @@
       "url": "https://x.com/i/status/2131894378243481888",
       "url_clicks": null
     },
+    "2131902786287833485": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T00:03:27Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:35:14Z",
+      "id": "2131902786287833485",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:37:18Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:35:14Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/i/status/2131902786287833485",
+      "url_clicks": null
+    },
+    "2131907066776502618": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T00:20:28Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:36:21Z",
+      "id": "2131907066776502618",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:36:21Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/i/status/2131907066776502618",
+      "url_clicks": null
+    },
     "2131907445245276643": {
       "account_followers": 6284,
       "account_handle": "manbou_sousai",
@@ -1766,11 +1828,343 @@
       "url": "https://x.com/manbou_sousai/status/2131907445245276643",
       "url_clicks": null
     },
+    "2131907735029764201": {
+      "account_followers": 1703,
+      "account_handle": "kaigaifxlabo",
+      "account_name": "海外FX LABO｜海外FXをもっと分かりやすく",
+      "bookmarks": 2,
+      "content_en": null,
+      "content_original": "🚨【トランプ速報🇺🇸｜G20米中首脳会談、新たな合意発表は見込まず】\n\n🇯🇵2026年12月13日 9:20確認\n\nホワイトハウス高官がG20首脳会議を前に、各国との通商交渉について新たな見通しを明らかにしました。\n\n🇺🇸🇨🇳【米中首脳会談】\n\n■ 日本時間16日午前に米中首脳夕食会の見通し\n■ AI・経済・地政学について協議予定\n■ 大規模な新規合意の発表は見込まず\n■ 関税休戦の期限は2027年1月10日\n■ 米国産農産物の購入と重要鉱物の供給継続が焦点\n\n🌏【各国との通商交渉】\n\n🇻🇳 ベトナム：G20で貿易協定署名予定\n🇮🇳 インド：貿易交渉が進展\n🇲🇽 メキシコ：G20での貿易合意は難しい見通し\n🇹🇷 トルコ：エルドアン大統領との会談予定\n\n📊【為替市場への注目ポイント】\n\n🔴 米中関税休戦延長への期待と失望リスク\n🔴 週明けのドル円の窓開けリスク\n🔴 人民元・中国関連株の動向\n🔴 リスク回避による円買いの可能性\n🔴 関税政策と米インフレ・米金利\n🔴 ゴールドの安全資産需要\n🔴 G20でのエネルギー安全保障協議\n\n週明けはG20関連のヘッドラインに注意が必要です。\n\n米中関係の改善期待が先行する一方、具体的な合意が得られなければ、相場が反対方向に動く可能性もあります。\n\n⚠️首脳会談の日程・協議内容は変更される可能性があります。関税休戦の延長や各国との貿易協定は正式決定前の情報です。\n\n出典：Reuters・Politico・ホワイトハウス高官発言\n\n#トランプ #ドル円 #G20 #米中首脳会談 #関税 #中国 #米金利 #ゴールド #海外FX",
+      "created_at": "2026-12-13T00:23:07Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2131907735029764201",
+      "image_url": "https://pbs.twimg.com/media/HZYOwCCaIAAQ57W.jpg",
+      "impressions": 226,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:18Z",
+      "likes": 2,
+      "metrics_updated_at": "2026-12-15T08:37:18Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 2,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ポイント"
+        ],
+        "reputation": [
+          "安全"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "reputation"
+      ],
+      "url": "https://x.com/kaigaifxlabo/status/2131907735029764201",
+      "url_clicks": null
+    },
+    "2131909499946426720": {
+      "account_followers": 101,
+      "account_handle": "kurashi_jiyuu",
+      "account_name": "お金と暮らしの研究所",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "入金する前に、まず登録を見て。金融庁が12月11日、無登録の海外FX業者への注意喚起を更新。日本語サイトでも、出金できないトラブルがあります。業者名を金融庁・財務局の登録一覧で確認しましょう。\nhttps://t.co/u4y9gGi82e",
+      "created_at": "2026-12-13T00:30:08Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:14Z",
+      "id": "2131909499946426720",
+      "image_url": null,
+      "impressions": 77,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:18Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:18Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金",
+          "入金"
+        ],
+        "regulation": [
+          "金融庁",
+          "無登録"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal",
+        "regulation"
+      ],
+      "url": "https://x.com/kurashi_jiyuu/status/2131909499946426720",
+      "url_clicks": null
+    },
+    "2131910220737618262": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T00:33:00Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2131910220737618262",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:37:49Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:35:45Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2131910220737618262",
+      "url_clicks": null
+    },
+    "2131917201192243248": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T01:00:44Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:39:22Z",
+      "id": "2131917201192243248",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "reputation"
+      ],
+      "url": "https://x.com/i/status/2131917201192243248",
+      "url_clicks": null
+    },
+    "2131919941393928462": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T01:11:37Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:39:22Z",
+      "id": "2131919941393928462",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "reputation"
+      ],
+      "url": "https://x.com/i/status/2131919941393928462",
+      "url_clicks": null
+    },
+    "2131921678624264608": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T01:18:32Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:37:49Z",
+      "id": "2131921678624264608",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:37:18Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:49Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "environment"
+      ],
+      "url": "https://x.com/i/status/2131921678624264608",
+      "url_clicks": null
+    },
+    "2131924567748985068": {
+      "account_followers": 5,
+      "account_handle": "Mybrokerbonus",
+      "account_name": "MyBrokerBonus｜海外FXボーナス",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "開催中の海外FXボーナス 10件（12/13時点）\n期限が近い順:\n・AXIORY 入金 最大100% 12/31まで\n・AXIORY 口座開設 最大15,000 JPY 12/31まで\n\n一覧: https://t.co/gu8CNoenLr\n#海外FX #FXボーナス https://t.co/BO1XxJWxsz",
+      "created_at": "2026-12-13T01:30:00Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2131924567748985068",
+      "image_url": "https://pbs.twimg.com/media/HZXwasoaYAAUOyx.jpg",
+      "impressions": 38,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:35:45Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:35:45Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/Mybrokerbonus/status/2131924567748985068",
+      "url_clicks": null
+    },
+    "2131928837541728337": {
+      "account_followers": 58,
+      "account_handle": "kaigaifxdesk",
+      "account_name": "海外FXデスク",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "₿ 海外FXのビットコイン取引、業者でスプレッドはここまで違います✅\n\n✅ 実測中央値はHFMのKATANAが8.495ドルで最狭（2026年11月・当サイト計測）\n✅ XMトレーディングのKIWAMI極はスワップフリーで週末の持ち越し向き\n✅ 最大レバレッジ1,000倍はHFM・XMトレーディング・FXGT、BigBossは50倍固定\n✅ Exnessは固定クオートのため実測比較から除外\n\nビットコインは現物ではなくCFD。4社の条件を表で比べました👇\nhttps://t.co/2Wws3cAT1Q\n#海外FX #ビットコイン #BTCUSD #HFM #XMトレーディング #FXGT #BigBoss",
+      "created_at": "2026-12-13T01:46:58Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:37:49Z",
+      "id": "2131928837541728337",
+      "image_url": null,
+      "impressions": 164,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:49Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:49Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "environment": [
+          "スプレッド",
+          "レバレッジ"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment"
+      ],
+      "url": "https://x.com/kaigaifxdesk/status/2131928837541728337",
+      "url_clicks": null
+    },
+    "2131928861458002053": {
+      "account_followers": 397,
+      "account_handle": "ne9612",
+      "account_name": "ねくろいちにー",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "海外FXのXMはずっと使ってたけど、GMOの不正アクセス事件で結果的に全額出金できたのでこのまま撤退を検討\n\nスイスフランショックにビビって使い始めた\n国内FXに比べてゼロカットが大きな利点だがもう面倒になってきた\n\n国内FXもゼロカットだけつけてくれんかな…ハイレバはいらんから",
+      "created_at": "2026-12-13T01:47:04Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:14Z",
+      "id": "2131928861458002053",
+      "image_url": null,
+      "impressions": 438,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:18Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:18Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金"
+        ],
+        "environment": [
+          "ゼロカット"
+        ],
+        "regulation": [
+          "不正アクセス"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment",
+        "deposit_withdrawal",
+        "regulation"
+      ],
+      "url": "https://x.com/ne9612/status/2131928861458002053",
+      "url_clicks": null
+    },
     "2131933306350641291": {
-      "account_followers": 236,
+      "account_followers": 237,
       "account_handle": "pokyo1712",
       "account_name": "pokyo171",
-      "bookmarks": 0,
+      "bookmarks": 1,
       "content_en": "Thank you for opening additional accounts!\nOverseas FX broker XM Trading! New account opening bonus of 13,000 yen available!\nAlso recommended for those who have used up other brokers' deposit bonuses! A 100% deposit bonus (deposit required) is also available\nThe New Year's gift lottery campaign is running!\nTie-up partner code needed for the exclusive perk from this site: 📲3VRHT https://t.co/DxeMQbbI2h https://t.co/AL95vdIFRz",
       "content_original": "追加口座開設ありがとうございます！\n海外FXのXM Trading！新規口座開設1.3万円ボーナスあり！ 他社の入金ボーナスを使い終わった方にもお勧め！100%入金必要ボーナスもあり お年玉宝くじキャンペーン開催中！ 当サイト限定特典付与に必要なタイアップパートナーコード📲3VRHT https://t.co/DxeMQbbI2h https://t.co/AL95vdIFRz",
       "created_at": "2026-12-13T02:04:44Z",
@@ -1780,12 +2174,12 @@
       "first_seen": "2026-12-14T08:41:40Z",
       "id": "2131933306350641291",
       "image_url": "https://pbs.twimg.com/media/HZYl-1RasAAp1Jo.jpg",
-      "impressions": 864,
+      "impressions": 1418,
       "is_promo": true,
       "lang": "ja",
-      "last_seen": "2026-12-14T08:42:22Z",
-      "likes": 10,
-      "metrics_updated_at": "2026-12-14T08:42:22Z",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 16,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -1809,8 +2203,174 @@
       "url": "https://x.com/pokyo1712/status/2131933306350641291",
       "url_clicks": null
     },
+    "2131934398627098789": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T02:09:04Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2131934398627098789",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:35:45Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2131934398627098789",
+      "url_clicks": null
+    },
+    "2131941605410312436": {
+      "account_followers": 1069,
+      "account_handle": "Poi_Guild",
+      "account_name": "ポイギルド",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "🗼 為替の塔（海外FX）より、Axiのご案内です。\n\nAxi取引デビュークエスト\n📌 口座開設＋14日以内に15lot取引\n報酬金は60,000G（6,000円相当）です。\n\n承認の目安は、条件達成後30〜60日程度です。\n条件の確認はこちらから。\nhttps://t.co/UVzuLQp36b",
+      "created_at": "2026-12-13T02:37:42Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:37:49Z",
+      "id": "2131941605410312436",
+      "image_url": null,
+      "impressions": 116,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:49Z",
+      "likes": 4,
+      "metrics_updated_at": "2026-12-15T08:37:49Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 2,
+      "sentiment": null,
+      "topic_hits": {},
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/Poi_Guild/status/2131941605410312436",
+      "url_clicks": null
+    },
+    "2131946459532611878": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T02:57:00Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2131946459532611878",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:36:21Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:35:45Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2131946459532611878",
+      "url_clicks": null
+    },
+    "2131947217233580403": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T03:00:00Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2131947217233580403",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:35:45Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2131947217233580403",
+      "url_clicks": null
+    },
+    "2131947234010845621": {
+      "account_followers": 5,
+      "account_handle": "Mybrokerbonus",
+      "account_name": "MyBrokerBonus｜海外FXボーナス",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "ブローカー別 最大レバレッジ：表の数字の読み方と、高い上限のリスク\n\n海外FXの会社ごとの最大レバレッジを、当サイトのデータから一覧にしました。\n\n解説: https://t.co/OYec0kAZ6N\n#海外FX #FXボーナス https://t.co/VDYSE1prz2",
+      "created_at": "2026-12-13T03:00:04Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2131947234010845621",
+      "image_url": "https://pbs.twimg.com/media/HZXwf7mbIAAr8YT.jpg",
+      "impressions": 22,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:49Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:49Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "environment": [
+          "レバレッジ"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment"
+      ],
+      "url": "https://x.com/Mybrokerbonus/status/2131947234010845621",
+      "url_clicks": null
+    },
     "2131947308300607781": {
-      "account_followers": 3007,
+      "account_followers": 3016,
       "account_handle": "ealove1112",
       "account_name": "えあ🌷",
       "bookmarks": 0,
@@ -1823,16 +2383,16 @@
       "first_seen": "2026-12-14T08:41:40Z",
       "id": "2131947308300607781",
       "image_url": "https://pbs.twimg.com/media/HZYyv1OaEAA_Yjg.jpg",
-      "impressions": 383,
+      "impressions": 442,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-14T08:42:26Z",
-      "likes": 29,
-      "metrics_updated_at": "2026-12-14T08:42:26Z",
+      "last_seen": "2026-12-15T08:37:18Z",
+      "likes": 35,
+      "metrics_updated_at": "2026-12-15T08:37:18Z",
       "quotes": 0,
       "relevant": true,
       "replies": 2,
-      "retweets": 29,
+      "retweets": 35,
       "sentiment": "Positive",
       "topic_hits": {
         "reputation": [
@@ -1846,8 +2406,442 @@
       "url": "https://x.com/ealove1112/status/2131947308300607781",
       "url_clicks": null
     },
+    "2131951380231545078": {
+      "account_followers": 1077,
+      "account_handle": "EAyarou",
+      "account_name": "EA野郎@借金840万→返済中｜毎日利益公開中",
+      "bookmarks": 5,
+      "content_en": null,
+      "content_original": "海外FXを続けるなら、入出金の知識はマジで重要っす‼️\n\nどれだけEAや裁量で利益を出しても、スムーズに出金できなければ意味がない。\n\nワイは最近、USDTやJPYCを積極的に活用してます😎\n\n特にJPYCを活用した出金ルートは知っておいて損はないと思う。\n\n銀行送金だけに依存せず、複数の入出金手段を知っておくことが大事。\n\nもちろん、送金先の対応ネットワークや利用規約の確認は必須です👍\n\nワイが使っている入出金ルートは引用元にまとめてます👇\n\n海外FX勢は保存しておいてください🔥\n\nちなみに、みんなは今どんな方法で入出金してるんだろう？🤔",
+      "created_at": "2026-12-13T03:16:33Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:37:49Z",
+      "id": "2131951380231545078",
+      "image_url": null,
+      "impressions": 1212,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 4,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金",
+          "送金"
+        ],
+        "environment": [
+          "EA"
+        ],
+        "reputation": [
+          "対応",
+          "利用規約"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment",
+        "deposit_withdrawal",
+        "reputation"
+      ],
+      "url": "https://x.com/EAyarou/status/2131951380231545078",
+      "url_clicks": null
+    },
+    "2131954229531292078": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T03:27:52Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:39:22Z",
+      "id": "2131954229531292078",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "reputation"
+      ],
+      "url": "https://x.com/i/status/2131954229531292078",
+      "url_clicks": null
+    },
+    "2131955031138033932": {
+      "account_followers": 3652,
+      "account_handle": "fxintel_app",
+      "account_name": "FX Intelligence",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "【解説記事】12/13（日）\n海外FXのカード入金 発行会社別の利用制限・返金と利益出金\n公的機関・公式資料の出典つきで、確認の手順を整理しています。\nhttps://t.co/d5OJjzGlgy\n#海外FX https://t.co/EtpaMbq87C",
+      "created_at": "2026-12-13T03:31:03Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:36:21Z",
+      "id": "2131955031138033932",
+      "image_url": "https://pbs.twimg.com/media/HZY5zZkWoAAiV_I.jpg",
+      "impressions": 303,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:36:21Z",
+      "likes": 6,
+      "metrics_updated_at": "2026-12-15T08:36:21Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金",
+          "入金",
+          "返金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/fxintel_app/status/2131955031138033932",
+      "url_clicks": null
+    },
+    "2131955236910829650": {
+      "account_followers": 92,
+      "account_handle": "georgesato1980",
+      "account_name": "Forex Ape 🐒🌎",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "🐒 FXは、ただ大きく勝てばいいわけじゃない。\n\n大切なのは資金を守り、長く戦える環境を整えること\n\n20年のFX経験をもとに、XMのボーナスの仕組みや活用方法、注意点をまとめました。\n\nボーナスを上手に活用するための参考にどうぞ👇\nhttps://t.co/D7uRDuA7jn\n\n#海外FX #FX #投資家さんと繋がりたい",
+      "created_at": "2026-12-13T03:31:52Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:37:18Z",
+      "id": "2131955236910829650",
+      "image_url": null,
+      "impressions": 377,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:18Z",
+      "likes": 1,
+      "metrics_updated_at": "2026-12-15T08:37:18Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns"
+      ],
+      "url": "https://x.com/georgesato1980/status/2131955236910829650",
+      "url_clicks": null
+    },
+    "2131955512409559202": {
+      "account_followers": 3913,
+      "account_handle": "hirokunnanoda3",
+      "account_name": "ひろくん🐅",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "オープンおめでとうございます！ 海外FXの比較がデータでわかりやすく見られるの、すごく助かります。 これからもチェックさせていただきます！\nほんまにA賞当たったら飛び跳ねます🏃‍♀️ #FXインテル",
+      "created_at": "2026-12-13T03:32:58Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:39:22Z",
+      "id": "2131955512409559202",
+      "image_url": null,
+      "impressions": 46,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {},
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/hirokunnanoda3/status/2131955512409559202",
+      "url_clicks": null
+    },
+    "2131955514900930611": {
+      "account_followers": 92,
+      "account_handle": "georgesato1980",
+      "account_name": "Forex Ape 🐒🌎",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "🎍 XMTrading史上最大級のキャンペーン開催‼️\n\nなんと賞金総額 $5,000,000以上 🔥\n\n🏆 当選者10,000名以上\n💰 出金可能な現金賞金\n🎁 100%入金ボーナス枠\n⭐ XMポイント（XMP）\n\nまずは参加条件と詳細をチェック👇\nhttps://t.co/YxHM7El8XV\n\nコード👉382JV\n\n#XMTrading #トレード #FX初心者 #海外fx",
+      "created_at": "2026-12-13T03:32:59Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2131955514900930611",
+      "image_url": null,
+      "impressions": 620,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "キャンペーン",
+          "ポイント",
+          "賞金"
+        ],
+        "deposit_withdrawal": [
+          "出金",
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/georgesato1980/status/2131955514900930611",
+      "url_clicks": null
+    },
+    "2131956066099564999": {
+      "account_followers": 92,
+      "account_handle": "georgesato1980",
+      "account_name": "Forex Ape 🐒🌎",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "🔥 HFM FX 注目キャンペーン🔥\n\n🐒 BONUS HUNTER\n💰 45,000円の取引資金　‼️入金不要‼️\n🏆 条件達成で利益最大150,000円分のボーナスへ！\n\n👇 HFM公式・口座開設\nhttps://t.co/nfjZy8On8H\n\n#HFM #海外FX #投資家さんと繋がりたい https://t.co/fzZRgIT1Qe",
+      "created_at": "2026-12-13T03:35:10Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:37:49Z",
+      "id": "2131956066099564999",
+      "image_url": "https://pbs.twimg.com/media/HZY6vW0agAA_KBB.jpg",
+      "impressions": 232,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:49Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:49Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "キャンペーン"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/georgesato1980/status/2131956066099564999",
+      "url_clicks": null
+    },
+    "2131956617491136922": {
+      "account_followers": 92,
+      "account_handle": "georgesato1980",
+      "account_name": "Forex Ape 🐒🌎",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "🎁 BigBoss 12月限定キャンペーン‼️\n\n💰 新規口座開設で15,000円！\n🔥 入金ボーナス最大 $13,840！\n\n📅 12月1日〜12月31日\n\n口座開設ボーナスは入金不要！\n今月の取引環境をチェック🐒🌎\n\n👇 BigBoss公式・口座開設\nhttps://t.co/nW8tBYOVRu\n\n#BigBoss #海外FX #FX初心者",
+      "created_at": "2026-12-13T03:37:22Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2131956617491136922",
+      "image_url": null,
+      "impressions": 163,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:36:21Z",
+      "likes": 1,
+      "metrics_updated_at": "2026-12-15T08:36:21Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "キャンペーン"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/georgesato1980/status/2131956617491136922",
+      "url_clicks": null
+    },
+    "2131956920881975516": {
+      "account_followers": 1778,
+      "account_handle": "meggegg_O381",
+      "account_name": "🤏🏻🤏🏻ちょこっとのりたまㄘゃꩢ🐣🤍",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "#FXインテル\n\nFX Intelligence正式オープンおめでとうございます👍\n経済指標や海外FX業者の比較だけでなく無料EAやリスク試算ツールなど幅広い情報を一か所で確認できる点に魅力を感じました☺️✨",
+      "created_at": "2026-12-13T03:38:34Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:37:49Z",
+      "id": "2131956920881975516",
+      "image_url": null,
+      "impressions": 21,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "environment": [
+          "EA"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment"
+      ],
+      "url": "https://x.com/meggegg_O381/status/2131956920881975516",
+      "url_clicks": null
+    },
+    "2131959533425848417": {
+      "account_followers": 133,
+      "account_handle": "panda_biyori123",
+      "account_name": "空飛ぶ人",
+      "bookmarks": 1,
+      "content_en": null,
+      "content_original": "海外FXのボーナス、金額だけ見て選ぶと後で条件に引っかかりやすい。消える条件、出金できる利益の範囲、証拠金として使えるかどうか。始める前にこの3つだけでも見ておくと、「思ってたのと違う」が減る。",
+      "created_at": "2026-12-13T03:48:57Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2131959533425848417",
+      "image_url": null,
+      "impressions": 91,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 1,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "出金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/panda_biyori123/status/2131959533425848417",
+      "url_clicks": null
+    },
+    "2131960377458249932": {
+      "account_followers": 106,
+      "account_handle": "busadayo0164383",
+      "account_name": "正真正銘の非モテのブサ男",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "海外FX業者を使おうという人は、日本人IBが勧めてるとこをそのまま鵜呑みにして口座を開くような事はしないように\n目に穴が開く程海外トレーダーのレビューを見た方が賢明",
+      "created_at": "2026-12-13T03:52:18Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:14Z",
+      "id": "2131960377458249932",
+      "image_url": null,
+      "impressions": 41,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "environment": [
+          "IB"
+        ],
+        "reputation": [
+          "レビュー"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment",
+        "reputation"
+      ],
+      "url": "https://x.com/busadayo0164383/status/2131960377458249932",
+      "url_clicks": null
+    },
     "2131966668381573556": {
-      "account_followers": 9668,
+      "account_followers": 9670,
       "account_handle": "Princess_M555",
       "account_name": "お美沙🌷Princess-M💰爆益舎",
       "bookmarks": 4,
@@ -1860,12 +2854,12 @@
       "first_seen": "2026-12-14T08:41:40Z",
       "id": "2131966668381573556",
       "image_url": null,
-      "impressions": 9948,
+      "impressions": 13296,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-14T08:42:26Z",
-      "likes": 12,
-      "metrics_updated_at": "2026-12-14T08:42:26Z",
+      "last_seen": "2026-12-15T08:37:18Z",
+      "likes": 13,
+      "metrics_updated_at": "2026-12-15T08:37:18Z",
       "quotes": 3,
       "relevant": true,
       "replies": 3,
@@ -1886,6 +2880,1047 @@
         "deposit_withdrawal"
       ],
       "url": "https://x.com/Princess_M555/status/2131966668381573556",
+      "url_clicks": null
+    },
+    "2131967331773657375": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T04:19:56Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:37:49Z",
+      "id": "2131967331773657375",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:49Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "environment"
+      ],
+      "url": "https://x.com/i/status/2131967331773657375",
+      "url_clicks": null
+    },
+    "2131968055941189801": {
+      "account_followers": 9670,
+      "account_handle": "Princess_M555",
+      "account_name": "お美沙🌷Princess-M💰爆益舎",
+      "bookmarks": 1,
+      "content_en": null,
+      "content_original": "この業者って出金できるの？？\n\nこの疑問・・プロップファームに対しては常に抱いてるけど・・・\n海外FXに関しては全く無いですよ。\n\n海外FXで・・普通に・・フェアーにトレードしてたら出金拒否なんてあり得んって。",
+      "created_at": "2026-12-13T04:22:49Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:36:21Z",
+      "id": "2131968055941189801",
+      "image_url": null,
+      "impressions": 2597,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:36:21Z",
+      "likes": 8,
+      "metrics_updated_at": "2026-12-15T08:36:21Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 5,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/Princess_M555/status/2131968055941189801",
+      "url_clicks": null
+    },
+    "2131977415262097736": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T05:00:00Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:37:49Z",
+      "id": "2131977415262097736",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:37:49Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:49Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "environment"
+      ],
+      "url": "https://x.com/i/status/2131977415262097736",
+      "url_clicks": null
+    },
+    "2131978923286094137": {
+      "account_followers": 1682,
+      "account_handle": "kaigaihoujin1",
+      "account_name": "海外法人サポートセンター",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "マルタ共和国 その２ マルタ法人の特徴 - 海外法人サポートセンター\n#マルタ口座 #海外FX\nhttps://t.co/DuOzo8lge2",
+      "created_at": "2026-12-13T05:06:00Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:39:22Z",
+      "id": "2131978923286094137",
+      "image_url": null,
+      "impressions": 36,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "reputation": [
+          "サポート"
+        ]
+      },
+      "topics": [
+        "macro",
+        "reputation"
+      ],
+      "url": "https://x.com/kaigaihoujin1/status/2131978923286094137",
+      "url_clicks": null
+    },
+    "2131981281596719531": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T05:15:22Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:36:21Z",
+      "id": "2131981281596719531",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:36:21Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/i/status/2131981281596719531",
+      "url_clicks": null
+    },
+    "2131989699824955691": {
+      "account_followers": 114,
+      "account_handle": "masu_otto",
+      "account_name": "miyabi｜海外FXジャーナル編集長",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "YouTubeチャンネル「miyabi-海外FXジャーナル」を始めました。1本目は、XM・Exness・FXGTの本人確認書類を実際に開設して比較した動画です。住所確認にマイナンバーカードが使えたのはXMだけ、Exnessは免許証1点で12秒承認。書類でつまずく前にどうぞ。\nhttps://t.co/V4KSUNM5a3\n#海外FX",
+      "created_at": "2026-12-13T05:48:49Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:14Z",
+      "id": "2131989699824955691",
+      "image_url": null,
+      "impressions": 278,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "reputation": [
+          "本人確認"
+        ]
+      },
+      "topics": [
+        "macro",
+        "reputation"
+      ],
+      "url": "https://x.com/masu_otto/status/2131989699824955691",
+      "url_clicks": null
+    },
+    "2131991666118811884": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T05:56:38Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:36:21Z",
+      "id": "2131991666118811884",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:37:18Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:36:21Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/i/status/2131991666118811884",
+      "url_clicks": null
+    },
+    "2131993016508228093": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T06:02:00Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2131993016508228093",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:37:49Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:35:45Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2131993016508228093",
+      "url_clicks": null
+    },
+    "2132004620520305145": {
+      "account_followers": 70,
+      "account_handle": "nonon_life",
+      "account_name": "仮想通貨ウォレットナビ",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "XMの取引時間、日本時間で何時からか知ってますか？\n冬時間なら月曜7:02〜土曜6:58。チャートの時刻はサーバー時間（GMT+2）なので、冬時間は＋7時間で換算するだけです。\n銘柄ごとの一覧表はコメント欄に。\n#XM #海外FX",
+      "created_at": "2026-12-13T06:48:06Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:14Z",
+      "id": "2132004620520305145",
+      "image_url": null,
+      "impressions": 58,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:36:21Z",
+      "likes": 1,
+      "metrics_updated_at": "2026-12-15T08:36:21Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "environment": [
+          "サーバー"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment"
+      ],
+      "url": "https://x.com/nonon_life/status/2132004620520305145",
+      "url_clicks": null
+    },
+    "2132004747683287483": {
+      "account_followers": 1184,
+      "account_handle": "sharoncoinlady",
+      "account_name": "シャンロン部長",
+      "bookmarks": 3,
+      "content_en": null,
+      "content_original": "fxヤングの12月激推し一覧です\n\n海外FXはレバレッジだけではなくボーナスやキャッシュバックをフル活用し更にお得に攻略するべし\n\nバイナリーはドパガキに最適な取引\n\n土日市場が休みで耐えられないドパガキの皆さんは土日OTC銘柄と仮想通貨でバイナリーしましょう\n\n私のプロフからサイト行けます🩵 https://t.co/Nq9vW6vp6l",
+      "created_at": "2026-12-13T06:48:37Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2132004747683287483",
+      "image_url": "https://pbs.twimg.com/media/HZZnA_-bwAAosa2.jpg",
+      "impressions": 1109,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:36:21Z",
+      "likes": 4,
+      "metrics_updated_at": "2026-12-15T08:36:21Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "キャッシュバック"
+        ],
+        "deposit_withdrawal": [
+          "仮想通貨"
+        ],
+        "environment": [
+          "レバレッジ"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/sharoncoinlady/status/2132004747683287483",
+      "url_clicks": null
+    },
+    "2132006195455987913": {
+      "account_followers": 96,
+      "account_handle": "FXwzes123",
+      "account_name": "わらし｜FX相場分析",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "【海外FX業者のランキング、全部一緒にするな。】\n\n海外FX業者のランキングを見るとき、気になることがあります。🧐\n\nそれは、評価基準がごちゃ混ぜになっていること。\n\nそもそも、次の3つは別物です。\n\n① 利用者数・人気ランキング\n② 取引環境ランキング\n③ 出金信頼性ランキング\n\n利用者が多いからといって、約定力が優れているとは限らない。\n\nスプレッドが狭いからといって、利益をスムーズに出金できるとも限らない。\n\nそして、もう一つ重要なのがIB業界の評価と、実際にトレードする側の評価は違うということ。\n\nIBにとって紹介しやすい業者と、トレーダーにとって使いやすい業者は必ずしも一致しません。\n\n私は現在、Exnessを中心に比較しています。（ゴールドに限っていえばHFM KATANAも）\n\n特に注目しているのは、\n\n・約定品質\n・スリッページ\n・急変動時の注文処理\n・ストップロスの執行\n・利益出金の実績と信頼性\n\n広告や紹介報酬、知名度だけでは判断しません。\n\n本当に大切なのは、実際に取引して利益を出し、その利益を問題なく出金できるか。\n\n業者選びは、人気投票ではない。\n\nランキングの順位より、その順位を決めた評価基準を見るべきだと思っています。\n\n#海外FX #Exness #HFM #FX",
+      "created_at": "2026-12-13T06:54:22Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:37:49Z",
+      "id": "2132006195455987913",
+      "image_url": "https://pbs.twimg.com/media/HZZoVSIa0AAQJxQ.jpg",
+      "impressions": 194,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:18Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:18Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "紹介"
+        ],
+        "deposit_withdrawal": [
+          "出金"
+        ],
+        "environment": [
+          "スプレッド",
+          "スリッページ",
+          "約定",
+          "IB"
+        ],
+        "reputation": [
+          "人気",
+          "信頼"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment",
+        "deposit_withdrawal",
+        "reputation"
+      ],
+      "url": "https://x.com/FXwzes123/status/2132006195455987913",
+      "url_clicks": null
+    },
+    "2132014729308823943": {
+      "account_followers": 1470,
+      "account_handle": "mamoru_trader",
+      "account_name": "まもる｜海外FXボーナス速報",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "FXGTの20,000円分、受け取る前の入金は要注意🐕\n\n海外FXの口座開設ボーナスは、紹介リンクから登録し本人確認を終え、マイページで受け取る流れ。先に入金すると対象外です⚠️\n\nボーナス自体は出金できず、利益の出金には条件あり。順番を守って無料でもらえる分を確保しましょう https://t.co/KCMtcLfuAG",
+      "created_at": "2026-12-13T07:28:17Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2132014729308823943",
+      "image_url": "https://pbs.twimg.com/media/HZZwFNebwAAlVFL.jpg",
+      "impressions": 163,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:18Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:18Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "紹介"
+        ],
+        "deposit_withdrawal": [
+          "出金",
+          "入金"
+        ],
+        "reputation": [
+          "本人確認"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal",
+        "reputation"
+      ],
+      "url": "https://x.com/mamoru_trader/status/2132014729308823943",
+      "url_clicks": null
+    },
+    "2132015090501145058": {
+      "account_followers": 58,
+      "account_handle": "kaigaifxdesk",
+      "account_name": "海外FXデスク",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "🛢️ 海外FXの原油、業者で条件はここまで違います\n\n✅ XMトレーディングは現物・先物の5銘柄、現物は0.01ロットから\n✅ HFMのスポット原油は通常口座でスワップフリー45日\n✅ スプレッドの目安と必要証拠金の計算例を比較表にまとめました\n✅ WTIとブレントの違いも図解で解説\n\n業者別の条件比較はこちら👇\nhttps://t.co/00K1XJke75\n#海外FX #原油 #WTI",
+      "created_at": "2026-12-13T07:29:43Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:37:49Z",
+      "id": "2132015090501145058",
+      "image_url": null,
+      "impressions": 78,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:49Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:49Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "environment": [
+          "スプレッド"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment"
+      ],
+      "url": "https://x.com/kaigaifxdesk/status/2132015090501145058",
+      "url_clicks": null
+    },
+    "2132015126308135252": {
+      "account_followers": 7,
+      "account_handle": "galcia7j",
+      "account_name": "トットチアーニ",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "みんな大好きFX海外口座について\n\nFX初心者は興味ある人多いかもだけど\n結論から言うとぶっちゃけ海外FXは基本はオススメできない\nけど使う価値はある、一部の数社だけにその価値はある…\nここでは書けないけど\nなぜかって知れば💰✨これ結構ノンフィクションですから。",
+      "created_at": "2026-12-13T07:29:51Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:14Z",
+      "id": "2132015126308135252",
+      "image_url": null,
+      "impressions": 54,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:35:14Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:35:14Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {},
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/galcia7j/status/2132015126308135252",
+      "url_clicks": null
+    },
+    "2132019930954690903": {
+      "account_followers": 133,
+      "account_handle": "panda_biyori123",
+      "account_name": "空飛ぶ人",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "海外FXの自動売買、ロジックより先に止め方を決めてないと危ない。想定外の値動きでどこで止まるか、手動で止める手順はあるか。始める前にそこだけ確認しておくと事故が減る。",
+      "created_at": "2026-12-13T07:48:57Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:14Z",
+      "id": "2132019930954690903",
+      "image_url": null,
+      "impressions": 17,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:49Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:49Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "environment": [
+          "自動売買"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment"
+      ],
+      "url": "https://x.com/panda_biyori123/status/2132019930954690903",
+      "url_clicks": null
+    },
+    "2132020824882438169": {
+      "account_followers": 92,
+      "account_handle": "georgesato1980",
+      "account_name": "Forex Ape 🐒🌎",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "🐒🌎 VT Markets｜Forex Ape限定ボーナス🔥\n\n⭐️登録者伸びてます⭐️\n\n🎁 初回入金100%ボーナス！\n💰 最大$1,000\n📈 2回目以降も20%！\n🏆 ボーナス上限$10,000\n📢 サポート確認済み\n\n👇 Forex Ape紹介リンク\nhttps://t.co/5EHvjgbmKz\n\n紹介コード：QwHjL6jE\n\n#入金ボーナス #海外FX #投資初心者 https://t.co/YdWhq1xBmb",
+      "created_at": "2026-12-13T07:52:30Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2132020824882438169",
+      "image_url": "https://pbs.twimg.com/media/HZZ1o0Zb0AABB38.jpg",
+      "impressions": 111,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "紹介"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ],
+        "reputation": [
+          "サポート"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal",
+        "reputation"
+      ],
+      "url": "https://x.com/georgesato1980/status/2132020824882438169",
+      "url_clicks": null
+    },
+    "2132021539478667739": {
+      "account_followers": 92,
+      "account_handle": "georgesato1980",
+      "account_name": "Forex Ape 🐒🌎",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "🐒 ウェルカムボーナスがリセット！🎁\n\n🔥新規ユーザーは口座開設ボーナス\n💰¥10000も有❗️\n🔥 既存ユーザーはボーナスリセット🔥\n\n既存ユーザーは、紹介リンクから追加口座を開設することで、ウェルカムボーナスがリセット！\n\n👇 IS6FX ウェルカムキャンペーン\nhttps://t.co/z7Rcw29v4A\n\n#海外FX #投資 https://t.co/QnLpndvvhs",
+      "created_at": "2026-12-13T07:55:20Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2132021539478667739",
+      "image_url": "https://pbs.twimg.com/media/HZZ2SaRawAAs_j0.jpg",
+      "impressions": 94,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:49Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:49Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "キャンペーン",
+          "紹介"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns"
+      ],
+      "url": "https://x.com/georgesato1980/status/2132021539478667739",
+      "url_clicks": null
+    },
+    "2132021888599855211": {
+      "account_followers": 92,
+      "account_handle": "georgesato1980",
+      "account_name": "Forex Ape 🐒🌎",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "🐒🌎 FXGT｜次回入金80％ボーナス🔥\n\n🗓️12/15 23:59迄の期間限定‼️\n\n🎁 入金額の80％を還元！\n💰 最大500ドル相当\n📌 対象入金：50ドル相当以上\n🏦 Standard・Mini口座対象\n\n入金を予定している方は、条件をチェック‼️\n\n👇 Forex Ape紹介リンク\nhttps://t.co/rxTJtQylO1\n\n#海外FX #入金ボーナス https://t.co/9dpuAU9aQs",
+      "created_at": "2026-12-13T07:56:43Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2132021888599855211",
+      "image_url": "https://pbs.twimg.com/media/HZZ2mqRakAEygGA.jpg",
+      "impressions": 125,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:36:21Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:36:21Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "紹介"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/georgesato1980/status/2132021888599855211",
+      "url_clicks": null
+    },
+    "2132022098688393359": {
+      "account_followers": 92,
+      "account_handle": "georgesato1980",
+      "account_name": "Forex Ape 🐒🌎",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "🐒🌎 FXGT｜新規登録キャンペーン🔥\n\n🎁 入金不要ボーナス $100！\n🚀 初回入金最大120%！\n💰 ボーナス総額 最大$30,000\n\n新規登録で取引環境を試すチャンス‼️\n\n👇 Forex Ape紹介リンク\nhttps://t.co/rxTJtQylO1\n\nコード👉 r8h3kdv0d5\n\n#FXGT #海外FX #口座開設ボーナス https://t.co/QnRMoTcHtq",
+      "created_at": "2026-12-13T07:57:34Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2132022098688393359",
+      "image_url": "https://pbs.twimg.com/media/HZZ2y3faYAAhE2U.jpg",
+      "impressions": 194,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:36:21Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:36:21Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "キャンペーン",
+          "紹介"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/georgesato1980/status/2132022098688393359",
+      "url_clicks": null
+    },
+    "2132023011930968217": {
+      "account_followers": 92,
+      "account_handle": "georgesato1980",
+      "account_name": "Forex Ape 🐒🌎",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "🐒🌎 Forex Ape｜新コラム公開🔥\n\nこれだけやれ！\n小学生でもわかるチャートパターン📈\n\n✅ ブレイクアウト\n✅ リターンムーブ\n✅ ボーナスを活用した資金管理\n✅ 勝率別のマイナス確率\n\n手法を探す前に、環境を整えろ\n\n👇 今回はチャート付きで解説\nhttps://t.co/jEQkmvCvcH\n\n#海外FX #チャート分析",
+      "created_at": "2026-12-13T08:01:11Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:37:18Z",
+      "id": "2132023011930968217",
+      "image_url": null,
+      "impressions": 125,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:18Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:18Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns"
+      ],
+      "url": "https://x.com/georgesato1980/status/2132023011930968217",
+      "url_clicks": null
+    },
+    "2132026853149851653": {
+      "account_followers": 81,
+      "account_handle": "adelaide55184",
+      "account_name": "あき",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "HFMからお歳暮キャンペーンが12月14日から開始！登録だけでも今のうちにしておくと対象に👇️\nhttps://t.co/033tBtcCu2\n💡100%入金ボーナス（最大 33,333円）\n12月14日～12月18日の期間中、Top-Up Bonus 口座への最初のご入金が対象\n💡3,333円の入金不要のボーナス\n💡現金 7,777円／77,777円／777,777円\n\n対象のお客様へ総額1億5千万円相当のお歳暮をお届けするみたい\n\n更に口座開設キャンペーンで入金不要で45000円分の取引ができる🔥\n取引で獲得した利益を最大15万円まで100%ボーナス化可能\n口座開設だけで100％ボーナスゲットのチャンス\n\n海外FXドル円ロング売りショートgoldビットコイン買いキャッシュバック出金コードEAゴールドvantageレバレッジbigbossレバレッジEXNESSポンド円XAUUSDユーロ円goldロスカットbtcビットコイン",
+      "created_at": "2026-12-13T08:16:27Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2132026853149851653",
+      "image_url": "https://pbs.twimg.com/media/HZZ7HWlaUAAOaH6.jpg",
+      "impressions": 1040,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:36:21Z",
+      "likes": 1,
+      "metrics_updated_at": "2026-12-15T08:36:21Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "キャッシュバック",
+          "キャンペーン"
+        ],
+        "deposit_withdrawal": [
+          "出金",
+          "入金"
+        ],
+        "environment": [
+          "レバレッジ",
+          "ロスカット",
+          "EA"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/adelaide55184/status/2132026853149851653",
+      "url_clicks": null
+    },
+    "2132029579678400513": {
+      "account_followers": 1470,
+      "account_handle": "mamoru_trader",
+      "account_name": "まもる｜海外FXボーナス速報",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "BigBossの15,000円、受け取りは3ステップ🐕\n\n海外FXの口座開設ボーナスは、まず開設。次に30日以内に本人確認を済ませ、最後にマイページの「新規口座開設ボーナス」から受け取ります✨\n\n入金なしで始められますが、対象は初めて口座を開く方のみ。順番を守って進めましょう https://t.co/IIx6LPlz4Y",
+      "created_at": "2026-12-13T08:27:17Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:36:21Z",
+      "id": "2132029579678400513",
+      "image_url": "https://pbs.twimg.com/media/HZZ9lcCaMAAnB0x.jpg",
+      "impressions": 88,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:18Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:18Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ],
+        "reputation": [
+          "本人確認"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal",
+        "reputation"
+      ],
+      "url": "https://x.com/mamoru_trader/status/2132029579678400513",
+      "url_clicks": null
+    },
+    "2132030262108213693": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T08:30:00Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:36:21Z",
+      "id": "2132030262108213693",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:36:21Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:36:21Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/i/status/2132030262108213693",
+      "url_clicks": null
+    },
+    "2132030454446608639": {
+      "account_followers": 58,
+      "account_handle": "kaigaifxdesk",
+      "account_name": "海外FXデスク",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "🥇 シルバー（銀）を海外FXで取引するなら、業者選びは「1ロットの大きさ」から✅\n\n✅ HFMはXAGUSDで1ロット1,000オンス、最小スプレッド0.033ドル\n✅ XMトレーディングはSILVERで1ロット5,000オンス、最大レバレッジ400倍\n✅ スワップフリーはHFMが0日、XMトレーディングはKIWAMI極が対象\n\n同じ0.01ロットでも損益の出方は5倍違います。2社の条件を表で比べました👇\nhttps://t.co/q9JQV8lpbl\n#海外FX #シルバー #XAGUSD #HFM #XMトレーディング",
+      "created_at": "2026-12-13T08:30:46Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:37:49Z",
+      "id": "2132030454446608639",
+      "image_url": null,
+      "impressions": 70,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:49Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:49Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "environment": [
+          "スプレッド",
+          "レバレッジ"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment"
+      ],
+      "url": "https://x.com/kaigaifxdesk/status/2132030454446608639",
+      "url_clicks": null
+    },
+    "2132042969830375901": {
+      "account_followers": 1470,
+      "account_handle": "mamoru_trader",
+      "account_name": "まもる｜海外FXボーナス速報",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "XSの5,000円分、期限は60日です⏰\n\n海外FXの口座開設ボーナスとして付くクレジットは、付与から60日以内に合計5ロット（2分以上持った取引）の取引を終えると残高に変わります。\n\n利益は条件なしで出金できますが、出金するとクレジットは全額消える点だけ覚えておきましょう🐾 https://t.co/p3551kQnxD",
+      "created_at": "2026-12-13T09:20:30Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2132042969830375901",
+      "image_url": "https://pbs.twimg.com/media/HZaJwxkbYAAhEIa.jpg",
+      "impressions": 134,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:18Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:18Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "出金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/mamoru_trader/status/2132042969830375901",
+      "url_clicks": null
+    },
+    "2132045991520113028": {
+      "account_followers": 43,
+      "account_handle": "100secipponvsfx",
+      "account_name": "１００秒一本勝負！ＦＸ用",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "他人を侮蔑しながら海外FXを擁護する人間の気がしれない。\n\n海外FXで出金できなかった、という報告が無数にあるんだぞ？\n\n人狼ゲームでも「役職ローラー」という戦術は有効だというのに、\n海外FXを一律に排除する姿勢を侮蔑するのには、\n「アフィリエイト」的なインセンティブがあるに決まってるだろ。",
+      "created_at": "2026-12-13T09:32:30Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:36:21Z",
+      "id": "2132045991520113028",
+      "image_url": null,
+      "impressions": 44,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/100secipponvsfx/status/2132045991520113028",
+      "url_clicks": null
+    },
+    "2132046365056463192": {
+      "account_followers": 43,
+      "account_handle": "100secipponvsfx",
+      "account_name": "１００秒一本勝負！ＦＸ用",
+      "bookmarks": 1,
+      "content_en": null,
+      "content_original": "海外FX、\n情報商材、\nEA、\n\n一律にミュートブロックして良し。\n\n例外なんて考えてる人生の時間はたぶん誰にもないぞ。",
+      "created_at": "2026-12-13T09:33:59Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:37:49Z",
+      "id": "2132046365056463192",
+      "image_url": null,
+      "impressions": 11,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:49Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:49Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "environment": [
+          "EA"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment"
+      ],
+      "url": "https://x.com/100secipponvsfx/status/2132046365056463192",
       "url_clicks": null
     },
     "2132047865698763080": {
@@ -1919,8 +3954,158 @@
       "url": "https://x.com/i/status/2132047865698763080",
       "url_clicks": null
     },
+    "2132049143925215374": {
+      "account_followers": 685,
+      "account_handle": "iFOREX_JAPAN",
+      "account_name": "EXNESS公式IBパートナー",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "／\nFXエクスネス\n　　無制限レバレッジ‼️\n＼\n\n■ ロスカット水準０%\n■ 取引量はXMの約１０倍！世界NO.1取引所\n■ 出金手数料無料！出金時間最短当日日\n■ 業界最狭スプレッド\n\n海外FXするならExnessで✔\n\n口座開設はこちらから📍\n\n🌐 https://t.co/gPcU5eoskd\n\nドル円 仮想通貨 ユーロ ポンド円",
+      "created_at": "2026-12-13T09:45:02Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:37:49Z",
+      "id": "2132049143925215374",
+      "image_url": null,
+      "impressions": 327,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:49Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:49Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金",
+          "仮想通貨",
+          "手数料"
+        ],
+        "environment": [
+          "スプレッド",
+          "レバレッジ",
+          "ロスカット"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/iFOREX_JAPAN/status/2132049143925215374",
+      "url_clicks": null
+    },
+    "2132054180831641608": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T10:05:03Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2132054180831641608",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:35:45Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:35:45Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2132054180831641608",
+      "url_clicks": null
+    },
+    "2132055782900564151": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T10:11:24Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:36:21Z",
+      "id": "2132055782900564151",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:36:21Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:36:21Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/i/status/2132055782900564151",
+      "url_clicks": null
+    },
+    "2132057089547858292": {
+      "account_followers": 381,
+      "account_handle": "sparrrkick1888",
+      "account_name": "sparrrkick90",
+      "bookmarks": 1,
+      "content_en": null,
+      "content_original": "海外FXのXMトレーディング！\nボーナス口座を開設しよう！お年玉宝くじキャンペーン開催中！12月30日まで！新規口座開設¥13000ボーナス！期間限定100%連続入金必要ボーナス 当サイト限定特典付与に必要なパートナータイアップボーナスコード➡️PTX4M ※新規・追加口座開設時入力 https://t.co/9UVI11A326 https://t.co/xl1i1ExLZL",
+      "created_at": "2026-12-13T10:16:36Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:14Z",
+      "id": "2132057089547858292",
+      "image_url": "https://pbs.twimg.com/media/HZaWd6_asAA07qe.jpg",
+      "impressions": 1016,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:36:21Z",
+      "likes": 14,
+      "metrics_updated_at": "2026-12-15T08:36:21Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "キャンペーン",
+          "特典"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/sparrrkick1888/status/2132057089547858292",
+      "url_clicks": null
+    },
     "2132060681054609883": {
-      "account_followers": 3655,
+      "account_followers": 3652,
       "account_handle": "fxintel_app",
       "account_name": "FX Intelligence",
       "bookmarks": 0,
@@ -1933,12 +4118,12 @@
       "first_seen": "2026-12-14T08:41:40Z",
       "id": "2132060681054609883",
       "image_url": "https://pbs.twimg.com/media/HZaZ5CAXsAAKuTl.jpg",
-      "impressions": 324,
+      "impressions": 344,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-14T08:42:22Z",
+      "last_seen": "2026-12-15T08:39:22Z",
       "likes": 10,
-      "metrics_updated_at": "2026-12-14T08:42:22Z",
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -1958,6 +4143,827 @@
         "reputation"
       ],
       "url": "https://x.com/fxintel_app/status/2132060681054609883",
+      "url_clicks": null
+    },
+    "2132061119149969544": {
+      "account_followers": 1470,
+      "account_handle": "mamoru_trader",
+      "account_name": "まもる｜海外FXボーナス速報",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "BigBossまとめ🐕 入金なしで15,000円です\n\n海外FXの口座開設ボーナスは、初めて開設する方だけが対象。開設後30日以内に本人確認を終えて、マイページから受け取ります。\n\nボーナス自体は出金できませんが、取引で得た利益は出金できますよ✨ https://t.co/R5SDJk6pox",
+      "created_at": "2026-12-13T10:32:37Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:36:21Z",
+      "id": "2132061119149969544",
+      "image_url": "https://pbs.twimg.com/media/HZaaRPqaAAAAhDM.jpg",
+      "impressions": 128,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:18Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:18Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "出金",
+          "入金"
+        ],
+        "reputation": [
+          "本人確認"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal",
+        "reputation"
+      ],
+      "url": "https://x.com/mamoru_trader/status/2132061119149969544",
+      "url_clicks": null
+    },
+    "2132072880863388156": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T11:19:21Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2132072880863388156",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:35:45Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2132072880863388156",
+      "url_clicks": null
+    },
+    "2132076315305996688": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T11:33:00Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:37:49Z",
+      "id": "2132076315305996688",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:37:49Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:49Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "environment"
+      ],
+      "url": "https://x.com/i/status/2132076315305996688",
+      "url_clicks": null
+    },
+    "2132076834728685787": {
+      "account_followers": 1849,
+      "account_handle": "Exness_offisial",
+      "account_name": "EXNESS OFFISIAL PARTNER",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "レバレッジ無制限で人気急上昇中のFXブローカー\n\n【 Exness（エクスネス）】\n\n最大レバレッジ無制限・ロスカット水準も0%\n\n5万円や10万円といった証拠金から一撃で資金を数十倍に増やすトレードができる海外FX業者\n\n口座開設はこちらから⬇️\n\nhttps://t.co/I5ubCVrZGG\n\nドル円 仮想通貨 ゴールド",
+      "created_at": "2026-12-13T11:35:04Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:37:49Z",
+      "id": "2132076834728685787",
+      "image_url": null,
+      "impressions": 129,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "仮想通貨"
+        ],
+        "environment": [
+          "レバレッジ",
+          "ロスカット"
+        ],
+        "reputation": [
+          "人気"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment",
+        "deposit_withdrawal",
+        "reputation"
+      ],
+      "url": "https://x.com/Exness_offisial/status/2132076834728685787",
+      "url_clicks": null
+    },
+    "2132080140364685683": {
+      "account_followers": 133,
+      "account_handle": "panda_biyori123",
+      "account_name": "空飛ぶ人",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "月曜の相場が始まる前に、海外FX口座の残高と証拠金維持率だけ見ておくと安心。週末にポジションを持ち越してる人は特に、月曜朝の値動きで慌てないように。入金や出金の流れも、始まる前に確認しておくのがおすすめ。",
+      "created_at": "2026-12-13T11:48:12Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:14Z",
+      "id": "2132080140364685683",
+      "image_url": null,
+      "impressions": 65,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 1,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金",
+          "入金"
+        ],
+        "reputation": [
+          "おすすめ"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal",
+        "reputation"
+      ],
+      "url": "https://x.com/panda_biyori123/status/2132080140364685683",
+      "url_clicks": null
+    },
+    "2132081878404386844": {
+      "account_followers": 406,
+      "account_handle": "FXde00",
+      "account_name": "あみたん＠FXトレーダー　ドル円 ユーロドル 豪ドル NZドル 日経 FOMC 仮想通貨FX RSI",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "海外FXならXM👍\n\nXMは世界196か国で利用されている信頼できるFX業者です😊\n\nXMの魅力は、低スプレッド、高レバレッジ、豊富なボーナスなど、他にはないメリットがたくさんあること🌟\n\n詳しくはこちらの記事をチェック👇\nhttps://t.co/uNWEz34opc\n\nドル円 ユーロ ポンドドル カナダドル 日経 アメリカ株",
+      "created_at": "2026-12-13T11:55:06Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2132081878404386844",
+      "image_url": null,
+      "impressions": 242,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "environment": [
+          "スプレッド",
+          "レバレッジ"
+        ],
+        "reputation": [
+          "信頼"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment",
+        "reputation"
+      ],
+      "url": "https://x.com/FXde00/status/2132081878404386844",
+      "url_clicks": null
+    },
+    "2132082657211432991": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T11:58:12Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:39:22Z",
+      "id": "2132082657211432991",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "reputation"
+      ],
+      "url": "https://x.com/i/status/2132082657211432991",
+      "url_clicks": null
+    },
+    "2132083111085453439": {
+      "account_followers": 15,
+      "account_handle": "takashi_gkshu",
+      "account_name": "タカシ",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "挑戦はタダ。\n\nXMは口座を作るだけで13,000円分のボーナスがもらえる。\n自分のお金を入れずに、本物の相場で練習できる。\n慣れたら入金ボーナスもある。\n\n何もしないで終わる1年より、ずっといい。\n始め方はプロフィールのサイトに書いた。\n※海外FX・お金が減ることもある",
+      "created_at": "2026-12-13T12:00:00Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2132083111085453439",
+      "image_url": null,
+      "impressions": 320,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:36:21Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:36:21Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/takashi_gkshu/status/2132083111085453439",
+      "url_clicks": null
+    },
+    "2132093211959087451": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T12:40:08Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:36:21Z",
+      "id": "2132093211959087451",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:36:21Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:36:21Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/i/status/2132093211959087451",
+      "url_clicks": null
+    },
+    "2132094463837196291": {
+      "account_followers": 9394,
+      "account_handle": "FXnizm",
+      "account_name": "海外FXランキング【公式】",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "【約98,000円分】\n海外FXの口座開設ボーナス・未入金ボーナスまとめ\n※期間限定\n\n詳しくはこちらから👇\nhttps://t.co/OAL7fi4T6O\n\nドル/ポンド/NZ/豪/オジ/カナダ/ユロ/円/ゴールド/原油",
+      "created_at": "2026-12-13T12:45:07Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:14Z",
+      "id": "2132094463837196291",
+      "image_url": null,
+      "impressions": 288,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:36:21Z",
+      "likes": 1,
+      "metrics_updated_at": "2026-12-15T08:36:21Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/FXnizm/status/2132094463837196291",
+      "url_clicks": null
+    },
+    "2132094945301606896": {
+      "account_followers": 1470,
+      "account_handle": "mamoru_trader",
+      "account_name": "まもる｜海外FXボーナス速報",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "海外FXの口座開設ボーナス、比べると違いが見えます👀\n\nBigBossは入金なしで15,000円、対象は初めて口座を開く方のみで、本人確認は30日以内です。\n\nFXGTは12月31日まで、XSは60日の期限つき。期限の形が会社ごとに違うので、申し込む前に確認しましょう🐾 https://t.co/HvnUflKLzh",
+      "created_at": "2026-12-13T12:47:02Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:39:22Z",
+      "id": "2132094945301606896",
+      "image_url": "https://pbs.twimg.com/media/HZa5CM6a8AIwBJV.jpg",
+      "impressions": 153,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ],
+        "reputation": [
+          "本人確認"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal",
+        "reputation"
+      ],
+      "url": "https://x.com/mamoru_trader/status/2132094945301606896",
+      "url_clicks": null
+    },
+    "2132096964401529181": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T12:55:03Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:35:45Z",
+      "id": "2132096964401529181",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:35:45Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:35:45Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2132096964401529181",
+      "url_clicks": null
+    },
+    "2132101923956490638": {
+      "account_followers": 1470,
+      "account_handle": "mamoru_trader",
+      "account_name": "まもる｜海外FXボーナス速報",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "12月のFXGT、20,000円分のチャンスです🎁\n\n海外FXの口座開設ボーナスとして、入金なしで20,000円分のクレジットが受け取れます。紹介リンクから開設し、登録後30日以内かつ12月31日までに本人確認を終えるのが条件です。\n\n受け取りはマイページのボタンからです🐾 https://t.co/HY7SONQB34",
+      "created_at": "2026-12-13T13:14:45Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:36:21Z",
+      "id": "2132101923956490638",
+      "image_url": "https://pbs.twimg.com/media/HZa_YZcbkAABxnH.jpg",
+      "impressions": 124,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:18Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:18Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "紹介"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ],
+        "reputation": [
+          "本人確認"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal",
+        "reputation"
+      ],
+      "url": "https://x.com/mamoru_trader/status/2132101923956490638",
+      "url_clicks": null
+    },
+    "2132104525578146271": {
+      "account_followers": 367,
+      "account_handle": "kaigaiFXdot",
+      "account_name": "おすすめの海外FX業者【完全版】",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "【スワップポイントがおすすめ】海外FX業者２選\n\n詳しくはこちらから👇\nhttps://t.co/ov6xxCnk3k\n\nドル円 ユーロ ユロドル 豪ドル ポン円 ゴールド 原油 CFD",
+      "created_at": "2026-12-13T13:25:06Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:14Z",
+      "id": "2132104525578146271",
+      "image_url": null,
+      "impressions": 167,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 1,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ポイント"
+        ],
+        "reputation": [
+          "おすすめ"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "reputation"
+      ],
+      "url": "https://x.com/kaigaiFXdot/status/2132104525578146271",
+      "url_clicks": null
+    },
+    "2132106249298960708": {
+      "account_followers": 6671,
+      "account_handle": "__luckysan",
+      "account_name": "𝑘𝑎𝑚𝑖",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "FX Intelligence様\n正式オープンおめでとうございます👏🏻˖ ⊹\n\n金融、投資に関する情報は勉強中なので\n海外FXの解説等、わかりやすくお伝えいただけてとても助かりますし、ポストをᴄʜᴇᴄᴋ するのが楽しみです👀ˊ˗\n\nありがとうございます！\n\n#FXインテル",
+      "created_at": "2026-12-13T13:31:57Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:39:22Z",
+      "id": "2132106249298960708",
+      "image_url": null,
+      "impressions": 25,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:18Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:18Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {},
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/__luckysan/status/2132106249298960708",
+      "url_clicks": null
+    },
+    "2132108380483502380": {
+      "account_followers": 5881,
+      "account_handle": "ycp_o0",
+      "account_name": "𝚈𝚞𝚞𝚔𝚊 ◞ᘁᩚ",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "正式オープンおめでとうございます.′.′\n海外FX業者の比較がデータで\nわかりやすくまとめられていて\n毎日の情報収集に\n欠かせない存在になりそうです.′.′\n#FXインテル",
+      "created_at": "2026-12-13T13:40:25Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:39:22Z",
+      "id": "2132108380483502380",
+      "image_url": null,
+      "impressions": 36,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {},
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/ycp_o0/status/2132108380483502380",
+      "url_clicks": null
+    },
+    "2132109865518825546": {
+      "account_followers": 169,
+      "account_handle": "ryu__ta__ro_oO",
+      "account_name": "りゅう🐶",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "正式オープンおめでとうございます🎉\n海外FXのニュースや業者の口座条件、実測データまで1つのサイトでまとめて確認できるのは便利ですね。情報収集がかなり楽になりそうです！\n#FXインテル",
+      "created_at": "2026-12-13T13:46:19Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:35:14Z",
+      "id": "2132109865518825546",
+      "image_url": null,
+      "impressions": 23,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {},
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/ryu__ta__ro_oO/status/2132109865518825546",
+      "url_clicks": null
+    },
+    "2132111574827741678": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T13:53:06Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:37:49Z",
+      "id": "2132111574827741678",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:49Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "environment"
+      ],
+      "url": "https://x.com/i/status/2132111574827741678",
+      "url_clicks": null
+    },
+    "2132111928109703252": {
+      "account_followers": 549,
+      "account_handle": "koftomo",
+      "account_name": "メープルシュガー",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "#FXインテル\n🎊FX Intelligence さん正式オープンおめでとうございます！\n”海外FX業者ランキング”のカテゴリが\n色分けと評点でまとめられていて、見やすいのが良いと思いました🤔\nFXの情報ポータルとして期待してます！ https://t.co/eOy2KV4dst",
+      "created_at": "2026-12-13T13:54:31Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:39:22Z",
+      "id": "2132111928109703252",
+      "image_url": "https://pbs.twimg.com/media/HZbHMDqa0AACUUi.jpg",
+      "impressions": 19,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {},
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/koftomo/status/2132111928109703252",
+      "url_clicks": null
+    },
+    "2132124611307561300": {
+      "account_followers": 1470,
+      "account_handle": "mamoru_trader",
+      "account_name": "まもる｜海外FXボーナス速報",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "BigBossの15,000円、すでに口座がある人は対象外です🐾\n\n海外FXの口座開設ボーナスは、BigBossで初めて口座を開く方だけが対象です。入金なしで受け取れますが、本人確認は開設から30日以内に終える必要があります。\n\n初めての方は、期限を先にメモしておくと安心です👀 https://t.co/RQf6md5aPj",
+      "created_at": "2026-12-13T14:44:54Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:39:22Z",
+      "id": "2132124611307561300",
+      "image_url": "https://pbs.twimg.com/media/HZbUBKWacAAz82e.jpg",
+      "impressions": 86,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:37:18Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:18Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ],
+        "reputation": [
+          "本人確認"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal",
+        "reputation"
+      ],
+      "url": "https://x.com/mamoru_trader/status/2132124611307561300",
+      "url_clicks": null
+    },
+    "2132126558655791383": {
+      "account_followers": 3252,
+      "account_handle": "manen0206",
+      "account_name": "mane",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "#FXインテル \nFX Intelligence\n正式オープンおめでとうございます🎉\n \n海外FXに関する最新ニュースや業者比較、経済指標の確認に加え、無料EAや便利なツールまで幅広くまとめられているのが魅力的ですね✨ \n必要な情報を一か所でチェックできる、心強いサービスとして今後の展開も楽しみにしています！",
+      "created_at": "2026-12-13T14:52:39Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-15T08:37:49Z",
+      "id": "2132126558655791383",
+      "image_url": null,
+      "impressions": 25,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-15T08:39:22Z",
+      "likes": 1,
+      "metrics_updated_at": "2026-12-15T08:39:22Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "environment": [
+          "EA"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment"
+      ],
+      "url": "https://x.com/manen0206/status/2132126558655791383",
+      "url_clicks": null
+    },
+    "2132126898251837761": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-13T14:54:00Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no Overseas FX industry token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-15T08:37:49Z",
+      "id": "2132126898251837761",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-15T08:37:49Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-15T08:37:49Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "environment"
+      ],
+      "url": "https://x.com/i/status/2132126898251837761",
       "url_clicks": null
     }
   },

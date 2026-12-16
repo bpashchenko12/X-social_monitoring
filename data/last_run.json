@@ -1,56 +1,42 @@
 {
   "degraded": [
-    "536 posts are still pending translation (threshold 25)"
+    "582 posts are still pending translation (threshold 25)"
   ],
   "enrich": null,
   "errors": [],
   "exit_code": 3,
-  "finished_at": "2026-12-16T08:46:07Z",
+  "finished_at": "2026-12-16T16:34:42Z",
   "gates": {
     "errors": [],
     "warnings": []
   },
-  "last_success_at": "2026-12-16T08:46:07Z",
+  "last_success_at": "2026-12-16T16:34:42Z",
   "last_sweep_at": "2026-12-09T08:50:17Z",
   "mode": "incremental",
   "notes": [
-    "19 query(ies) hit the 200-item cap (xm/macro, xm/environment, xm/competitions, xm/deposit_withdrawal, hfm/macro); some posts may be missed until the next weekly sweep",
-    "LLM translation is switched off (llm.enabled=false): 882 post(s) wait for manual translation (enrich-export / enrich-import)"
+    "competitors and the industry feed were not scraped in this run (they are refreshed once a day, in the morning run)",
+    "4 query(ies) hit the 200-item cap (xm/macro, xm/deposit_withdrawal, xm/environment, xm/competitions); some posts may be missed until the next weekly sweep",
+    "LLM translation is switched off (llm.enabled=false): 928 post(s) wait for manual translation (enrich-export / enrich-import)"
   ],
-  "pending_after": 882,
+  "pending_after": 928,
   "pending_industry": 346,
-  "scope": "all",
+  "scope": "xm",
   "scrape": {
     "budget_stopped": false,
     "capped": [
       "xm/macro",
-      "xm/environment",
-      "xm/competitions",
       "xm/deposit_withdrawal",
-      "hfm/macro",
-      "xm/account_types",
-      "xm/campaigns",
-      "exness/macro",
-      "exness/competitions",
-      "exness/deposit_withdrawal",
-      "vantage/macro",
-      "xs/macro",
-      "xs/campaigns",
-      "industry/macro",
-      "xs/deposit_withdrawal",
-      "industry/campaigns",
-      "industry/deposit_withdrawal",
-      "xs/environment",
-      "xs/account_types"
+      "xm/environment",
+      "xm/competitions"
     ],
     "failed": [],
-    "items": 5306,
-    "ok": 42,
-    "requests": 42,
-    "spent_usd": 1.2161,
+    "items": 1153,
+    "ok": 6,
+    "requests": 6,
+    "spent_usd": 0.2329,
     "window_days": 2
   },
-  "started_at": "2026-12-16T08:30:06Z",
+  "started_at": "2026-12-16T16:30:03Z",
   "status": "degraded",
   "stores": {
     "exness": {
@@ -79,9 +65,9 @@
       "relevant": 51
     },
     "xm": {
-      "pending": 301,
-      "posts": 7975,
-      "relevant": 858
+      "pending": 347,
+      "posts": 8163,
+      "relevant": 904
     },
     "xs": {
       "pending": 47,

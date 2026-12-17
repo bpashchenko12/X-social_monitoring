@@ -1,78 +1,90 @@
 {
   "degraded": [
-    "582 posts are still pending translation (threshold 25)"
+    "751 posts are still pending translation (threshold 25)"
   ],
   "enrich": null,
   "errors": [],
   "exit_code": 3,
-  "finished_at": "2026-12-16T16:34:42Z",
+  "finished_at": "2026-12-17T08:33:02Z",
   "gates": {
     "errors": [],
     "warnings": []
   },
-  "last_success_at": "2026-12-16T16:34:42Z",
+  "last_success_at": "2026-12-17T08:33:02Z",
   "last_sweep_at": "2026-12-09T08:50:17Z",
   "mode": "incremental",
   "notes": [
-    "competitors and the industry feed were not scraped in this run (they are refreshed once a day, in the morning run)",
-    "4 query(ies) hit the 200-item cap (xm/macro, xm/deposit_withdrawal, xm/environment, xm/competitions); some posts may be missed until the next weekly sweep",
-    "LLM translation is switched off (llm.enabled=false): 928 post(s) wait for manual translation (enrich-export / enrich-import)"
+    "17 query(ies) hit the 200-item cap (xm/macro, xm/competitions, xm/deposit_withdrawal, xm/account_types, xm/environment); some posts may be missed until the next weekly sweep",
+    "LLM translation is switched off (llm.enabled=false): 1222 post(s) wait for manual translation (enrich-export / enrich-import)"
   ],
-  "pending_after": 928,
-  "pending_industry": 346,
-  "scope": "xm",
+  "pending_after": 1222,
+  "pending_industry": 471,
+  "scope": "all",
   "scrape": {
     "budget_stopped": false,
     "capped": [
       "xm/macro",
+      "xm/competitions",
       "xm/deposit_withdrawal",
+      "xm/account_types",
       "xm/environment",
-      "xm/competitions"
+      "hfm/macro",
+      "xm/campaigns",
+      "exness/macro",
+      "vantage/macro",
+      "vantage/campaigns",
+      "xs/macro",
+      "xs/environment",
+      "industry/macro",
+      "xs/campaigns",
+      "xs/deposit_withdrawal",
+      "industry/campaigns",
+      "industry/deposit_withdrawal"
     ],
     "failed": [],
-    "items": 1153,
-    "ok": 6,
-    "requests": 6,
-    "spent_usd": 0.2329,
+    "items": 5089,
+    "ok": 42,
+    "requests": 42,
+    "spent_usd": 1.1838,
     "window_days": 2
   },
-  "started_at": "2026-12-16T16:30:03Z",
+  "started_at": "2026-12-17T08:30:05Z",
   "status": "degraded",
   "stores": {
     "exness": {
-      "pending": 69,
-      "posts": 2596,
-      "relevant": 307
+      "pending": 97,
+      "posts": 2795,
+      "relevant": 335
     },
     "hfm": {
-      "pending": 77,
-      "posts": 2771,
-      "relevant": 331
+      "pending": 124,
+      "posts": 2852,
+      "relevant": 378
     },
     "industry": {
-      "pending": 346,
-      "posts": 1771,
-      "relevant": 841
+      "pending": 471,
+      "posts": 1944,
+      "relevant": 966
     },
     "titanfx": {
-      "pending": 25,
-      "posts": 3123,
-      "relevant": 182
+      "pending": 31,
+      "posts": 3214,
+      "relevant": 188
     },
     "vantage": {
-      "pending": 17,
-      "posts": 6844,
-      "relevant": 51
+      "pending": 36,
+      "posts": 7120,
+      "relevant": 70
     },
     "xm": {
-      "pending": 347,
-      "posts": 8163,
-      "relevant": 904
+      "pending": 393,
+      "posts": 8463,
+      "relevant": 950
     },
     "xs": {
-      "pending": 47,
-      "posts": 6739,
-      "relevant": 150
+      "pending": 70,
+      "posts": 7230,
+      "relevant": 173
     }
   }
 }

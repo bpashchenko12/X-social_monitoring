@@ -21420,10 +21420,10 @@
       "account_handle": "ATSUUFX",
       "account_name": "ATSUSHI",
       "bookmarks": 9,
-      "content_en": "One of the things I was concerned about last week is that\n\nthe provider clearly asserts that \"use in overseas FX is at the user's own risk.\"\n\nAs I understand it, the claim was along these lines:\n ・Converting a Japanese yen bank transfer into JPYC is handled by JPYC Inc., a funds transfer service provider\n ・Sending JPYC to XS is a transfer signed by the user themselves, and they neither hold the funds nor can they send them on their own\n ・Therefore they are not an intermediary that needs to be registered\n\nBut with self-custody wallets such as Bitget Wallet, it is the user who pays the fees, as the price for using wallet functions such as swaps.\n\nOn the other hand, すてぶるペイ (unclear product name) receives fees from merchants rather than users, and is built into XS's deposit screen as a payment method.\n\nI feel the explanation of \"not being involved,\" just like a general self-custody wallet, is a stretch.\n\nIn any case, the risk of using JPYC directly doesn't change, so I'll watch how things develop.\n\nWith it being used this blatantly at XS, I'm also concerned about the impact on JPYC's side.",
+      "content_en": "One of the things I was concerned about last week is that\n\nthe provider clearly asserts that \"use in overseas FX is at the user's own risk.\"\n\nAs I understand it, the claim was along these lines:\n ・Converting a Japanese yen bank transfer into JPYC is handled by JPYC Inc., a funds transfer service provider\n ・Sending JPYC to XS is a transfer signed by the user themselves, and they neither hold the funds nor can they send them on their own\n ・Therefore they are not an intermediary that needs to be registered\n\nBut with self-custody wallets such as Bitget Wallet, it is the user who pays the fees, as the price for using wallet functions such as swaps.\n\nOn the other hand, Suteburu Pay (Stable Pay) receives fees from merchants rather than users, and is built into XS's deposit screen as a payment method.\n\nI feel the explanation of \"not being involved,\" just like a general self-custody wallet, is a stretch.\n\nIn any case, the risk of using JPYC directly doesn't change, so I'll watch how things develop.\n\nWith it being used this blatantly at XS, I'm also concerned about the impact on JPYC's side.",
       "content_original": "先週懸念したことの一つが、\n\n「海外FXでの利用は利用者の自己責任」と 事業者がはっきり断言してしまう点です。\n\n私の理解では、\n ・日本円の振込→JPYCへの交換は、資金移動業者であるJPYC社が担当\n ・JPYCをXSへ送るのは利用者自身の署名による送金で、自分たちは資金を預からず、勝手に送金もできない\n ・だから登録が必要な仲介業者ではない\n\nというような内容の主張だったと思いますが、\n\nBitget Walletなどのセルフウォレットで手数料を払うのは利用者で、スワップなどウォレットの機能を使ったことへの対価です。\n\n一方、すてぶるペイは、利用者ではなく加盟店から手数料を受け取り、XSの入金画面に決済手段として組み込まれています。\n\n一般的なセルフウォレットと同じ 「関与していない」という説明には無理があると感じます。\n\nいずれにしても、JPYCを直接使う場合のリスクは変わらないので推移を見守ります。\n\nここまで露骨にXSで使われていると、 JPYC側への影響も気になるところです。",
       "created_at": "2026-12-15T08:21:02Z",
-      "enriched_at": "2026-12-17T10:12:33Z",
+      "enriched_at": "2026-12-17T10:21:32Z",
       "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-15T08:34:59Z",
@@ -29546,10 +29546,10 @@
       "account_handle": "Myforex_CS",
       "account_name": "Myforex | 最新のマーケット情報を配信",
       "bookmarks": 6,
-      "content_en": "【Latest release】I tried using 「すてぶるペイ (unclear product name)」 at the overseas FX broker XS! Explaining deposit and withdrawal methods, how to use it, fees, and more\nhttps://t.co/w1BMA0jKvb",
+      "content_en": "【Latest release】I tried using \"Suteburu Pay\" at the overseas FX broker XS! Explaining deposit and withdrawal methods, how to use it, fees, and more\nhttps://t.co/w1BMA0jKvb",
       "content_original": "【最新リリース】「すてぶるペイ」を海外FXのXSで使ってみた！入出金方法や使い方、手数料などを解説\nhttps://t.co/w1BMA0jKvb",
       "created_at": "2026-12-16T03:25:29Z",
-      "enriched_at": "2026-12-17T10:12:33Z",
+      "enriched_at": "2026-12-17T10:21:32Z",
       "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-16T08:39:31Z",
@@ -51224,10 +51224,10 @@
       "account_handle": "fx_hikaku_note",
       "account_name": "海外FXおすすめランキング",
       "bookmarks": 0,
-      "content_en": "What should you check before changing devices for XS (pronounced \"X-S\") 2FA? A preparation table separating the authenticator app, registered email, and backup codes. It compiles check points that do not make up for issuance counts or deadlines not in the official FAQ and avoid leaving secret codes in public notes.\nhttps://t.co/ZSkCLRIZ6D",
+      "content_en": "What should you check before changing devices for XS (pronounced \"X-S\") 2FA? A preparation table separating the authenticator app, registered email, and backup codes. It compiles check points that avoid filling in issuance counts or deadlines not stated in the official FAQ, and that avoid leaving secret codes in public notes.\nhttps://t.co/ZSkCLRIZ6D",
       "content_original": "XS（エックスエス）の2FA、機種変更前に何を確認する？ 認証アプリ・登録メール・バックアップコードを分けた準備表です。公式FAQにない発行数や期限を補わず、秘密のコードを公開メモへ残さない確認点をまとめました。\nhttps://t.co/ZSkCLRIZ6D",
       "created_at": "2026-12-17T08:30:00Z",
-      "enriched_at": "2026-12-17T10:12:33Z",
+      "enriched_at": "2026-12-17T10:21:32Z",
       "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-17T08:31:50Z",

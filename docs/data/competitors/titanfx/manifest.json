@@ -4,9 +4,9 @@
     "id": "titanfx",
     "name": "Titan FX"
   },
-  "generated_at": "2026-12-17T16:30:30Z",
-  "latest_post_at": "2026-12-17T08:30:00Z",
-  "pending_enrichment": 0,
+  "generated_at": "2026-12-18T08:33:11Z",
+  "latest_post_at": "2026-12-18T08:31:29Z",
+  "pending_enrichment": 22,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -35,7 +35,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 188
+      "posts": 210
     },
     {
       "id": "campaigns",
@@ -51,7 +51,7 @@
         "入金キャンペーン"
       ],
       "name": "Campaigns & Cashback",
-      "posts": 30
+      "posts": 38
     },
     {
       "id": "competitions",
@@ -67,7 +67,7 @@
         "トレードバトル"
       ],
       "name": "Competitions & Events",
-      "posts": 5
+      "posts": 7
     },
     {
       "id": "environment",
@@ -90,7 +90,7 @@
         "Zero Point"
       ],
       "name": "Trading Environment",
-      "posts": 26
+      "posts": 31
     },
     {
       "id": "deposit_withdrawal",
@@ -107,7 +107,7 @@
         "決済"
       ],
       "name": "Deposit & Withdrawal",
-      "posts": 20
+      "posts": 23
     },
     {
       "id": "account_types",
@@ -127,7 +127,7 @@
         "口座"
       ],
       "name": "Account Types",
-      "posts": 19
+      "posts": 28
     }
   ],
   "weeks": [
@@ -223,16 +223,16 @@
       "file": "weeks/2026-W50.json",
       "max_date": "2026-12-13T13:14:50Z",
       "min_date": "2026-12-08T10:53:39Z",
-      "posts": 38,
-      "relevant_posts": 4,
+      "posts": 63,
+      "relevant_posts": 19,
       "week": "2026-W50"
     },
     {
       "file": "weeks/2026-W51.json",
-      "max_date": "2026-12-17T08:30:00Z",
-      "min_date": "2026-12-13T17:25:47Z",
-      "posts": 254,
-      "relevant_posts": 29,
+      "max_date": "2026-12-18T08:31:29Z",
+      "min_date": "2026-12-13T16:03:28Z",
+      "posts": 315,
+      "relevant_posts": 36,
       "week": "2026-W51"
     }
   ]

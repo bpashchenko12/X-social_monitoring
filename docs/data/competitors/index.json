@@ -6,7 +6,7 @@
       "latest_post_at": "2026-12-18T08:30:01Z",
       "name": "HFM",
       "path": "competitors/hfm",
-      "posts": 412
+      "posts": 391
     },
     {
       "color": "#0c8599",
@@ -14,7 +14,7 @@
       "latest_post_at": "2026-12-18T08:30:58Z",
       "name": "Exness",
       "path": "competitors/exness",
-      "posts": 391
+      "posts": 385
     },
     {
       "color": "#5f3dc4",
@@ -30,7 +30,7 @@
       "latest_post_at": "2026-12-18T08:31:44Z",
       "name": "Vantage",
       "path": "competitors/vantage",
-      "posts": 69
+      "posts": 60
     },
     {
       "color": "#1c7ed6",
@@ -38,17 +38,17 @@
       "latest_post_at": "2026-12-18T08:32:32Z",
       "name": "XS",
       "path": "competitors/xs",
-      "posts": 208
+      "posts": 200
     }
   ],
-  "generated_at": "2026-12-18T08:33:14Z",
+  "generated_at": "2026-12-18T09:50:09Z",
   "industry": {
     "color": "#2b8a3e",
     "id": "industry",
     "latest_post_at": "2026-12-18T08:30:30Z",
     "name": "Overseas FX industry",
     "path": "competitors/industry",
-    "posts": 1132
+    "posts": 1128
   },
   "latest_post_at": "2026-12-18T08:32:32Z",
   "schema_version": 1

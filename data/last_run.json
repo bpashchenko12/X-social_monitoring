@@ -1,39 +1,38 @@
 {
   "degraded": [
-    "51 posts are still pending translation (threshold 25)"
+    "every Apify query returned 0 items (actor outage or blocking?)"
   ],
   "enrich": null,
   "errors": [],
   "exit_code": 3,
-  "finished_at": "2026-12-21T09:01:45Z",
+  "finished_at": "2026-12-21T16:34:46Z",
   "gates": {
     "errors": [],
     "warnings": []
   },
-  "last_success_at": "2026-12-21T09:01:45Z",
+  "last_success_at": "2026-12-21T16:34:46Z",
   "last_sweep_at": "2026-12-18T08:33:14Z",
   "mode": "incremental",
   "notes": [
-    "LLM translation is switched off (llm.enabled=false): 60 post(s) wait for manual translation (enrich-export / enrich-import)"
+    "competitors and the industry feed were not scraped in this run (they are refreshed once a day, in the morning run)"
   ],
-  "pending_after": 60,
-  "pending_industry": 9,
-  "scope": "all",
+  "pending_after": 0,
+  "scope": "xm",
   "scrape": {
     "budget_stopped": false,
     "capped": [],
     "failed": [],
-    "items": 136,
-    "ok": 42,
-    "requests": 42,
-    "spent_usd": 0.4473,
+    "items": 0,
+    "ok": 6,
+    "requests": 6,
+    "spent_usd": 0.0612,
     "window_days": 2
   },
-  "started_at": "2026-12-21T08:30:04Z",
+  "started_at": "2026-12-21T16:30:06Z",
   "status": "degraded",
   "stores": {
     "exness": {
-      "pending": 13,
+      "pending": 0,
       "posts": 3024,
       "relevant": 408
     },
@@ -43,19 +42,19 @@
       "relevant": 404
     },
     "industry": {
-      "pending": 9,
+      "pending": 0,
       "posts": 2185,
-      "relevant": 1137
+      "relevant": 1136
     },
     "titanfx": {
-      "pending": 11,
+      "pending": 0,
       "posts": 3312,
       "relevant": 221
     },
     "vantage": {
-      "pending": 14,
+      "pending": 0,
       "posts": 7530,
-      "relevant": 74
+      "relevant": 72
     },
     "xm": {
       "pending": 0,
@@ -63,9 +62,9 @@
       "relevant": 1084
     },
     "xs": {
-      "pending": 13,
+      "pending": 0,
       "posts": 7668,
-      "relevant": 213
+      "relevant": 206
     }
   }
 }

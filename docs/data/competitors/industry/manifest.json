@@ -5,9 +5,9 @@
     "kind": "industry",
     "name": "Overseas FX industry"
   },
-  "generated_at": "2026-12-21T09:01:44Z",
+  "generated_at": "2026-12-21T16:24:28Z",
   "latest_post_at": "2026-12-21T08:36:47Z",
-  "pending_enrichment": 9,
+  "pending_enrichment": 0,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -34,7 +34,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 1137
+      "posts": 1136
     },
     {
       "id": "campaigns",
@@ -234,7 +234,7 @@
       "max_date": "2026-12-21T08:36:47Z",
       "min_date": "2026-12-21T07:12:20Z",
       "posts": 16,
-      "relevant_posts": 9,
+      "relevant_posts": 8,
       "week": "2026-W52"
     }
   ]

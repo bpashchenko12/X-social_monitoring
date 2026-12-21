@@ -4,9 +4,9 @@
     "id": "vantage",
     "name": "Vantage"
   },
-  "generated_at": "2026-12-21T09:01:42Z",
+  "generated_at": "2026-12-21T16:24:25Z",
   "latest_post_at": "2026-12-21T08:04:34Z",
-  "pending_enrichment": 14,
+  "pending_enrichment": 0,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -36,7 +36,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 74
+      "posts": 72
     },
     {
       "id": "campaigns",
@@ -53,7 +53,7 @@
         "ミッション"
       ],
       "name": "Campaigns & Cashback",
-      "posts": 22
+      "posts": 21
     },
     {
       "id": "competitions",
@@ -92,7 +92,7 @@
         "IB"
       ],
       "name": "Trading Environment",
-      "posts": 17
+      "posts": 15
     },
     {
       "id": "deposit_withdrawal",
@@ -207,7 +207,7 @@
       "max_date": "2026-12-20T14:45:35Z",
       "min_date": "2026-12-13T15:14:39Z",
       "posts": 1331,
-      "relevant_posts": 35,
+      "relevant_posts": 33,
       "week": "2026-W51"
     },
     {

@@ -1,0 +1,362 @@
+[
+ {
+  "scope": "exness",
+  "id": "2134235248695345320",
+  "sentiment": "Neutral",
+  "content_en": "Which overseas FX brokers are trustworthy and don't engage in nomi-kōi (trading against clients)?\n\nTo get straight to the conclusion, the overseas FX brokers that minimize the risk of \"nomi-kōi (DD method / B-book)\" and have extremely high transparency and reliability are those that use the NDD method (especially ECN accounts) and maintain strict financial licenses, segregation of funds, and compensation schemes.   \nTariTali\n\nSince it is over-the-counter FX, it is not possible to fully audit a broker's server back end from the outside, but the representative brokers that are highly rated for the transparency, operating track record, and regulatory standards of a \"structure that does not engage in nomi-kōi (A-book / external cover)\" are as follows.   \nnote\n\nOverseas FX brokers with low nomi-kōi risk and high reliability\nBroker name Strengths / transparency features Main cautions\nAXIORY (Axiory) Stands out for its high transparency, publishing execution data and slippage statistics. It has full trust-account protection (equivalent segregation of funds / membership in an external body), and the ECN \"Nano account / Tera account\" are standard choices for scalping and EA users. In principle there are no flashy campaigns such as deposit bonuses.\nTradeview (Tradeview) A long-established broker that advertises itself as 100% A-book (NDD). The ILC account boasts some of the narrowest spreads in the industry and low trading commissions, and has earned strong trust from intermediate-to-advanced traders and EA traders. Japanese-language support and the site structure are simple, and there are no bonuses.\nTitan FX (Titan FX) An NDD/STP/ECN model that draws the best rates from multiple LPs (liquidity providers) with its own technology. It has a reputation for order execution quality and stability with little slippage even on large orders. Leverage has a uniform cap (restrictions based on account balance are lenient), but in principle there are no bonuses.\nExness (Exness) A broker of overwhelming scale that holds multiple difficult-to-obtain licenses across the group, such as the UK FCA and Cyprus CySEC, and publishes its financial information and trading volume. There are many regulatory and group-entity divisions, so account conditions need to be checked in advance.\n3 checkpoints for identifying \"no nomi-kōi\"\nWhen choosing a broker, it is more reliable to look not just at whether it says \"NDD method\" but at the following realities.   \nnote\n\nChoose an ECN account (external commission type)\nBecause a standard account (STP method) is a mechanism in which the broker's profit is added on top of the spread, some brokers have room to offset orders internally (B-book). An ECN account that routes orders directly to the interbank market or LPs (ultra-narrow spread + trading commission) is less likely to create a conflict of interest between broker and trader and is more transparent.   \nEBC Financial Group\n1 other\n\nUse brokers without a \"lavish deposit bonus\" as your benchmark\nHigh account-opening bonuses and 100% deposit bonuses are generally possible only because the mechanism (B-book) makes customers' losses the broker's profit, which is how the funds for them are secured. If you value pure trading transparency, a broker that offers no bonuses and operates only on trading commission income is safer.   \nFXGT\n\nDisclosure of execution data and financial information, and licenses\nBy choosing a broker that, as a group, is under strict regulation such as the UK FCA, Australian ASIC, and Cyprus CySEC, segregates customer funds, and belongs to a third-party dispute resolution body (such as the Financial Commission), you can reduce the risk of withdrawal refusal and unfair manipulation of order execution.\n\nThe best broker also changes depending on whether you mainly do scalping or EA (automated trading), or mainly discretionary trading and large-volume trades. If there is a trading style you want to prioritize (e.g., narrow spreads, ease of use of MT4/MT5, withdrawal speed, etc.), you can also narrow down and compare according to it."
+ },
+ {
+  "scope": "exness",
+  "id": "2134573814168101077",
+  "sentiment": "Neutral",
+  "content_en": "💷 We have published a trading guide for Exness's GBP/JPY (GBPJPY)\n\n✅ 1 lot = 100,000 pounds, profit/loss calculation of 1,000 yen per 1 pip\n✅ Minimum 0.01 lot, maximum leverage of 2,000x, and a guide to required margin\n✅ How to think about spreads by account type and commissions (Raw Spread from $3.5 one way)\n✅ GBPJPY is eligible for swap-free. Also explains how the Wednesday triple (3x) swap is handled\n\nGBP/JPY has a large price range, so how you decide the lot size is important👇\nhttps://t.co/X7bkOtzbVw\n#海外FX #Exness #ポンド円 #GBPJPY"
+ },
+ {
+  "scope": "exness",
+  "id": "2134613549401927929",
+  "sentiment": "Neutral",
+  "content_en": "An FX broker rapidly gaining popularity for unlimited leverage\n\n【 Exness (Exness)】\n\nMaximum leverage unlimited, stop-out level also 0%\n\nAn overseas FX broker where you can trade to grow your funds dozens of times in one shot from margin of 50,000 yen or 100,000 yen\n\nOpen an account here⬇️\n\nhttps://t.co/I5ubCVrZGG\n\nUSD/JPY Crypto Gold"
+ },
+ {
+  "scope": "exness",
+  "id": "2134658389959655642",
+  "sentiment": "Positive",
+  "content_en": "【5 overseas FX brokers chosen by Japanese traders】\n\n1st: XMTrading (the standard, with top market share)\n2nd: Exness (unlimited leverage × ultra-narrow spreads)\n3rd: Vantage (rapidly rising thanks to lavish bonuses)\n4th: AXIORY (outstanding order execution quality and transparency)\n5th: FXGT (the staple for crypto FX)\n\nIf in doubt, the rule is to start by comparing these 5 companies."
+ },
+ {
+  "scope": "exness",
+  "id": "2134794795692302690",
+  "sentiment": "Neutral",
+  "content_en": "📅 12/21 (Mon) Exness leverage restriction schedule\n・Until 08:50 Gold max 1:200 (weekend portion)\n・Until 08:05 Gold and major FX max 1:200 (weekend portion)\n・Until 08:50 Gold max 1:50 (weekend portion)\n・09:45 to 10:01 Gold max 1:200\n・14:25 to 14:31 Gold max 1:500\nPlus 6 others\n#FX #ゴールド #Exness"
+ },
+ {
+  "scope": "exness",
+  "id": "2134803572969902547",
+  "sentiment": "Neutral",
+  "content_en": "Monday, December 21, 2026\nExness leverage restrictions for Gold (XAU)\n■09:45～10:01\n■11:25～11:31\n■14:25～14:31\n■21:55～22:01\n■22:15～22:31\n■23:25～23:31\n■23:55～00:01\n■06:28～08:10 (early-morning GOLD restriction)"
+ },
+ {
+  "scope": "exness",
+  "id": "2134834612022948002",
+  "sentiment": "Neutral",
+  "content_en": "📊 We have updated the measured spreads for 15 accounts at 9 overseas FX brokers with data for the most recent 1 week (December 14 to 20)\n\n✅ The 4 major currency pairs and Gold were nearly flat from the previous week. Only 9 cells changed out of 15 accounts × 5 instruments\n✅ For Gold, Exness Zero stays the narrowest at $0.02 and Exness Raw Spread at $0.06. AXIORY's 2 accounts narrowed from $0.36 to $0.34\n✅ For BTCUSD, FXGT ECN ZERO narrowed from $17.9 to $16.78. For Nikkei 225 at VantageTrading ECN, it narrowed significantly from 11 points to 5 points\n\nThe median values over the most recent 1 week for the 4 major currencies and Gold are summarized at the top of the article👇\nhttps://t.co/1nCJs9dSHp\n#海外FX #スプレッド #スキャルピング"
+ },
+ {
+  "scope": "exness",
+  "id": "2134837494646734884",
+  "sentiment": "Negative",
+  "content_en": "Exness\nThe credit card refund portion was treated as if it didn't exist, and instead of being refunded, it came through as a bank transfer.\n＃exness"
+ },
+ {
+  "scope": "exness",
+  "id": "2134848834165768269",
+  "sentiment": "Neutral",
+  "content_en": "【Exness × Manecha】\n\n🍒Total prize pool of 7,770,000 yen Cashback Battle 2026🍒\n\nA cashback ranking battle on Exness with a total prize pool of 7,770,000 yen, where you can aim for 3,000,000 yen for 1st place.\nFrom 2026 to December 31, the top 200 by cumulative cashback amount on Exness accounts linked to Manecha are eligible.\nNo entry required; participation is automatic.\n\nPeriod: until 12/31 23:59\n\nEligible: those with an Exness account linked to Manecha\n\nTop prize: 1st place 3,000,000 yen, followed by 1,500,000 yen for 2nd and 600,000 yen for 3rd\n\nPrize payout: credited to your Manecha cashback balance\n\n👆Details at the link in the profile👆"
+ },
+ {
+  "scope": "exness",
+  "id": "2134856560132395156",
+  "sentiment": "Neutral",
+  "content_en": "／\n🏆Total prize pool of 7,770,000 yen\nExness Cashback Battle⚔️\n＼\n\n📣 Interim results announced🐾\n\n🥇TEN【$233,066】\n🥈Osuichi【$121,085】\n🥉Pecoponta【$86,614】\n\nThe ultimate showdown with a total of 7,770,000 yen at stake\nruns until 12/31😼❤️🔥\n\nWith every trade, get cashback\n& grab the lavish prizes‼️\n\nhttps://t.co/mxkhDcXrWi https://t.co/MPhXEJOPF2"
+ },
+ {
+  "scope": "exness",
+  "id": "2134865053497372808",
+  "sentiment": "Neutral",
+  "content_en": "exness Exness: Following the EU sanctions that took effect on 12/18, deposits and withdrawals of crypto assets via Asterium, KuCoin, and Cryptomus are no longer possible.\n\nFrom now on, please use another licensed exchange or a self-custody wallet."
+ },
+ {
+  "scope": "exness",
+  "id": "2134869454735720557",
+  "sentiment": "Neutral",
+  "content_en": "There was a time long ago when transfers in the name of Nguyen happened en masse on exness,\n\nbut if that happened now it would be close to a kind of terrorism.\n\nIf you were getting transfers over and over from unknown foreigners, it's obviously suspicious anyway🤨"
+ },
+ {
+  "scope": "exness",
+  "id": "2134908401532698697",
+  "sentiment": "Neutral",
+  "content_en": "🔒If your Exness account is stopped, first determine \"whether it is frozen or not\"\n✅ Freezing (temporary block) and archiving are treated differently\n✅ Archiving happens after 3 days of inactivity and can be restored from the Personal Area\n✅ In cases of suspected prohibited trading, accounts can be blocked without prior notice\n✅ Request unblocking via a ticket in the Support Hub\nWe have summarized the causes, the unblocking process, and how to use the account to avoid freezing👇\nhttps://t.co/WpmdjARYTm\n#Exness #海外FX #口座凍結"
+ },
+ {
+  "scope": "xs",
+  "id": "2134118860437729525",
+  "relevant": false,
+  "exclude_reason": "EA/trading-method promo; XS only appears in a list of tournaments"
+ },
+ {
+  "scope": "xs",
+  "id": "2134227791617142957",
+  "relevant": false,
+  "exclude_reason": "Promo for another broker (IS6); XS only in tag list"
+ },
+ {
+  "scope": "xs",
+  "id": "2134257457748922807",
+  "sentiment": "Neutral",
+  "content_en": "XS stock CFDs: if leverage is fixed, is the required margin also fixed? Even with the same leverage ratio, it can change depending on quantity, price, and currency conversion. I compared a hypothetical table against the MT5 calculation method and organized the items to verify against your own instrument specifications.\nhttps://t.co/e1sF69Ii0u"
+ },
+ {
+  "scope": "xs",
+  "id": "2134268419956736155",
+  "relevant": false,
+  "exclude_reason": "Promo for another broker (IS6); XS only in tag list"
+ },
+ {
+  "scope": "xs",
+  "id": "2134322214229127482",
+  "relevant": false,
+  "exclude_reason": "Bank app security news, unrelated to FX/XS"
+ },
+ {
+  "scope": "xs",
+  "id": "2134416776721310054",
+  "sentiment": "Positive",
+  "content_en": "Is XS gold spread really narrow? I measured it for 1 week on a live account.\n\nThe average was 1.9 pips, the narrowest among the 5 accounts measured.\nRight before the end of weekend trading, when XM widened to 14.9 pips, XS stayed at 1.9 pips.\n\n#海外FX #FX"
+ },
+ {
+  "scope": "xs",
+  "id": "2134434045270626667",
+  "relevant": false,
+  "exclude_reason": "EA daily report spam; XS only in keyword list"
+ },
+ {
+  "scope": "xs",
+  "id": "2134779125500092569",
+  "sentiment": "Neutral",
+  "content_en": "I made a page for the gold EA \"ZigZag Break Gold\" distributed on this site.\n\nIt targets breakouts of highs and lows with stop orders, with no averaging down. Backtest from 2020 to 2026: PF 2.82, maximum balance drawdown 4%. Forward testing on an XS live account.\n\n#海外FX #FX"
+ },
+ {
+  "scope": "xs",
+  "id": "2134885092476715350",
+  "sentiment": "Positive",
+  "content_en": "Rock-solid stable servers\nNo withdrawal refusals\nStable deposits and withdrawals\nAutomatically enrolled in the civil liability insurance program underwritten by Lloyd's of London...\nNo complaints, right?\nXS https://t.co/AQwBzibl0I"
+ },
+ {
+  "scope": "xs",
+  "id": "2134914749670572032",
+  "relevant": false,
+  "exclude_reason": "Bank app news, unrelated to FX/XS"
+ },
+ {
+  "scope": "xs",
+  "id": "2134922150138310828",
+  "relevant": false,
+  "exclude_reason": "Bank app news, unrelated to FX/XS"
+ },
+ {
+  "scope": "xs",
+  "id": "2134929366916468931",
+  "sentiment": "Neutral",
+  "content_en": "The order price differs on XS. Before you resend an order thinking it failed, are you separating rejection from execution? What the official FAQ lists as possible causes and your own diagnosis are separate matters. I've organized the steps for lining up your request, order, and execution records, and not stacking orders while the status is unknown.\nhttps://t.co/AcWFNEDuaV"
+ },
+ {
+  "scope": "xs",
+  "id": "2134931394262671663",
+  "sentiment": "Neutral",
+  "content_en": "The bonus balance has come down to 51 yen~😇\nThis is my second zero-cut😭\n\nBut this XS account is a first-deposit bonus 10,000 yen account and not eligible for cashback,\nso I feel refreshed having used up the bonus 🌟\n\nI'll restart with a Standard EQ account!!📈\nLet's go~💪💪☺️ https://t.co/vHWNG66kI3"
+ },
+ {
+  "scope": "vantage",
+  "id": "2134123051751202822",
+  "sentiment": "Neutral",
+  "content_en": "【Overseas FX Bonus Comparison Guide】\n\nA thorough comparison of each company's campaigns!\nWe've summarized not only the bonus amounts but also the conditions for receiving them and the withdrawal conditions for profits in an easy-to-understand way.\n\n📊 Featured overseas FX brokers\n🥇 BigBoss\n🥈 Vantage\n\n✅ Account-opening bonus\n✅ Deposit bonus\n✅ Conditions for receiving the bonus\n\n▼ Click here for the detailed comparison\nhttps://t.co/2Jf0JxGzRo https://t.co/TZpwoQwMoz"
+ },
+ {
+  "scope": "vantage",
+  "id": "2134245418192240755",
+  "sentiment": "Neutral",
+  "content_en": "Let me explain.\n\nSetting aside the debate over whether Vantage is a crap broker, this can happen with any overseas FX broker.\n\nThat's because overseas FX brokers do not know or control which bank accounts, at which banks, the payment agents use.\n\nTherefore it can happen with all overseas FX brokers.\n\nhttps://t.co/DdwkyI3nph"
+ },
+ {
+  "scope": "vantage",
+  "id": "2134257463293858011",
+  "sentiment": "Neutral",
+  "content_en": "It's not \"only crypto.\" At Vantage Trading you can trade over 1,000 types of CFDs, including FX, stock indices, stocks, and commodities.\n\nIf you complete identity verification and face authentication within 7 days of registration, you get up to 15,000 yen in trading credit. In addition, the first deposit during the period gets 120% (deposit 62,500 yen for up to 75,000 yen).\n\n*Bonuses are non-withdrawable. Eligible accounts and conditions apply. CFDs carry the risk of losing your principal. Japan's Financial Services Agency has issued a warning to the company for unregistered operation. Please check the official terms and registration status before use.\n\nhttps://t.co/L5WLrDDDKa"
+ },
+ {
+  "scope": "vantage",
+  "id": "2134619854925918509",
+  "sentiment": "Neutral",
+  "content_en": "It's not \"only crypto.\" At Vantage Trading you can trade over 1,000 types of CFDs, including FX, stock indices, stocks, and commodities.\n\nIf you complete identity verification and face authentication within 7 days of registration, you get up to 15,000 yen in trading credit. In addition, the first deposit during the period gets 120% (deposit 62,500 yen for up to 75,000 yen).\n\n*Bonuses are non-withdrawable. Eligible accounts and conditions apply. CFDs carry the risk of losing your principal. Japan's Financial Services Agency has issued a warning to the company for unregistered operation. Please check the official terms and registration status before use.\n\nhttps://t.co/L5WLrDDDKa"
+ },
+ {
+  "scope": "vantage",
+  "id": "2134295111504674888",
+  "relevant": false,
+  "exclude_reason": "EA promo spam; Vantage only in keyword list"
+ },
+ {
+  "scope": "vantage",
+  "id": "2134445362744324314",
+  "sentiment": "Neutral",
+  "content_en": "🎄 Vantage Trading × FXplus | Christmas 20% additional deposit bonus ✨\n\nVantage Trading is running a limited deposit bonus for those who opened a trading account through FXplus.\nIf you have already made 2 or more deposits and deposit during the period, you will receive a special 20% bonus on top of the regular deposit bonus.\n\n📅 Campaign period\nFrom December 11, 2026 to January 10, 2027\n\n*Eligible are the 3rd and later deposits to accounts linked to FXplus. If you have already made 2 deposits to an eligible account, your next deposit during the campaign period is eligible.\n\nDetails here 🈁 ⬇️\nhttps://t.co/bJZrDaMaj1"
+ },
+ {
+  "scope": "vantage",
+  "id": "2134446935855829277",
+  "sentiment": "Neutral",
+  "content_en": "【Overseas FX Bonus Comparison Guide】\n\nA thorough comparison of each company's campaigns!\nWe've summarized not only the bonus amounts but also the conditions for receiving them and the withdrawal conditions for profits in an easy-to-understand way.\n\n📊 Featured overseas FX brokers\n🥇 BigBoss\n🥈 Vantage\n\n✅ Account-opening bonus\n✅ Deposit bonus\n✅ Conditions for receiving the bonus\n\n▼ Click here for the detailed comparison\nhttps://t.co/2Jf0JxGzRo https://t.co/wFj3vGBdZU"
+ },
+ {
+  "scope": "vantage",
+  "id": "2134491688123171120",
+  "sentiment": "Neutral",
+  "content_en": "A deposit bonus is not cash. It is treated as credit and can't be withdrawn, but it works as margin (a cushion). With Vantage's first-deposit 120% (up to 75,000 yen), if you deposit 50,000 yen the bonus is 60,000 yen, and the room you have to withstand unrealized losses is 110,000 yen. However, if you withdraw, the bonus is reduced. Before depositing, you should check the conditions under which it disappears."
+ },
+ {
+  "scope": "vantage",
+  "id": "2134606823793496105",
+  "sentiment": "Negative",
+  "content_en": "There was a condition about the trading community using this through a referral, but because things like this happen, I declined lol\n\n【Warning】The story of using a crap FX broker called Vantage Trading, getting my Japanese bank account on the verge of being frozen, and having over 1,000,000 yen taken without permission | Wine Fudo-san, who is raising kids @parentingwinere https://t.co/boR4RJ60bK"
+ },
+ {
+  "scope": "vantage",
+  "id": "2134619367484567853",
+  "relevant": false,
+  "exclude_reason": "EA promo spam; Vantage only in keyword list"
+ },
+ {
+  "scope": "vantage",
+  "id": "2134658389959655642",
+  "sentiment": "Positive",
+  "content_en": "【5 overseas FX brokers chosen by Japanese traders】\n\n1st: XMTrading (the classic, with the top market share)\n2nd: Exness (unlimited leverage × ultra-tight spreads)\n3rd: Vantage (rapidly rising thanks to lavish bonuses)\n4th: AXIORY (outstanding order execution quality and transparency)\n5th: FXGT (the standard for crypto FX)\n\nIf you're unsure, the rule is to start by comparing these 5 companies."
+ },
+ {
+  "scope": "vantage",
+  "id": "2134804542000709843",
+  "sentiment": "Neutral",
+  "content_en": "【Overseas FX Bonus Comparison Guide】\n\nA thorough comparison of each company's campaigns!\nWe've summarized not only the bonus amounts but also the conditions for receiving them and the withdrawal conditions for profits in an easy-to-understand way.\n\n📊 Featured overseas FX brokers\n🥇 BigBoss\n🥈 Vantage\n\n✅ Account-opening bonus\n✅ Deposit bonus\n✅ Conditions for receiving the bonus\n\n▼ Click here for the detailed comparison\nhttps://t.co/2Jf0JxG21Q https://t.co/GHPtkHukEw"
+ },
+ {
+  "scope": "vantage",
+  "id": "2134837997610598588",
+  "sentiment": "Neutral",
+  "content_en": "BTCUSD | Review of last week and outlook for this week\nI mainly watch the daily and 4-hour charts.\n*Analysis based on the chart image from 12/21 11:13 JST.\n\n【Last week bounced. But the big decline is not over】\n\nLast week, 12/14 to 20, after an early-week dip down to around 42,500, it bounced to around 47,300 to 47,500. This is a review of the range visible in the image, not the exact weekly open/close or percentage change.\n\nThe 4-hour chart has turned upward but stalled near the highs. The daily chart continues to make lower highs and lower lows, and the Rolling Candle baseline is also pink and pointing down.\nI see last week's rebound as a bounce within the daily decline.\n\n【This morning, the shape of the bounce weakened】\n\nThe price in the image is around 46,100.\nIt is below the blue horizontal line at 46,640.37 on the screen, and the 4-hour baseline has also recently turned pink. I read the blue line as a horizontal line on the screen and distinguish it from the indicator's support zone.\n\nThe most recently confirmed 4-hour candle is below this line, and the bounce from around 47,300 to 47,500 is breaking down. However, as of 11:13 the latest candle is still forming. The next 4-hour candle confirmation is around 15:00, and the daily is around 7:00 on the 22nd of the following day.\n\nJust because it approached yesterday morning's buy candidate does not mean I consider it a spot to buy as is. Confirmation of a bounce on a new 4-hour candle is needed.\nYesterday's sell idea was also not something that holds just on a break below 46,650; the conditions were a pullback and confirmation of a rejection. I do not count it as a trade result just because the price was reached.\n\n【This week, I prioritize selling rallies】\n\nThe first fork is around 46,600 to 46,700.\nIf the price returns there and is still capped on the 4-hour chart, I prioritize selling the rally. Chasing a sell from the current 46,100 leaves little room to the nearby low.\n\nOn the other hand, if it recovers 46,700 on a 4-hour close and holds on a pullback, I will review without rushing to sell. Next I will check the 1-hour resistance zone around 47,050 to 47,450 and the cluster of 4-hour highs.\nIf it exceeds 47,450 on the 4-hour chart and holds, I will consider a bounce up to around 48,500. For a daily upward reversal, I will separately confirm a recovery of the daily baseline and higher highs and higher lows.\n\nTo the downside, I watch the recent low around 45,700 to 45,850, then the upper side of the daily support zone around 43,900 to 44,000. If the bounce around 44,000 does not continue, I will also check the support around 42,500 to 42,700. I won't decide on a reversal just because the zone was touched.\n\n【Conditional plan for selling the rally】\n\nI wait for a pullback to around 46,600 to 46,700.\nI confirm that it prints an upper wick around here, returns below 46,500, and the 4-hour candle closes. Only if it then returns to the candidate zone again will I consider it.\n\nEntry candidate: 46,600 to 46,700\nSL: 46,950\nTP1: 45,800\nTP2: 43,950\n\nThe SL is an idea to place above the pullback high of the new 4-hour candle formed by the rejection confirmation. If that high is too close to 46,950 or exceeds it, I will not use this SL and will recalculate.\nTP1 is just before the recent low. TP2 is the upper side of the daily support zone.\n\nFrom the lower 46,600, the price-based RR is about 1:2.29 to TP1 and about 1:7.57 to TP2.\nIf it recovers 46,700 on a 4-hour close and holds on the subsequent pullback, this sell idea is scrapped. If it falls without pulling back, I skip it.\n\n【Buying is an alternative, waiting until the daily support zone】\n\nIf it drops to around 43,900 to 44,000, I check whether it works as support.\nThis is a conditional plan: a 4-hour bullish candle with a lower wick is confirmed, it returns to 44,150 or above, and then it pulls back again to 43,900 to 44,000.\n\nEntry candidate: 43,900 to 44,000\nSL: 43,550\nTP1: 45,000\nTP2: 46,600\n\nFrom the higher 44,000, the price-based RR is about 1:2.22 to TP1 and about 1:5.78 to TP2.\n\nThe SL is an idea to place below the new 4-hour pullback low, not below the entire daily support zone. The pullback low needs to settle above 43,550.\nIf it breaks below 43,900 on a 4-hour close, it is scrapped. Because this is a bounce play against the daily chart, I won't buy a falling price without confirmation.\n\n【Notes for this week and year-end】\n\nAt 12/23 22:30 JST, the US GDP 3rd estimate and personal income and personal consumption expenditures (PCE-related) are scheduled to be released.\nThe guideline for refraining from new entries is 22:15 to 23:00. If price action and spreads haven't calmed after the release, I wait.\n\nThe US NYSE has shortened trading on local 12/24, and the end of regular stock trading is 3:00 on 12/25 Japan time. Local 12/25 and 1/1 are closed.\nFrom Christmas through the New Year, considering that participants and liquidity may decrease, I trade smaller than usual or skip. I don't treat wicks or temporary breaks in thin hours as a reversal of the weekly or daily chart.\n\nI don't assume a US stock market holiday means a BTCUSD holiday as is. Since Vantage's December official holiday table has no individual row for BTCUSD, I also don't conclude from this table alone that it is open as normal, and I check the symbol specifications, holiday notices, and maintenance for the account I use.\n\nI don't decide that it will rise or fall just because it's year-end. I prioritize the daily direction, 4-hour confirmation, and liquidity. I won't leave limit orders across suspension hours or increase lot size to recover losses.\n\nThis price plan is conditional waiting based on the 12/21 image and not something to use at the same levels all week. I will update it if price, structure, or schedule changes.\nThe expected loss on the same setup is within 1% of account funds. Take half profit at TP1 and manage the rest at the 4-hour highs and lows. When the SL is actually hit, I won't wait for the candle to confirm, and won't move it in the direction that widens the loss.\n\nPrices are rounded estimates from the image, and RR does not include costs. The RR of TP2 and the overall realized RR after partial profit-taking are separate. Even after the conditions are met, if 1:2 to TP1 including costs is not satisfied, I skip it.\n\n#BTCUSD #Bitcoin #ビットコイン"
+ },
+ {
+  "scope": "vantage",
+  "id": "2134839830018232445",
+  "sentiment": "Neutral",
+  "content_en": "XAUUSD | Review of last week and outlook for this week\nI mainly watch the daily and 4-hour charts.\n*Analysis based on the chart images from 12/21 11:26 to 11:27 JST.\n\n【Daily and 4-hour charts have a bearish bias】\n\nThe daily chart makes lower highs and lower lows, and the Rolling Candle baseline is also pink and pointing down. The earlier bounce didn't continue either, and the price is below the baseline.\nThe 4-hour chart also makes lower pullback highs, and its baseline is pink. This week, I first prioritize selling rallies.\n\n【Last week, even after bouncing at the support zone, it didn't continue higher】\n\nLast week, 12/14 to 20, rallies around 3,710 to 3,730 were capped, while the support zone around 3,615 to 3,635 saw bounces.\n\nAfter that too, the rebounds toward the 3,710s did not continue, and in the latter half of the week it is testing the support zone again. This is a review of the range visible in the image, not the exact weekly high/low or percentage change.\nI treat a bounce at the support zone and a daily upward reversal as separate things.\n\n【In the morning, it was pushed back after the bounce】\n\nIn the morning image, the bounce toward around 3,690 did not continue, and the price has come back to around 3,656.\nThe 1-hour baseline is also pink, but I don't judge an entry on a small SELL marker alone.\n\nBy the count in the image, the next 4-hour confirmation is around 12:00, and the daily is around 7:00 on the 22nd of the following day. The latest candle as of 11:26 to 11:27 is still forming, so I wait for confirmation of a rejection or a bounce.\n\n【This week's fork】\n\nIn the short term, I watch whether rallies to around 3,680 to 3,690 are capped. This is near the morning's pullback high, and I distinguish it from the indicator's resistance zone.\n\nAbove that is a resistance zone around 3,710 to 3,720 derived from the 4-hour chart. If it exceeds this zone on a 4-hour close and holds on a pullback, I will consider a wider bounce without rushing to sell. Next I will check the past consolidation around 3,750 to 3,760.\n\nFor a daily upward reversal, I will separately confirm a recovery of the daily baseline and higher highs and higher lows. I don't consider the big decline over just because it exceeded 3,720.\n\nTo the downside is the 4-hour support zone around 3,615 to 3,635. The auxiliary 1-hour chart also has a support zone around 3,628 to 3,635 overlapping.\nIf this support breaks, next I check around 3,565, the upper side of the large support zone in the daily image. I won't decide it's a bounce just because the zone was touched.\n\n【Conditional plan for selling the rally】\n\nThe candidate is around 3,680 to 3,685. I won't chase a sell at the current 3,656 and will wait for a pullback.\n\nI confirm that it prints an upper wick around here, returns below 3,670, and the 4-hour candle closes. Only if it then returns to the candidate zone again will I consider it. If it falls without pulling back, I skip it.\n\nEntry candidate: 3,680 to 3,685\nSL: 3,695\nTP1: 3,635\nTP2: 3,615\n\nThe SL is an idea to place above the morning's pullback high. If the 4-hour pullback high formed by the rejection confirmation is too close to 3,695 or exceeds it, I will not use this SL and will recalculate.\nTP1 is the upper side of the 4-hour support zone, and TP2 is the lower side.\n\nFrom the lower 3,680, the price-based RR is 1:3.00 to TP1 and about 1:4.33 to TP2.\n\nIf it recovers 3,690 on a 4-hour close and holds around 3,685 on the subsequent pullback, this sell idea is scrapped.\nIf support around 3,635 is strong, I reduce the rest too, and I don't assume it will necessarily fall to 3,615.\n\n【Buying is an alternative, waiting until the lower side of the support zone】\n\nWithin the 3,615 to 3,635 support zone, I wait until around 3,618 to 3,622. This is a bounce play against the daily chart.\n\nI consider it when a 4-hour bullish candle with a lower wick is confirmed, it returns to 3,638 or above, and then pulls back again to the candidate zone. This is not a plan to place a limit order and wait without confirmation.\n\nEntry candidate: 3,618 to 3,622\nSL: 3,608\nTP1: 3,660\nTP2: 3,685\n\nThe SL is an idea to place below the 4-hour support zone and last week's low. The new 4-hour pullback low needs to settle above 3,608.\nTP1 is near the recent small consolidation, and TP2 is just before the morning's pullback high.\n\nFrom the higher 3,622, the price-based RR is about 1:2.71 to TP1 and 1:4.50 to TP2.\n\nIf it breaks below 3,615 on a 4-hour close, it is scrapped. Even if the pullback is deeper than expected, I won't keep buying with the same SL.\n\n【This week and year-end, prioritize indicators and trading hours】\n\nAt 12/23 22:30 JST, the US GDP 3rd estimate and personal income and personal consumption expenditures (PCE-related) are scheduled to be released.\nThe guideline for refraining from new entries is 22:15 to 23:00. If price action and spreads haven't calmed after the release, I wait. I also anticipate sudden moves in the gold price from reactions in interest rates and the dollar, but I don't decide the direction in advance.\n\nIn Vantage's December official holiday table, the listed symbol GOLD closes early on 12/24. 20:45 in GMT+2 in the table corresponds to 3:45 on 12/25 Japan time. The same table lists 12/25 and 1/1/2027 as closed.\nI check against the holiday notices and symbol specifications whether XAUUSD on the account I use has the same specifications. I also confirm the reopening time and don't leave limit orders or positions across the suspension.\n\nFrom Christmas through the New Year, considering reduced liquidity and wider spreads, I trade smaller than usual or skip. A gap after the suspension may cause a loss exceeding the planned SL.\nI don't decide it will bounce just because it's year-end, and I prioritize the daily direction and 4-hour confirmation.\n\nThis price plan is conditional waiting based on the 12/21 image and not something to use at the same levels all week. I will update it if price, structure, or schedule changes.\nThe expected loss on the same setup is within 1% of account funds. Take half profit at TP1 and manage the rest at the 4-hour highs and lows. I don't move the SL in the direction that widens the loss, and I don't wait for the candle to confirm when it is hit.\n\nRR is a price-based calculation that does not include costs, and the RR of TP2 and the overall realized RR after partial profit-taking are separate.\nEspecially with this SL width, I check the spread and slippage, and if 1:2 to TP1 including costs is not satisfied, I skip it.\n\n#XAUUSD #ゴールド #金相場"
+ },
+ {
+  "scope": "titanfx",
+  "id": "2134098892962611204",
+  "sentiment": "Neutral",
+  "content_en": "【New article】Titan FX spreads and trading commissions\nIf you choose based only on how narrow the spread is, you'll misjudge. Here is the procedure for comparing the total after adding commissions, and the situations where spreads tend to widen.\n*Contains advertising. Overseas FX carries the possibility of losses exceeding your principal.\nhttps://t.co/OSf2DIBbVQ\n#海外FX #TitanFX"
+ },
+ {
+  "scope": "titanfx",
+  "id": "2134121794034680255",
+  "sentiment": "Neutral",
+  "content_en": "🌈 🌈 🌈 TitanFX \n@TitanFXJP\n×FXplus×Deban Takeda \n@debandatakeda\nTriple collaboration✨ \n ✅ Year-End Nutrient Relief Campaign [Part 2]\nThundering cashback festival & account-opening bonus💰 \n➡️Now running to great popularity☝︎\n\n🌊What is the thundering cashback festival⁉️\nIf you make a net deposit of 30,000 yen or more and meet the trading conditions for eligible instruments⬇️\n\n💰You receive 1,500 Titan Points for every 100,000 dollars' worth of trading = trade 200,000 dollars and GET up to 30,000 Titan Points🔥\n✅Titan Points can also be withdrawn as cash💰 (*there is a minimum exchange amount)\n\n☝️Is a 1,500 Titan Points cashback for 100,000 dollars' worth of trading exceptional❓\n📈On a TitanFX Standard account, the spread when trading 1 lot of USD/JPY (equivalent to 100,000 dollars) is about 1,000 to 1,100 yen (1.0 to 1.1 pips)\nIn other words, if you ignore gains and losses, the more you trade, the more you come out ahead⁉️\n\nThere is still plenty of time left✨\nJoin the thundering cashback campaign right now⬇️\n\n📅 Campaign period (Japan time)\nDecember 4, 2026 07:00 to January 1, 2027 06:59\n\nSee here for details🈁 ⬇️\nhttps://t.co/094E44EjTh"
+ },
+ {
+  "scope": "titanfx",
+  "id": "2134151740874531035",
+  "sentiment": "Neutral",
+  "content_en": "The Titan FX account leverage is the same, but the required margin increased? New positions in gold, crude oil and indices also have restrictions around rollover. An article that separately checks the FX exclusions, eligible days of the week, and the time basis.\nhttps://t.co/3SbiXND4cb"
+ },
+ {
+  "scope": "titanfx",
+  "id": "2134461281583407451",
+  "sentiment": "Neutral",
+  "content_en": "Is the Titan FX Blade \"7 dollars round trip\" the same for index CFDs too? The official FAQ has separate tables for FX and for indices, energy and precious metals. Aligning the account currency and contract size, I've summarized a hypothetical calculation that separates the standalone fees from the total cost.\nhttps://t.co/tzXUZ1TCmY"
+ },
+ {
+  "scope": "titanfx",
+  "id": "2134473421203624037",
+  "sentiment": "Neutral",
+  "content_en": "【PR】The success fee for Titan FX's copy trading (Titan FX Social) uses a \"high-water mark method\".\n\nFees apply only to profits that exceed the account's all-time high, and you pay nothing until losses are recovered.\n\nHowever, in the official calculation example (fee rate 30%), for a total profit/loss of +1,000,000 yen the fee is 345,000 yen.\n\nThe high-water mark is a method of calculating compensation, not a guarantee of performance. I've organized how it works and what to check👇"
+ },
+ {
+  "scope": "titanfx",
+  "id": "2134537870891417755",
+  "sentiment": "Neutral",
+  "content_en": "✅ TitanFX｜3,000 yen account-opening bonus exclusive to Titan Options accounts💰 \n\nAt TitanFX, if you open a Titan Options account, complete identity verification and enter the promo code \"OPTIONS26\", you can receive a 3,000 yen bonus usable for trading without a deposit.\nWithdrawing the bonus requires meeting a condition on the cumulative amount of eligible trades.\n\n📅 Campaign period (Japan time)\nNovember 26, 2026 07:00 to February 1, 2027 06:59\n\n☝️ Eligibility\nThose who open a Titan Options real account and complete identity verification (KYC) before entering the promo code.\n\nSee here for details🈁 👇 \nhttps://t.co/SZJcblD2qU"
+ },
+ {
+  "scope": "titanfx",
+  "id": "2134566979511923045",
+  "sentiment": "Neutral",
+  "content_en": "Are Titan FX's BTCUSD and BTCUSD-m the same quantity for the same 1 lot? The contract sizes in the official table are 1 and 0.1. If the price difference were 20 USD, the spread equivalent for 0.10 lot would be 2 USD and 0.20 USD. I've summarized the procedure for aligning them to the same target quantity.\nhttps://t.co/MKIVqFdXLw"
+ },
+ {
+  "scope": "titanfx",
+  "id": "2134595917521240201",
+  "sentiment": "Neutral",
+  "content_en": "🌈 🌈 🌈 TitanFX \n@TitanFXJP\n×FXplus×Deban Takeda \n@debandatakeda\nTriple collaboration✨ \n ✅ Year-End Nutrient Relief Campaign [Part 2]\nThundering cashback festival & account-opening bonus💰 \n➡️Now running to great popularity☝︎\n\n🌊What is the thundering cashback festival⁉️\nIf you make a net deposit of 30,000 yen or more and meet the trading conditions for eligible instruments……⬇️\n\n💰You receive 1,500 Titan Points for every 100,000 dollars' worth of trading = trade 200,000 dollars and GET up to 30,000 Titan Points🔥\n✅Titan Points can also be withdrawn as cash💰 (*there is a minimum exchange amount)\n\n☝️Is a 1,500 Titan Points cashback for 100,000 dollars' worth of trading exceptional❓\n📈On a TitanFX Standard account, the spread when trading 1 lot of USD/JPY (equivalent to 100,000 dollars) is about 1,000 to 1,100 yen (1.0 to 1.1 pips)\nIn other words, if you ignore gains and losses, the more you trade, the more you come out ahead⁉️\n\nThere is still plenty of time left✨\nJoin the thundering cashback campaign right now⬇️\n\n📅 Campaign period (Japan time)\nDecember 4, 2026 07:00 to January 1, 2027 06:59\n\nSee here for details🈁 ⬇️\nhttps://t.co/094E44EjTh"
+ },
+ {
+  "scope": "titanfx",
+  "id": "2134631604673036366",
+  "sentiment": "Neutral",
+  "content_en": "📜 A request has arrived at the Tower of Forex (overseas FX).\n\nTitanFX Trading Debut Quest\nOpen an account + trade 15 lots within 14 days\n\n🪙 Reward 40,000G (equivalent to 4,000 yen)\nApproval typically takes about 30 to 60 days after the conditions are met.\n\nCheck the conditions first, then apply.\nhttps://t.co/kGdbeWgMCR\n#ポイギルド"
+ },
+ {
+  "scope": "titanfx",
+  "id": "2134775853472977161",
+  "sentiment": "Neutral",
+  "content_en": "🎁 TitanFX Winter Grand Thanksgiving 2026｜Prize lottery campaign with a total prize value of over 12,000,000 yen🎄 \n\nStarting today at TitanFX, if you meet the conditions of a net deposit of 30,000 yen or more and trading of 100,000 dollars' worth or more, you can enter a lottery according to your deposit amount and trading volume in the \"Winter Grand Thanksgiving 2026\".\nThis year's prizes total over 12,000,000 yen, with 251 items prepared across the regular lottery and the special lottery.\n\n📅 Campaign period (Japan time)\nDecember 21, 2026 07:00 to January 16, 2027 06:59\n\nSee here for details🈁 ⬇️ \nhttps://t.co/db0oF5hUo5"
+ },
+ {
+  "scope": "titanfx",
+  "id": "2134845814178521367",
+  "sentiment": "Neutral",
+  "content_en": "🌈 🌈 🌈 TitanFX \n@TitanFXJP\n×FXplus×Deban Takeda \n@debandatakeda\nTriple collaboration✨ \n ✅ Year-End Nutrient Relief Campaign [Part 2]\nThundering cashback festival & account-opening bonus💰 \n➡️Now running to great popularity☝︎\n\n🌊What is the thundering cashback festival⁉️\nIf you make a net deposit of 30,000 yen or more and meet the trading conditions for eligible instruments…⬇️\n\n💰You receive 1,500 Titan Points for every 100,000 dollars' worth of trading = trade 200,000 dollars and GET up to 30,000 Titan Points🔥\n✅Titan Points can also be withdrawn as cash💰 (*there is a minimum exchange amount)\n\n☝️Is a 1,500 Titan Points cashback for 100,000 dollars' worth of trading exceptional ❓\n📈On a TitanFX Standard account, the spread when trading 1 lot of USD/JPY (equivalent to 100,000 dollars) is about 1,000 to 1,100 yen (1.0 to 1.1 pips)\nIn other words, if you ignore gains and losses, the more you trade, the more you come out ahead⁉️\n\nThere is still plenty of time left✨\nJoin the thundering cashback campaign right now⬇️\n\n📅 Campaign period (Japan time)\nDecember 4, 2026 07:00 to January 1, 2027 06:59\n\nSee here for details🈁 ⬇️\nhttps://t.co/094E44DM3J"
+ },
+ {
+  "scope": "industry",
+  "id": "2134909818230190250",
+  "sentiment": "Positive",
+  "content_en": "Note that when using an overseas FX broker, you need to be careful about deposit and withdrawal methods.\nIt's not that overseas FX itself can't be used, so don't worry about that.\nhttps://t.co/s7wSQkDnrc\nDepositing into my XMTrading FX account with cryptocurrency was easier than I expected"
+ },
+ {
+  "scope": "industry",
+  "id": "2134910745036881953",
+  "sentiment": "Neutral",
+  "content_en": "South Korea's Financial Supervisory Service says the \"stock price stabilization fund\" is in operation <EUR/JPY / GBP/USD / Forex> https://t.co/JjF7hKDtKM\n\n<PR> Account-opening bonus of 15,000 yen, available now only\nIf you're starting overseas FX, BigBoss https://t.co/dk4OzXN9mU"
+ },
+ {
+  "scope": "industry",
+  "id": "2134921466403774508",
+  "sentiment": "Neutral",
+  "content_en": "I don't know anything about FX, but\nI just thought, with zero-cut in overseas FX, wouldn't it be unbeatable to hedge with full leverage using separate accounts? Surely that's regulated, right? If this were possible, wouldn't it be completely lawless?\n#FX初心者 \n#トレード"
+ },
+ {
+  "scope": "industry",
+  "id": "2134921815034315214",
+  "relevant": false,
+  "exclude_reason": "USD/JPY market commentary; overseas FX only appears as a hashtag"
+ },
+ {
+  "scope": "industry",
+  "id": "2134924296929829238",
+  "sentiment": "Positive",
+  "content_en": "Overseas FX is a dream, isn't it. No matter how many times you get stopped out, you have no debt, and you can try again with 2,000 yen. I've finally caught the gold wave, and to think I could earn this much from 2,000 yen. https://t.co/RDMkXW6dDS"
+ },
+ {
+  "scope": "industry",
+  "id": "2134928801133957467",
+  "sentiment": "Neutral",
+  "content_en": "💳TitanFX bitwallet deposit/withdrawal summary\n\n✅ Deposits from 110 yen, instant crediting, no fees\n✅ Withdrawals instant to a few hours, fees generally free\n✅ Profits can also be withdrawn to bitwallet\n✅ The name and registered email address must be the same as on TitanFX\n\nI've explained the steps, and what to do when you can't deposit or withdraw.\nNote that if you withdraw without ever trading, a 4% fee may apply 👇\n\nhttps://t.co/cAImyp8v9h\n\n#海外FX #TitanFX #bitwallet"
+ },
+ {
+  "scope": "industry",
+  "id": "2134929364890636670",
+  "sentiment": "Neutral",
+  "content_en": "💰 #アイアンFX Weekly #出金実績\n📅 2026/12/14 ～ 12/20\n\nIronFX has set up a dedicated accounting department for Japanese traders and processes withdrawal requests every day🎌\nHere are last week's withdrawal results👇\n\n📌Withdrawal status as of December 21\nWithdrawal requests: Being accepted as usual.\nProcessing status: Being handled in order.\nFrom today, many people in Europe start their Christmas holidays, but IronFX will handle deposits and withdrawals as usual over Christmas too💴🎄\n\nWe will keep announcing withdrawal status regularly and strive to run a transparent service.\n\n#SOLIDTRADING #IronFX #海外FX #出金"
+ },
+ {
+  "scope": "industry",
+  "id": "2134930876429701625",
+  "sentiment": "Neutral",
+  "content_en": "It's possible with overseas FX"
+ },
+ {
+  "scope": "industry",
+  "id": "2134931072962208130",
+  "sentiment": "Neutral",
+  "content_en": "Information that's useful to know this week👇\n\n#fx初心者 #エランテ #errante #海外fx #fxトレード #fx #usdjpy #円安 #円高 https://t.co/naHZK8jBUZ"
+ }
+]

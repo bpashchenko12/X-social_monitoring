@@ -30,7 +30,7 @@
       "latest_post_at": "2026-12-21T08:04:34Z",
       "name": "Vantage",
       "path": "competitors/vantage",
-      "posts": 74
+      "posts": 72
     },
     {
       "color": "#1c7ed6",
@@ -38,17 +38,17 @@
       "latest_post_at": "2026-12-21T08:43:05Z",
       "name": "XS",
       "path": "competitors/xs",
-      "posts": 213
+      "posts": 206
     }
   ],
-  "generated_at": "2026-12-21T09:01:44Z",
+  "generated_at": "2026-12-21T16:24:28Z",
   "industry": {
     "color": "#2b8a3e",
     "id": "industry",
     "latest_post_at": "2026-12-21T08:36:47Z",
     "name": "Overseas FX industry",
     "path": "competitors/industry",
-    "posts": 1137
+    "posts": 1136
   },
   "latest_post_at": "2026-12-21T08:43:05Z",
   "schema_version": 1

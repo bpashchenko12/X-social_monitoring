@@ -6,7 +6,7 @@
       "latest_post_at": "2026-12-20T08:29:01Z",
       "name": "HFM",
       "path": "competitors/hfm",
-      "posts": 424
+      "posts": 404
     },
     {
       "color": "#0c8599",
@@ -14,7 +14,7 @@
       "latest_post_at": "2026-12-20T07:00:34Z",
       "name": "Exness",
       "path": "competitors/exness",
-      "posts": 396
+      "posts": 395
     },
     {
       "color": "#5f3dc4",
@@ -41,7 +41,7 @@
       "posts": 200
     }
   ],
-  "generated_at": "2026-12-20T16:34:41Z",
+  "generated_at": "2026-12-21T08:11:54Z",
   "industry": {
     "color": "#2b8a3e",
     "id": "industry",

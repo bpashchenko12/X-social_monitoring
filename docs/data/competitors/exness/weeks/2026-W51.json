@@ -29031,12 +29031,12 @@
       "first_seen": "2026-12-20T08:39:58Z",
       "id": "2134204590203797529",
       "image_url": null,
-      "impressions": 27,
+      "impressions": 30,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-20T08:39:58Z",
-      "likes": 0,
-      "metrics_updated_at": "2026-12-20T08:39:58Z",
+      "last_seen": "2026-12-21T08:43:41Z",
+      "likes": 1,
+      "metrics_updated_at": "2026-12-21T08:43:41Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -29098,6 +29098,67 @@
         "account_types"
       ],
       "url": "https://x.com/iFOREX_JAPAN/status/2134223486117618018",
+      "url_clicks": null
+    },
+    "2134235248695345320": {
+      "account_followers": 182,
+      "account_handle": "SACOP14",
+      "account_name": "SACOP3.0",
+      "bookmarks": 1,
+      "content_en": null,
+      "content_original": "海外為替FX証券会社で取引のノミ行為がなく信頼できる所はどこですか\n\n結論から言うと、海外FXにおいて「ノミ行為（DD方式 / B-book）」のリスクを最小限に抑え、透明性と信頼性が極めて高いのは、NDD方式（特にECN口座）を採用し、厳格な金融ライセンスや分別管理・補償制度を整備している業者です。   \nTariTali\n\n店頭FXである以上、業者のサーバー裏側を外部から完全に監査することはできませんが、「ノミ行為をしない構造（A-book / 外部カバー）」の透明性・運営実績・規制水準で評価が高い代表的なブローカーは以下の通りです。   \nnote\n\nノミ行為リスクが低く信頼性の高い海外FX業者\n業者名強み・透明性の特徴主な注意点\nAXIORY（アキシオリー）約定データ・スリッページ統計を公開する透明性の高さが際立っています。全額信託保全（相当の分別管理・外部機関加盟）があり、ECNの「ナノ口座 / テラ口座」はスキャルピング・EA利用者に定番です。入金ボーナスなどの派手なキャンペーンは原則ありません。\nTradeview（トレードビュー）100% A-book（NDD） を標榜する老舗ブローカー。ILC口座は業界最狭クラスのスプレッドと低い取引手数料を誇り、中上級者やEAトレーダーから厚い信頼を得ています。日本語サポートやサイト構成はシンプルで、ボーナスはありません。\nTitan FX（タイタンFX）独自の技術で複数LP（流動性プロバイダー）から最良レートを引き出すNDD/STP・ECNモデル。大口注文でも滑りにくい約定力と安定性で定評があります。レバレッジは一律上限（口座残高による制限が緩い）ですが、ボーナスは原則なし。\nExness（エクスネス）グループ全体で英国FCAやキプロスCySECなど複数の難関ライセンスを保有し、財務情報や取引量を公開している圧倒的規模の業者です。規制やグループ法人の区分が多く、口座条件を事前に確認する必要があります。\n「ノミ行為なし」を見極める3つのチェックポイント\n業者を選ぶ際は、単に「NDD方式と書いてあるか」だけでなく、以下の実態を見るのが確実です。   \nnote\n\nECN口座（外付け手数料型）を選ぶ\nスタンダード口座（STP方式）はスプレッドに業者の利益を上乗せする仕組みのため、一部の業者では注文を自社内で相殺（B-book化）する余地があります。インターバンクやLPに直接注文を流すECN口座（極狭スプレッド＋取引手数料）の方が、業者とトレーダーの利益相反が起きにくく透明性が高くなります。   \nEBC Financial Group\n他 1 件\n\n「豪華な入金ボーナス」がない業者を基準にする\n高額な口座開設ボーナスや100%入金ボーナスは、顧客の損失が業者の利益になりやすい仕組み（B-book）だからこそ原資を捻出できるケースが一般的です。純粋な取引の透明性を重視するなら、ボーナス非提供で取引手数料収入のみで運営するブローカーが安全です。   \nFXGT\n\n約定データ・財務情報の開示とライセンス\nグループとして英国FCA、豪州ASIC、キプロスCySECなどの厳格な規制下にあり、顧客資金の分別管理や第三者紛争解決機関（Financial Commissionなど）への加盟がある業者を選ぶことで、出金拒否や不当な約定操作のリスクを抑えられます。\n\nスキャルピングやEA（自動売買）をメインにされるか、あるいは裁量トレード・大口取引が中心かによっても最適な業者は変わります。重視したい取引スタイル（例：スプレッドの狭さ、MT4/MT5の使い勝手、出金スピードなど）があれば、それに合わせて絞り込んで比較することもできます。",
+      "created_at": "2026-12-19T10:31:50Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-21T08:43:41Z",
+      "id": "2134235248695345320",
+      "image_url": null,
+      "impressions": 566,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-21T08:43:41Z",
+      "likes": 1,
+      "metrics_updated_at": "2026-12-21T08:43:41Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "スタンダード",
+          "スタンダード口座",
+          "口座"
+        ],
+        "campaigns": [
+          "ボーナス",
+          "入金ボーナス",
+          "キャンペーン"
+        ],
+        "deposit_withdrawal": [
+          "出金"
+        ],
+        "environment": [
+          "スプレッド",
+          "滑る",
+          "スリッページ",
+          "サーバー",
+          "MT4",
+          "MT5",
+          "レバレッジ",
+          "約定",
+          "EA"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment",
+        "deposit_withdrawal",
+        "account_types"
+      ],
+      "url": "https://x.com/SACOP14/status/2134235248695345320",
       "url_clicks": null
     },
     "2134243306314096754": {
@@ -29269,12 +29330,12 @@
       "first_seen": "2026-12-20T08:39:58Z",
       "id": "2134408446581600392",
       "image_url": null,
-      "impressions": 19,
+      "impressions": 31,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-20T08:39:58Z",
-      "likes": 0,
-      "metrics_updated_at": "2026-12-20T08:39:58Z",
+      "last_seen": "2026-12-21T08:43:41Z",
+      "likes": 1,
+      "metrics_updated_at": "2026-12-21T08:43:41Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -29306,12 +29367,12 @@
       "first_seen": "2026-12-20T08:39:58Z",
       "id": "2134465736496316555",
       "image_url": null,
-      "impressions": 81,
+      "impressions": 265,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-20T08:39:58Z",
-      "likes": 1,
-      "metrics_updated_at": "2026-12-20T08:39:58Z",
+      "last_seen": "2026-12-21T08:43:41Z",
+      "likes": 4,
+      "metrics_updated_at": "2026-12-21T08:43:41Z",
       "quotes": 0,
       "relevant": true,
       "replies": 1,
@@ -29331,7 +29392,7 @@
       "url_clicks": null
     },
     "2134535970917695873": {
-      "account_followers": 60,
+      "account_followers": 61,
       "account_handle": "kaigaifxdesk",
       "account_name": "海外FXデスク",
       "bookmarks": 0,
@@ -29344,12 +29405,12 @@
       "first_seen": "2026-12-20T08:39:58Z",
       "id": "2134535970917695873",
       "image_url": null,
-      "impressions": 22,
+      "impressions": 50,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-20T08:39:58Z",
+      "last_seen": "2026-12-21T08:43:41Z",
       "likes": 1,
-      "metrics_updated_at": "2026-12-20T08:39:58Z",
+      "metrics_updated_at": "2026-12-21T08:43:41Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -29408,6 +29469,132 @@
         "account_types"
       ],
       "url": "https://x.com/kaigaifxdesk/status/2134544472348442639",
+      "url_clicks": null
+    },
+    "2134573814168101077": {
+      "account_followers": 61,
+      "account_handle": "kaigaifxdesk",
+      "account_name": "海外FXデスク",
+      "bookmarks": 1,
+      "content_en": null,
+      "content_original": "💷 Exnessのポンド円（GBPJPY）取引ガイドを公開しました\n\n✅ 1ロット100,000ポンド、1pipsで1,000円の損益計算\n✅ 最小0.01ロット・最大レバレッジ2,000倍と必要証拠金の目安\n✅ 口座別のスプレッドの考え方と手数料（ロースプレッドは片道3.5ドルから）\n✅ GBPJPYはスワップフリー対象。水曜3倍スワップの扱いも解説\n\n値幅が大きいポンド円は、ロットの決め方が大切です👇\nhttps://t.co/X7bkOtzbVw\n#海外FX #Exness #ポンド円 #GBPJPY",
+      "created_at": "2026-12-20T08:57:10Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-21T08:43:41Z",
+      "id": "2134573814168101077",
+      "image_url": null,
+      "impressions": 75,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-21T08:43:41Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-21T08:43:41Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "ロースプレッド",
+          "口座"
+        ],
+        "environment": [
+          "スプレッド",
+          "レバレッジ"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment",
+        "account_types"
+      ],
+      "url": "https://x.com/kaigaifxdesk/status/2134573814168101077",
+      "url_clicks": null
+    },
+    "2134613549401927929": {
+      "account_followers": 1850,
+      "account_handle": "Exness_offisial",
+      "account_name": "EXNESS OFFISIAL PARTNER",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "レバレッジ無制限で人気急上昇中のFXブローカー\n\n【 Exness（エクスネス）】\n\n最大レバレッジ無制限・ロスカット水準も0%\n\n5万円や10万円といった証拠金から一撃で資金を数十倍に増やすトレードができる海外FX業者\n\n口座開設はこちらから⬇️\n\nhttps://t.co/I5ubCVrZGG\n\nドル円 仮想通貨 ゴールド",
+      "created_at": "2026-12-20T11:35:04Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-21T08:43:41Z",
+      "id": "2134613549401927929",
+      "image_url": null,
+      "impressions": 111,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-21T08:43:41Z",
+      "likes": 1,
+      "metrics_updated_at": "2026-12-21T08:43:41Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "environment": [
+          "レバレッジ"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment",
+        "account_types"
+      ],
+      "url": "https://x.com/Exness_offisial/status/2134613549401927929",
+      "url_clicks": null
+    },
+    "2134658389959655642": {
+      "account_followers": 77,
+      "account_handle": "fxsister00",
+      "account_name": "FXシスター / 豪ドル円",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "【日本人トレーダーに選ばれている海外FX5選】\n\n1位 XMTrading（王道のシェア率）\n2位 Exness（無制限レバ×極狭スプレッド）\n3位 Vantage（豪華ボーナスで急上昇）\n4位 AXIORY（抜群の約定力と透明性）\n5位 FXGT（仮想通貨FXの定番）\n\n迷ったらまずこの5社から比較するのが鉄則。",
+      "created_at": "2026-12-20T14:33:14Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-21T08:43:38Z",
+      "id": "2134658389959655642",
+      "image_url": null,
+      "impressions": 117,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-21T08:43:38Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-21T08:43:38Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "environment": [
+          "スプレッド",
+          "約定"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment"
+      ],
+      "url": "https://x.com/fxsister00/status/2134658389959655642",
       "url_clicks": null
     }
   },

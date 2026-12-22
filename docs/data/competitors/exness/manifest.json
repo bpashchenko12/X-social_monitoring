@@ -4,9 +4,9 @@
     "id": "exness",
     "name": "Exness"
   },
-  "generated_at": "2026-12-22T09:01:23Z",
+  "generated_at": "2026-12-22T13:02:23Z",
   "latest_post_at": "2026-12-22T08:39:05Z",
-  "pending_enrichment": 10,
+  "pending_enrichment": 0,
   "schema_version": 1,
   "search": {
     "brand": [

@@ -1,40 +1,41 @@
 {
   "degraded": [
-    "every Apify query returned 0 items (actor outage or blocking?)"
+    "26 posts are still pending translation (threshold 25)"
   ],
   "enrich": null,
   "errors": [],
   "exit_code": 3,
-  "finished_at": "2026-12-21T16:34:46Z",
+  "finished_at": "2026-12-22T09:01:26Z",
   "gates": {
     "errors": [],
     "warnings": []
   },
-  "last_success_at": "2026-12-21T16:34:46Z",
+  "last_success_at": "2026-12-22T09:01:26Z",
   "last_sweep_at": "2026-12-18T08:33:14Z",
   "mode": "incremental",
   "notes": [
-    "competitors and the industry feed were not scraped in this run (they are refreshed once a day, in the morning run)"
+    "LLM translation is switched off (llm.enabled=false): 98 post(s) wait for manual translation (enrich-export / enrich-import)"
   ],
-  "pending_after": 0,
-  "scope": "xm",
+  "pending_after": 98,
+  "pending_industry": 72,
+  "scope": "all",
   "scrape": {
     "budget_stopped": false,
     "capped": [],
     "failed": [],
-    "items": 0,
-    "ok": 6,
-    "requests": 6,
-    "spent_usd": 0.0612,
+    "items": 246,
+    "ok": 42,
+    "requests": 42,
+    "spent_usd": 0.4642,
     "window_days": 2
   },
-  "started_at": "2026-12-21T16:30:06Z",
+  "started_at": "2026-12-22T08:30:02Z",
   "status": "degraded",
   "stores": {
     "exness": {
-      "pending": 0,
-      "posts": 3024,
-      "relevant": 408
+      "pending": 10,
+      "posts": 3103,
+      "relevant": 418
     },
     "hfm": {
       "pending": 0,
@@ -42,9 +43,9 @@
       "relevant": 404
     },
     "industry": {
-      "pending": 0,
-      "posts": 2185,
-      "relevant": 1136
+      "pending": 72,
+      "posts": 2276,
+      "relevant": 1208
     },
     "titanfx": {
       "pending": 0,
@@ -57,9 +58,9 @@
       "relevant": 72
     },
     "xm": {
-      "pending": 0,
-      "posts": 8927,
-      "relevant": 1084
+      "pending": 16,
+      "posts": 8947,
+      "relevant": 1100
     },
     "xs": {
       "pending": 0,

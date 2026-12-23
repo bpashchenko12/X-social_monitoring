@@ -1,5 +1,73 @@
 {
   "posts": {
+    "2134876977459016021": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-21T05:01:50Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no brand token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2134876977459016021",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2134876977459016021",
+      "url_clicks": null
+    },
+    "2134909213491233237": {
+      "account_followers": 157,
+      "account_handle": "qq_eoe",
+      "account_name": "なつみ@FX",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "xmの100%ボーナスもったいかいから活用中😶",
+      "created_at": "2026-12-21T07:09:55Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2134909213491233237",
+      "image_url": null,
+      "impressions": 445,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns"
+      ],
+      "url": "https://x.com/qq_eoe/status/2134909213491233237",
+      "url_clicks": null
+    },
     "2134928420593398119": {
       "account_followers": 782,
       "account_handle": "0116msmt",
@@ -356,6 +424,68 @@
       "url": "https://x.com/rei_forex_lab/status/2134979193922572497",
       "url_clicks": null
     },
+    "2134984082920739008": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-21T12:07:26Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no brand token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2134984082920739008",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2134984082920739008",
+      "url_clicks": null
+    },
+    "2135011756124549184": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-21T13:57:23Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no brand token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2135011756124549184",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2135011756124549184",
+      "url_clicks": null
+    },
     "2135030659995324605": {
       "account_followers": 4797,
       "account_handle": "k_gdp_cpi_fx",
@@ -583,6 +713,98 @@
       "url": "https://x.com/ryuseisya/status/2135171411383828794",
       "url_clicks": null
     },
+    "2135194767260794975": {
+      "account_followers": 70,
+      "account_handle": "nonon_life",
+      "account_name": "仮想通貨ウォレットナビ",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "XMの入金ボーナスは申請なしで受け取れる？入金するだけで自動で付く仕組みと、クレジット欄の確認ポイントをまとめました。",
+      "created_at": "2026-12-22T02:04:37Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2135194767260794975",
+      "image_url": null,
+      "impressions": 351,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "入金ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/nonon_life/status/2135194767260794975",
+      "url_clicks": null
+    },
+    "2135208598599045362": {
+      "account_followers": 769,
+      "account_handle": "PengenTraders",
+      "account_name": "Traders pengen",
+      "bookmarks": 23,
+      "content_en": null,
+      "content_original": "海外FXのXMTrading\n他業者の入金ボーナスを使い終わった方にもお勧め！\n100%入金必要ボーナス\nアプリから追加口座開設可！12月30日まで\nお年玉宝くじキャンペーン\n新規口座開設¥13000ボーナス\n当サイト限定特典付与に必要なパートナーボーナスコード💯GJ4FM ※口座開設時入力 https://t.co/SkWEicZjVk https://t.co/b5y277M04W",
+      "created_at": "2026-12-22T02:59:34Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2135208598599045362",
+      "image_url": "https://pbs.twimg.com/media/HaHI0qBbEAAzBkW.jpg",
+      "impressions": 5477,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 24,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 1,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 4,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "campaigns": [
+          "ボーナス",
+          "入金ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ],
+        "environment": [
+          "アプリ"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment",
+        "deposit_withdrawal",
+        "account_types"
+      ],
+      "url": "https://x.com/PengenTraders/status/2135208598599045362",
+      "url_clicks": null
+    },
     "2135212663252930600": {
       "account_followers": null,
       "account_handle": "",
@@ -721,6 +943,37 @@
       "url": "https://x.com/yuuki11782006/status/2135241301750948105",
       "url_clicks": null
     },
+    "2135256935108898963": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-22T06:11:39Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no brand token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2135256935108898963",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2135256935108898963",
+      "url_clicks": null
+    },
     "2135286817327075591": {
       "account_followers": 516,
       "account_handle": "kan54_fx",
@@ -760,6 +1013,485 @@
         "environment"
       ],
       "url": "https://x.com/kan54_fx/status/2135286817327075591",
+      "url_clicks": null
+    },
+    "2135326630960837008": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-22T10:48:35Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no brand token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2135326630960837008",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2135326630960837008",
+      "url_clicks": null
+    },
+    "2135329520685052273": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-22T11:00:04Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no brand token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2135329520685052273",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2135329520685052273",
+      "url_clicks": null
+    },
+    "2135366734013989057": {
+      "account_followers": 4195,
+      "account_handle": "kaigaitoushibiz",
+      "account_name": "FXCodex.com （ex. みんなで海外FX.com ）",
+      "bookmarks": 2,
+      "content_en": null,
+      "content_original": "海外FXのXM｜カントリーコード JAPAN\n\n史上最大のお年玉宝くじは、５０５人もチャンスあり！\n\nFXをするだけで、112万円がもらえるかも👀\n※ドル円を1ドル160円で計算\n\n👉12月にスタートした誰でも参加可のイベント、5分未満のスキャルピングでもキャッシュバックが永久にもらえる MUGEN もチェック https://t.co/fIgmqqLeXg",
+      "created_at": "2026-12-22T13:27:57Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2135366734013989057",
+      "image_url": "https://pbs.twimg.com/media/HaJW_hRXMAAQHCC.jpg",
+      "impressions": 1471,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 4,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "キャッシュバック"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns"
+      ],
+      "url": "https://x.com/kaigaitoushibiz/status/2135366734013989057",
+      "url_clicks": null
+    },
+    "2135436265860550744": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-22T18:04:14Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no brand token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2135436265860550744",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2135436265860550744",
+      "url_clicks": null
+    },
+    "2135472766677901526": {
+      "account_followers": 1665,
+      "account_handle": "XMTradingNews",
+      "account_name": "XMTrading速報",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "✨【XMTrading Wアップ企画】\n\n新規口座開設ボーナスとステータスアップ特典が案内されています。\n\n対象条件をご確認ください。\n\nhttps://t.co/zPMDwnppeO\n\n※元本損失リスクあり\n#広告 #海外FX",
+      "created_at": "2026-12-22T20:29:17Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2135472766677901526",
+      "image_url": null,
+      "impressions": 33,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "campaigns": [
+          "ボーナス"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "account_types"
+      ],
+      "url": "https://x.com/XMTradingNews/status/2135472766677901526",
+      "url_clicks": null
+    },
+    "2135474033697448409": {
+      "account_followers": 1665,
+      "account_handle": "XMTradingNews",
+      "account_name": "XMTrading速報",
+      "bookmarks": 8,
+      "content_en": null,
+      "content_original": "【今だけ🔥】XMで13,000円ボーナス🎁コード【DXYQ7】入力で対象✨入金前にチャンスをチェック👇\nhttps://t.co/wpjkKX7VFA\n#海外FX #PR",
+      "created_at": "2026-12-22T20:34:19Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2135474033697448409",
+      "image_url": null,
+      "impressions": 2490,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 19,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 6,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/XMTradingNews/status/2135474033697448409",
+      "url_clicks": null
+    },
+    "2135504204274008207": {
+      "account_followers": 3343,
+      "account_handle": "paisen_umauma",
+      "account_name": "パイセンの競馬チャンネル【投稿ほぼペット🐶🐱】",
+      "bookmarks": 8,
+      "content_en": null,
+      "content_original": "🎁【XMプレゼンツ｜パイセン ファン企画】🎁\n\n＼ PayPay5,000円山分けキャンペーン‼️ ／\n\n🔥参加方法は超簡単🔥\n「ゴールドカップで5着・6着になると思う馬を2頭コメントするだけ！」\n\n━━━━━━━━━━━━━━\n\n🎯【今回のミッション】\n\n🏇浦和11R ゴールドカップ\n\n5着・6着の馬連を当てろ‼️\n\n※5着・6着の順番はどちらでもOKです👌\n\n👇コメント例👇\n「ウオッカ、ディープインパクト」\n\n⚠️必ず【馬名で2頭】コメントしてください！\n\n🎉見事的中した方全員で\nPayPay5,000円分を山分け💰\n\n✅ 2頭選ぶ\n✅ コメントする\n✅ 当たれば賞金GETのチャンス🔥\n\n普段馬券を買わない方も参加OKです😉\n\n🏁【締切】\n本日12月23日（水）\n浦和11Rのレース発走まで！\n⏰17:45発走予定\n\n忘れないうちに予想をコメントしておいてください🔥\n\n━━━━━━━━━━━━━━\n\n✅【参加条件】\n\n・このアカウントをフォロー\n・この投稿をリポスト\n・予想馬2頭をコメント\n・お礼が言える人😊\n\n⚠️複垢・不正は即ブロック\n⚠️鍵垢・捨て垢での参加は禁止です\n⚠️複垢詐欺など、不正が確認された場合は受け渡し完了後でも対応します\n⚠️コメント制限・コメントBANされているアカウントは無効とします\n\nそれでは皆さんの\n「5着・6着予想」お待ちしています🔥🐎\n\n━━━━━━━━━━━━━━\n\n📝今回は「XM」さんとのタイアップ企画です😉【PR】\n\n参加される方はこちらもぜひチェックしてみてください👇\n\n🔥入金不要で13,000円分のボーナスがもらえる‼️🔥\n\n海外FXの中でも日本人トレーダーから高い人気を誇るXMTrading✨\n\nまだFXをやったことがない方や、興味はあるけど自分のお金を使うのはちょっと怖いという方にもおすすめです😉\n\n🎁新規口座開設ボーナス13,000円分🎁\n\n✅ 自己資金の入金不要\n✅ 13,000円分のボーナスで取引スタート\n✅ 取引で得た利益は条件達成後に出金可能\n\n初めてFXに触れる方は、まずは入金せずに13,000円分のボーナスを使って、取引の仕組みを覚えてみてはいかがでしょうか😊\n\n👇ボーナスの受け取り方・登録手順はこちら👇\n\n🔗 https://t.co/738s74uHW1\n\nパイセン公式HPの【XM】からお進みください👌\n\n※新規口座開設者限定・本人確認等の条件あり。ボーナス自体は出金できません。FX取引には損失リスクがあります。",
+      "created_at": "2026-12-22T22:34:12Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2135504204274008207",
+      "image_url": "https://pbs.twimg.com/media/HaLVwNha4AAeVKK.jpg",
+      "impressions": 2402,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 92,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 2,
+      "relevant": true,
+      "replies": 117,
+      "retweets": 118,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "出金",
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal",
+        "account_types"
+      ],
+      "url": "https://x.com/paisen_umauma/status/2135504204274008207",
+      "url_clicks": null
+    },
+    "2135560106406527038": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-23T02:16:20Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no brand token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2135560106406527038",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2135560106406527038",
+      "url_clicks": null
+    },
+    "2135572842100183496": {
+      "account_followers": 94,
+      "account_handle": "georgesato1980",
+      "account_name": "Forex Ape 🐒🌎",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "🎍 XMTrading史上最大級のキャンペーン開催‼️\n\nなんと賞金総額 $5,000,000以上 🔥\n\n🏆 当選者10,000名以上\n💰 出金可能な現金賞金\n🎁 100%入金ボーナス枠\n⭐ XMポイント（XMP）\n\nまずは参加条件と詳細をチェック👇\nhttps://t.co/YxHM7El8XV\n\nコード👉382JV\n\n#XMTrading #トレード #FX初心者 #海外fx",
+      "created_at": "2026-12-23T03:06:57Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2135572842100183496",
+      "image_url": null,
+      "impressions": 128,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 2,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "入金ボーナス",
+          "XMP"
+        ],
+        "deposit_withdrawal": [
+          "出金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/georgesato1980/status/2135572842100183496",
+      "url_clicks": null
+    },
+    "2135597841972396393": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-23T04:46:17Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no brand token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2135597841972396393",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2135597841972396393",
+      "url_clicks": null
+    },
+    "2135616490519003630": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-23T06:00:23Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no brand token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2135616490519003630",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "campaigns"
+      ],
+      "url": "https://x.com/i/status/2135616490519003630",
+      "url_clicks": null
+    },
+    "2135621493862322311": {
+      "account_followers": 30,
+      "account_handle": "FX66197500",
+      "account_name": "もちの海外FXメモ｜ボーナス比較",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "【PR】XMの入金ボーナスは、対象口座の確認が先ですもち。スタンダード／マイクロ口座が対象で、ボーナス自体は出金不可。金額より、対象・期限・出金条件を公式規約で見てから判断を。 #海外FX #XM\nhttps://t.co/0kiNkLkfT1\n※元本割れリスクあり",
+      "created_at": "2026-12-23T06:20:16Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2135621493862322311",
+      "image_url": null,
+      "impressions": 13,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "スタンダード",
+          "マイクロ",
+          "口座"
+        ],
+        "campaigns": [
+          "ボーナス",
+          "入金ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "出金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal",
+        "account_types"
+      ],
+      "url": "https://x.com/FX66197500/status/2135621493862322311",
+      "url_clicks": null
+    },
+    "2135646511681994944": {
+      "account_followers": 4,
+      "account_handle": "Fnejc80NXt36888",
+      "account_name": "おじさんのお小遣い万歳",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "xmの口座は凍結してたから、口座開設から色々勉強しようとおもったけど。。。\n\n結局またタリタリでxmに登録しそう。\n\nえ、もう時代遅れ？\n\n復活に向けて準備は進んでいる。 https://t.co/RZ2UtqY128",
+      "created_at": "2026-12-23T07:59:41Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-23T08:34:34Z",
+      "id": "2135646511681994944",
+      "image_url": "https://pbs.twimg.com/media/HaNXLpwbcAAT_Jb.jpg",
+      "impressions": 1,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-23T08:34:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-23T08:34:34Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ]
+      },
+      "topics": [
+        "macro",
+        "account_types"
+      ],
+      "url": "https://x.com/Fnejc80NXt36888/status/2135646511681994944",
       "url_clicks": null
     }
   },

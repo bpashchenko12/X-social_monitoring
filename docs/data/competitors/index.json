@@ -19,37 +19,37 @@
     {
       "color": "#5f3dc4",
       "id": "titanfx",
-      "latest_post_at": "2026-12-21T03:36:00Z",
+      "latest_post_at": "2026-12-23T03:13:00Z",
       "name": "Titan FX",
       "path": "competitors/titanfx",
-      "posts": 221
+      "posts": 230
     },
     {
       "color": "#d6336c",
       "id": "vantage",
-      "latest_post_at": "2026-12-21T08:04:34Z",
+      "latest_post_at": "2026-12-23T07:37:11Z",
       "name": "Vantage",
       "path": "competitors/vantage",
-      "posts": 72
+      "posts": 76
     },
     {
       "color": "#1c7ed6",
       "id": "xs",
-      "latest_post_at": "2026-12-21T08:43:05Z",
+      "latest_post_at": "2026-12-23T03:58:03Z",
       "name": "XS",
       "path": "competitors/xs",
-      "posts": 206
+      "posts": 214
     }
   ],
-  "generated_at": "2026-12-22T16:34:43Z",
+  "generated_at": "2026-12-23T09:06:24Z",
   "industry": {
     "color": "#2b8a3e",
     "id": "industry",
-    "latest_post_at": "2026-12-22T08:23:02Z",
+    "latest_post_at": "2026-12-23T08:52:41Z",
     "name": "Overseas FX industry",
     "path": "competitors/industry",
-    "posts": 1190
+    "posts": 1230
   },
-  "latest_post_at": "2026-12-22T08:39:05Z",
+  "latest_post_at": "2026-12-23T08:52:41Z",
   "schema_version": 1
 }

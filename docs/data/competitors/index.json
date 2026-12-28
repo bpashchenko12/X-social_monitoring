@@ -38,17 +38,17 @@
       "latest_post_at": "2026-12-28T07:55:07Z",
       "name": "XS",
       "path": "competitors/xs",
-      "posts": 213
+      "posts": 212
     }
   ],
-  "generated_at": "2026-12-28T09:01:55Z",
+  "generated_at": "2026-12-28T09:35:11Z",
   "industry": {
     "color": "#2b8a3e",
     "id": "industry",
     "latest_post_at": "2026-12-28T06:54:15Z",
     "name": "Overseas FX industry",
     "path": "competitors/industry",
-    "posts": 1244
+    "posts": 1243
   },
   "latest_post_at": "2026-12-28T07:55:07Z",
   "schema_version": 1

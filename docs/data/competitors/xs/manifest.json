@@ -4,9 +4,9 @@
     "id": "xs",
     "name": "XS"
   },
-  "generated_at": "2026-12-28T09:01:52Z",
+  "generated_at": "2026-12-28T09:35:09Z",
   "latest_post_at": "2026-12-28T07:55:07Z",
-  "pending_enrichment": 2,
+  "pending_enrichment": 0,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -35,7 +35,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 213
+      "posts": 212
     },
     {
       "id": "campaigns",
@@ -93,7 +93,7 @@
         "コピー取引"
       ],
       "name": "Trading Environment",
-      "posts": 79
+      "posts": 78
     },
     {
       "id": "deposit_withdrawal",
@@ -135,7 +135,7 @@
         "口座"
       ],
       "name": "Account Types",
-      "posts": 80
+      "posts": 79
     }
   ],
   "weeks": [
@@ -232,7 +232,7 @@
       "max_date": "2026-12-28T07:55:07Z",
       "min_date": "2026-12-28T06:39:27Z",
       "posts": 13,
-      "relevant_posts": 2,
+      "relevant_posts": 1,
       "week": "2026-W53"
     }
   ]

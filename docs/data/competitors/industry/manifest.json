@@ -5,9 +5,9 @@
     "kind": "industry",
     "name": "Overseas FX industry"
   },
-  "generated_at": "2026-12-28T09:01:55Z",
+  "generated_at": "2026-12-28T09:35:11Z",
   "latest_post_at": "2026-12-28T06:54:15Z",
-  "pending_enrichment": 14,
+  "pending_enrichment": 0,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -34,7 +34,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 1244
+      "posts": 1243
     },
     {
       "id": "campaigns",
@@ -53,7 +53,7 @@
         "賞金"
       ],
       "name": "Campaigns & Cashback",
-      "posts": 464
+      "posts": 463
     },
     {
       "id": "environment",
@@ -128,7 +128,7 @@
         "利用規約"
       ],
       "name": "Reputation & Customer Experience",
-      "posts": 329
+      "posts": 328
     },
     {
       "id": "regulation",
@@ -161,7 +161,7 @@
         "消費者センター"
       ],
       "name": "Regulation, Fraud & Security",
-      "posts": 143
+      "posts": 142
     }
   ],
   "weeks": [
@@ -242,7 +242,7 @@
       "max_date": "2026-12-28T06:54:15Z",
       "min_date": "2026-12-27T23:56:34Z",
       "posts": 19,
-      "relevant_posts": 14,
+      "relevant_posts": 13,
       "week": "2026-W53"
     }
   ]

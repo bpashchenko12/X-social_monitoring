@@ -1,35 +1,60 @@
 {
   "degraded": [
-    "109 posts are still pending translation (threshold 25)"
+    "6 query(ies) failed: xm/macro: URLError: <urlopen error [Errno 9] Bad file descriptor>; xm/campaigns: URLError: <urlopen error [Errno 9] Bad file descriptor>; xm/competitions: URLError: <urlopen error [Errno 9] Bad file descriptor>; xm/environment: URLError: <urlopen error [Errno 9] Bad file descriptor>",
+    "no query succeeded"
   ],
   "enrich": null,
   "errors": [],
   "exit_code": 3,
-  "finished_at": "2026-12-28T09:01:55Z",
+  "finished_at": "2026-12-28T17:00:30Z",
   "gates": {
     "errors": [],
     "warnings": []
   },
-  "last_success_at": "2026-12-28T09:01:55Z",
+  "last_success_at": "2026-12-28T17:00:30Z",
   "last_sweep_at": "2026-12-28T08:23:33Z",
   "mode": "incremental",
   "notes": [
-    "LLM translation is switched off (llm.enabled=false): 123 post(s) wait for manual translation (enrich-export / enrich-import)"
+    "competitors and the industry feed were not scraped in this run (they are refreshed once a day, in the morning run)"
   ],
-  "pending_after": 123,
-  "pending_industry": 14,
-  "scope": "all",
+  "pending_after": 0,
+  "scope": "xm",
   "scrape": {
     "budget_stopped": false,
     "capped": [],
-    "failed": [],
-    "items": 20,
-    "ok": 42,
-    "requests": 42,
-    "spent_usd": 0.4312,
+    "failed": [
+      {
+        "error": "URLError: <urlopen error [Errno 9] Bad file descriptor>",
+        "unit": "xm/macro"
+      },
+      {
+        "error": "URLError: <urlopen error [Errno 9] Bad file descriptor>",
+        "unit": "xm/campaigns"
+      },
+      {
+        "error": "URLError: <urlopen error [Errno 9] Bad file descriptor>",
+        "unit": "xm/competitions"
+      },
+      {
+        "error": "URLError: <urlopen error [Errno 9] Bad file descriptor>",
+        "unit": "xm/environment"
+      },
+      {
+        "error": "URLError: <urlopen error [Errno 9] Bad file descriptor>",
+        "unit": "xm/deposit_withdrawal"
+      },
+      {
+        "error": "URLError: <urlopen error [Errno 9] Bad file descriptor>",
+        "unit": "xm/account_types"
+      }
+    ],
+    "items": 0,
+    "ok": 0,
+    "requests": 0,
+    "spent_usd": 0,
     "window_days": 2
   },
-  "started_at": "2026-12-28T08:30:02Z",
+  "started_at": "2026-12-28T16:30:04Z",
   "status": "degraded",
   "stores": {
     "exness": {
@@ -43,9 +68,9 @@
       "relevant": 404
     },
     "industry": {
-      "pending": 14,
+      "pending": 0,
       "posts": 2346,
-      "relevant": 1244
+      "relevant": 1243
     },
     "titanfx": {
       "pending": 0,
@@ -58,14 +83,14 @@
       "relevant": 76
     },
     "xm": {
-      "pending": 107,
+      "pending": 0,
       "posts": 9084,
       "relevant": 1215
     },
     "xs": {
-      "pending": 2,
+      "pending": 0,
       "posts": 7699,
-      "relevant": 213
+      "relevant": 212
     }
   }
 }

@@ -35,21 +35,21 @@
     {
       "color": "#1c7ed6",
       "id": "xs",
-      "latest_post_at": "2026-12-23T03:58:03Z",
+      "latest_post_at": "2026-12-28T07:55:07Z",
       "name": "XS",
       "path": "competitors/xs",
-      "posts": 211
+      "posts": 213
     }
   ],
-  "generated_at": "2026-12-23T16:34:43Z",
+  "generated_at": "2026-12-28T09:01:55Z",
   "industry": {
     "color": "#2b8a3e",
     "id": "industry",
-    "latest_post_at": "2026-12-23T08:52:41Z",
+    "latest_post_at": "2026-12-28T06:54:15Z",
     "name": "Overseas FX industry",
     "path": "competitors/industry",
-    "posts": 1230
+    "posts": 1244
   },
-  "latest_post_at": "2026-12-23T08:52:41Z",
+  "latest_post_at": "2026-12-28T07:55:07Z",
   "schema_version": 1
 }

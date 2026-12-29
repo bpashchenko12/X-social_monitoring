@@ -14,7 +14,7 @@
       "latest_post_at": "2026-12-29T07:46:18Z",
       "name": "Exness",
       "path": "competitors/exness",
-      "posts": 554
+      "posts": 548
     },
     {
       "color": "#5f3dc4",
@@ -30,7 +30,7 @@
       "latest_post_at": "2026-12-29T07:57:01Z",
       "name": "Vantage",
       "path": "competitors/vantage",
-      "posts": 136
+      "posts": 128
     },
     {
       "color": "#1c7ed6",
@@ -38,10 +38,10 @@
       "latest_post_at": "2026-12-29T08:02:00Z",
       "name": "XS",
       "path": "competitors/xs",
-      "posts": 296
+      "posts": 263
     }
   ],
-  "generated_at": "2026-12-29T12:42:38Z",
+  "generated_at": "2026-12-29T12:54:31Z",
   "industry": {
     "color": "#2b8a3e",
     "id": "industry",

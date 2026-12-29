@@ -9982,11 +9982,11 @@
       "account_handle": "Myforex_CS",
       "account_name": "Myforex | 最新のマーケット情報を配信",
       "bookmarks": 0,
-      "content_en": null,
+      "content_en": "【Winter Bonus Battle | Contest Ended🏁】\n\nTitan FX × Myforex\nThe \"Winter Bonus Battle\" ended today at 8:59 (JST)!\n\nThank you so much for about two weeks of trading.\n\nAnd thank you for taking part in this year's last trading contest😊\n\nWe will now carry out the final tally and check the conditions for receiving prizes.\n\n📢Results announcement: scheduled around 12/29 (Tue)\n\nWho will get the winter bonus…!?\n\nPlease wait a little longer for the results✨\n\n⚠️About identity verification (KYC)\nIdentity verification (KYC) at Titan FX is required to receive prizes.\nIf identity verification is not completed by 12/20 (Sun) 23:59 (JST), you will not be eligible for a prize, so please note.\n\nhttps://t.co/C3tJCETg1v",
       "content_original": "【冬ボーナス争奪戦｜コンテスト終了🏁】\n\nTitan FX × Myforex\n「冬ボーナス争奪戦」は、本日8:59（日本時間）をもちまして終了いたしました！\n\n約2週間にわたるトレード、本当にお疲れ様でした。\n\nまた、今年最後のトレードコンテストにご参加いただき、誠にありがとうございました😊\n\nこれより最終集計および賞金の受け取り条件の確認を行います。\n\n📢結果発表：12/29（火）頃を予定\n\n果たして、冬のボーナスは誰の手に…！？\n\n結果発表まで、今しばらくお待ちください✨\n\n⚠️本人確認（KYC）について\n賞金の受け取りには、Titan FXでの本人確認（KYC）が必要です。\n12/20（日）23:59（日本時間）までに本人確認が完了していない場合は、入賞の対象外となりますので、ご注意ください。\n\nhttps://t.co/C3tJCETg1v",
       "created_at": "2026-12-19T00:00:01Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-29T12:54:25Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-29T08:32:30Z",
       "id": "2134076246430556670",
@@ -10001,7 +10001,7 @@
       "relevant": true,
       "replies": 0,
       "retweets": 0,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {
         "campaigns": [
           "ボーナス"
@@ -10152,11 +10152,11 @@
       "account_handle": "SACOP14",
       "account_name": "SACOP3.0",
       "bookmarks": 3,
-      "content_en": null,
+      "content_en": "Which overseas FX brokers are trustworthy with no \"nomi-kōi\" (dealing desk against client orders)?\n\nIn conclusion, for overseas FX, the brokers that minimize the risk of \"nomi-kōi (DD / B-book)\" and have extremely high transparency and reliability are those that use the NDD model (especially ECN accounts) and have strict financial licenses, segregation of funds and compensation schemes.    \nTariTali\n\nSince it's OTC FX, the back end of a broker's servers can't be fully audited from outside, but the following are representative brokers rated highly for transparency, operating history and regulatory standards of a structure that doesn't do nomi-kōi (A-book / external cover).    \nnote\n\nOverseas FX brokers with low nomi-kōi risk and high reliability\nBroker name / Strengths and transparency / Main caveats\nAXIORY: Stands out for its high transparency, publishing execution data and slippage statistics. It has fully trust-segregated funds (substantial segregation, membership of external bodies), and the ECN \"Nano account / Tera account\" are staples for scalpers and EA users. In principle there are no flashy campaigns like deposit bonuses.\nTradeview: A long-established broker that advertises 100% A-book (NDD). The ILC account boasts among the industry's narrowest spreads and low trading commissions and is highly trusted by intermediate-to-advanced users and EA traders. Japanese support and the site layout are simple, and there are no bonuses.\nTitan FX: An NDD/STP/ECN model that draws the best rates from multiple LPs (liquidity providers) with its own technology. Known for execution strength and stability with little slippage even on large orders. Leverage is a uniform cap (little restriction based on account balance), but in principle there are no bonuses.\nExness: An overwhelmingly large broker that holds multiple tough licenses across the group such as UK FCA and Cyprus CySEC and publishes financial information and trading volumes. There are many regulatory and group-entity divisions, so account conditions need to be checked in advance.\n3 checkpoints to tell \"no nomi-kōi\"\nWhen choosing a broker, it's reliable to look at the following realities, not just whether \"NDD model\" is written.    \nnote\n\nChoose an ECN account (external commission type)\nStandard accounts (STP model) add the broker's profit to the spread, so at some brokers there's room to offset orders in-house (B-booking). ECN accounts (ultra-narrow spread + trading commission), which route orders directly to the interbank market or LPs, make conflicts of interest between broker and trader less likely and are more transparent.    \nEBC Financial Group\n1 other\n\nUse brokers without \"lavish deposit bonuses\" as the benchmark\nHigh account opening bonuses and 100% deposit bonuses are generally possible because they are structures (B-book) where customers' losses easily become the broker's profit. If you value pure trading transparency, brokers that offer no bonuses and operate only on trading commission income are safer.    \nFXGT\n\nDisclosure of execution data and financial information, and licenses\nBy choosing brokers that are under strict regulation as a group such as UK FCA, Australia ASIC and Cyprus CySEC, segregate client funds, and belong to third-party dispute resolution bodies (such as the Financial Commission), you can reduce the risk of withdrawal refusals and unfair execution manipulation.\n\nThe best broker also changes depending on whether you mainly scalp or use EAs (automated trading), or mainly do discretionary trading and large trades. If there's a trading style you want to prioritize (e.g. narrow spreads, MT4/MT5 usability, withdrawal speed), you can narrow down and compare accordingly.",
       "content_original": "海外為替FX証券会社で取引のノミ行為がなく信頼できる所はどこですか\n\n結論から言うと、海外FXにおいて「ノミ行為（DD方式 / B-book）」のリスクを最小限に抑え、透明性と信頼性が極めて高いのは、NDD方式（特にECN口座）を採用し、厳格な金融ライセンスや分別管理・補償制度を整備している業者です。   \nTariTali\n\n店頭FXである以上、業者のサーバー裏側を外部から完全に監査することはできませんが、「ノミ行為をしない構造（A-book / 外部カバー）」の透明性・運営実績・規制水準で評価が高い代表的なブローカーは以下の通りです。   \nnote\n\nノミ行為リスクが低く信頼性の高い海外FX業者\n業者名強み・透明性の特徴主な注意点\nAXIORY（アキシオリー）約定データ・スリッページ統計を公開する透明性の高さが際立っています。全額信託保全（相当の分別管理・外部機関加盟）があり、ECNの「ナノ口座 / テラ口座」はスキャルピング・EA利用者に定番です。入金ボーナスなどの派手なキャンペーンは原則ありません。\nTradeview（トレードビュー）100% A-book（NDD） を標榜する老舗ブローカー。ILC口座は業界最狭クラスのスプレッドと低い取引手数料を誇り、中上級者やEAトレーダーから厚い信頼を得ています。日本語サポートやサイト構成はシンプルで、ボーナスはありません。\nTitan FX（タイタンFX）独自の技術で複数LP（流動性プロバイダー）から最良レートを引き出すNDD/STP・ECNモデル。大口注文でも滑りにくい約定力と安定性で定評があります。レバレッジは一律上限（口座残高による制限が緩い）ですが、ボーナスは原則なし。\nExness（エクスネス）グループ全体で英国FCAやキプロスCySECなど複数の難関ライセンスを保有し、財務情報や取引量を公開している圧倒的規模の業者です。規制やグループ法人の区分が多く、口座条件を事前に確認する必要があります。\n「ノミ行為なし」を見極める3つのチェックポイント\n業者を選ぶ際は、単に「NDD方式と書いてあるか」だけでなく、以下の実態を見るのが確実です。   \nnote\n\nECN口座（外付け手数料型）を選ぶ\nスタンダード口座（STP方式）はスプレッドに業者の利益を上乗せする仕組みのため、一部の業者では注文を自社内で相殺（B-book化）する余地があります。インターバンクやLPに直接注文を流すECN口座（極狭スプレッド＋取引手数料）の方が、業者とトレーダーの利益相反が起きにくく透明性が高くなります。   \nEBC Financial Group\n他 1 件\n\n「豪華な入金ボーナス」がない業者を基準にする\n高額な口座開設ボーナスや100%入金ボーナスは、顧客の損失が業者の利益になりやすい仕組み（B-book）だからこそ原資を捻出できるケースが一般的です。純粋な取引の透明性を重視するなら、ボーナス非提供で取引手数料収入のみで運営するブローカーが安全です。   \nFXGT\n\n約定データ・財務情報の開示とライセンス\nグループとして英国FCA、豪州ASIC、キプロスCySECなどの厳格な規制下にあり、顧客資金の分別管理や第三者紛争解決機関（Financial Commissionなど）への加盟がある業者を選ぶことで、出金拒否や不当な約定操作のリスクを抑えられます。\n\nスキャルピングやEA（自動売買）をメインにされるか、あるいは裁量トレード・大口取引が中心かによっても最適な業者は変わります。重視したい取引スタイル（例：スプレッドの狭さ、MT4/MT5の使い勝手、出金スピードなど）があれば、それに合わせて絞り込んで比較することもできます。",
       "created_at": "2026-12-19T10:31:50Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-29T12:54:25Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-29T08:37:01Z",
       "id": "2134235248695345320",
@@ -10171,7 +10171,7 @@
       "relevant": true,
       "replies": 0,
       "retweets": 0,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {
         "account_types": [
           "スタンダード口座",

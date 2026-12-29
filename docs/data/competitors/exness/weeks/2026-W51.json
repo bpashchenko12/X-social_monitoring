@@ -29257,11 +29257,11 @@
       "account_handle": "galcia7j",
       "account_name": "トットチアーニ",
       "bookmarks": 0,
-      "content_en": null,
+      "content_en": "Overseas broker info everyone loves🏦\nI have several overseas accounts\nAfter years of this, I've had quite a lot happen\n\n・Titan (one day my password was changed without my doing and I couldn't log in)\n\n・Exness (no trouble, but not a great impression either)\n↓",
       "content_original": "みんな大好き海外口座🏦情報\nおいも海外口座いくつか持っている\n長年やっていると、おいも結構\n色々巻き起こってきた\n\n・タイタン（ある日突然パスワードが勝手に変更されていてログインできない事件あり）\n\n・エクスネス（トラブルなしだけどあまり良い印象もない）\n↓",
       "created_at": "2026-12-19T11:41:09Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-29T12:54:23Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-29T08:50:35Z",
       "id": "2134252692826652720",
@@ -29276,7 +29276,7 @@
       "relevant": true,
       "replies": 2,
       "retweets": 0,
-      "sentiment": null,
+      "sentiment": "Negative",
       "topic_hits": {
         "account_types": [
           "口座"
@@ -29358,11 +29358,11 @@
       "account_handle": "ChickenTorio",
       "account_name": "チキン",
       "bookmarks": 0,
-      "content_en": null,
+      "content_en": "I want to withdraw the funds in this Exness account. Other than bank withdrawal, which is best: Peska, Binance Pay, or crypto?",
       "content_original": "このエクスネスにある資金を引き上げたい。銀行出金以外でPeska かbinance pay 仮想通貨　どれがいいのか。",
       "created_at": "2026-12-19T14:22:17Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-29T12:54:23Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-29T08:46:04Z",
       "id": "2134293245752705485",
@@ -29377,7 +29377,7 @@
       "relevant": true,
       "replies": 2,
       "retweets": 0,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {
         "deposit_withdrawal": [
           "出金"
@@ -29918,11 +29918,11 @@
       "account_handle": "ywMOH4tLPYh5l3M",
       "account_name": "まる",
       "bookmarks": 0,
-      "content_en": null,
+      "content_en": "Made 190,000 on Bitcoin over the weekend\n\nExness has effective margin of 460,000 and 470,000, with USD/JPY shorts of 2.5 lots each,\nso it can withstand up to 1.8 yen\n\nXM is 3 lots against 220,000,\nso maybe about 70 pips?\n\nIf I don't average down, Exness looks like it'll be saved by intervention💦",
       "content_original": "土日のビットコインで19万ゲット\n\nエクスネスは有効証拠金46万、47万に対して、ドル円ショート 2.5lotsずつなので\n1.8円まで耐えれる\n\nXMは22万に対して3lotsやから\n70pipsぐらい？\n\nナンピンしなければ、エクスネスは\n介入で助かりそう💦",
       "created_at": "2026-12-20T11:11:18Z",
-      "enriched_at": null,
-      "enriched_by": null,
+      "enriched_at": "2026-12-29T12:54:23Z",
+      "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-29T08:46:04Z",
       "id": "2134607571545981417",
@@ -29937,7 +29937,7 @@
       "relevant": true,
       "replies": 0,
       "retweets": 0,
-      "sentiment": null,
+      "sentiment": "Neutral",
       "topic_hits": {},
       "topics": [
         "macro"

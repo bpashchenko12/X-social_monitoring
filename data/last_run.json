@@ -1,96 +1,71 @@
 {
   "degraded": [
-    "6 query(ies) failed: xm/macro: URLError: <urlopen error [Errno 9] Bad file descriptor>; xm/campaigns: URLError: <urlopen error [Errno 9] Bad file descriptor>; xm/competitions: URLError: <urlopen error [Errno 9] Bad file descriptor>; xm/environment: URLError: <urlopen error [Errno 9] Bad file descriptor>",
-    "no query succeeded"
+    "264 posts are still pending translation (threshold 25)"
   ],
   "enrich": null,
   "errors": [],
   "exit_code": 3,
-  "finished_at": "2026-12-28T17:00:30Z",
+  "finished_at": "2026-12-29T08:30:07Z",
   "gates": {
     "errors": [],
     "warnings": []
   },
-  "last_success_at": "2026-12-28T17:00:30Z",
+  "last_success_at": "2026-12-29T08:30:07Z",
   "last_sweep_at": "2026-12-28T08:23:33Z",
   "mode": "incremental",
   "notes": [
-    "competitors and the industry feed were not scraped in this run (they are refreshed once a day, in the morning run)"
+    "LLM translation is switched off (llm.enabled=false): 452 post(s) wait for manual translation (enrich-export / enrich-import)"
   ],
-  "pending_after": 0,
-  "scope": "xm",
+  "pending_after": 452,
+  "pending_industry": 188,
+  "scope": "all",
   "scrape": {
     "budget_stopped": false,
     "capped": [],
-    "failed": [
-      {
-        "error": "URLError: <urlopen error [Errno 9] Bad file descriptor>",
-        "unit": "xm/macro"
-      },
-      {
-        "error": "URLError: <urlopen error [Errno 9] Bad file descriptor>",
-        "unit": "xm/campaigns"
-      },
-      {
-        "error": "URLError: <urlopen error [Errno 9] Bad file descriptor>",
-        "unit": "xm/competitions"
-      },
-      {
-        "error": "URLError: <urlopen error [Errno 9] Bad file descriptor>",
-        "unit": "xm/environment"
-      },
-      {
-        "error": "URLError: <urlopen error [Errno 9] Bad file descriptor>",
-        "unit": "xm/deposit_withdrawal"
-      },
-      {
-        "error": "URLError: <urlopen error [Errno 9] Bad file descriptor>",
-        "unit": "xm/account_types"
-      }
-    ],
+    "failed": [],
     "items": 0,
-    "ok": 0,
+    "ok": 42,
     "requests": 0,
     "spent_usd": 0,
     "window_days": 2
   },
-  "started_at": "2026-12-28T16:30:04Z",
+  "started_at": "2026-12-29T08:30:01Z",
   "status": "degraded",
   "stores": {
     "exness": {
-      "pending": 0,
-      "posts": 3103,
-      "relevant": 418
+      "pending": 47,
+      "posts": 3230,
+      "relevant": 465
     },
     "hfm": {
-      "pending": 0,
-      "posts": 3002,
-      "relevant": 404
+      "pending": 44,
+      "posts": 3157,
+      "relevant": 445
     },
     "industry": {
-      "pending": 0,
-      "posts": 2346,
-      "relevant": 1243
+      "pending": 188,
+      "posts": 2586,
+      "relevant": 1430
     },
     "titanfx": {
-      "pending": 0,
-      "posts": 3321,
-      "relevant": 230
+      "pending": 24,
+      "posts": 3369,
+      "relevant": 254
     },
     "vantage": {
-      "pending": 0,
-      "posts": 7543,
-      "relevant": 76
+      "pending": 17,
+      "posts": 8051,
+      "relevant": 93
     },
     "xm": {
-      "pending": 0,
-      "posts": 9084,
-      "relevant": 1215
+      "pending": 108,
+      "posts": 9516,
+      "relevant": 1318
     },
     "xs": {
-      "pending": 0,
-      "posts": 7699,
-      "relevant": 212
+      "pending": 24,
+      "posts": 8301,
+      "relevant": 236
     }
   }
 }

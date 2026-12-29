@@ -4,9 +4,9 @@
     "id": "vantage",
     "name": "Vantage"
   },
-  "generated_at": "2026-12-28T17:00:27Z",
-  "latest_post_at": "2026-12-23T07:37:11Z",
-  "pending_enrichment": 0,
+  "generated_at": "2026-12-29T08:30:04Z",
+  "latest_post_at": "2026-12-29T07:57:01Z",
+  "pending_enrichment": 17,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -36,7 +36,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 76
+      "posts": 93
     },
     {
       "id": "campaigns",
@@ -53,7 +53,7 @@
         "ミッション"
       ],
       "name": "Campaigns & Cashback",
-      "posts": 23
+      "posts": 32
     },
     {
       "id": "competitions",
@@ -69,7 +69,7 @@
         "イベント"
       ],
       "name": "Competitions & Events",
-      "posts": 7
+      "posts": 9
     },
     {
       "id": "environment",
@@ -92,7 +92,7 @@
         "IB"
       ],
       "name": "Trading Environment",
-      "posts": 17
+      "posts": 25
     },
     {
       "id": "deposit_withdrawal",
@@ -109,7 +109,7 @@
         "決済"
       ],
       "name": "Deposit & Withdrawal",
-      "posts": 46
+      "posts": 54
     },
     {
       "id": "account_types",
@@ -126,7 +126,7 @@
         "口座"
       ],
       "name": "Account Types",
-      "posts": 36
+      "posts": 47
     }
   ],
   "weeks": [
@@ -206,17 +206,25 @@
       "file": "weeks/2026-W51.json",
       "max_date": "2026-12-20T14:45:35Z",
       "min_date": "2026-12-13T15:14:39Z",
-      "posts": 1331,
+      "posts": 1347,
       "relevant_posts": 33,
       "week": "2026-W51"
     },
     {
       "file": "weeks/2026-W52.json",
-      "max_date": "2026-12-23T07:37:11Z",
+      "max_date": "2026-12-27T14:49:49Z",
       "min_date": "2026-12-20T15:59:25Z",
-      "posts": 22,
-      "relevant_posts": 7,
+      "posts": 151,
+      "relevant_posts": 10,
       "week": "2026-W52"
+    },
+    {
+      "file": "weeks/2026-W53.json",
+      "max_date": "2026-12-29T07:57:01Z",
+      "min_date": "2026-12-27T15:00:00Z",
+      "posts": 363,
+      "relevant_posts": 14,
+      "week": "2026-W53"
     }
   ]
 }

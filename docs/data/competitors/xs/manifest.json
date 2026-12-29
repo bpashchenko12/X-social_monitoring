@@ -4,9 +4,9 @@
     "id": "xs",
     "name": "XS"
   },
-  "generated_at": "2026-12-28T17:00:28Z",
-  "latest_post_at": "2026-12-28T07:55:07Z",
-  "pending_enrichment": 0,
+  "generated_at": "2026-12-29T08:30:04Z",
+  "latest_post_at": "2026-12-29T08:02:00Z",
+  "pending_enrichment": 24,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -35,7 +35,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 212
+      "posts": 236
     },
     {
       "id": "campaigns",
@@ -52,7 +52,7 @@
         "特典"
       ],
       "name": "Campaigns & Cashback",
-      "posts": 70
+      "posts": 74
     },
     {
       "id": "competitions",
@@ -70,7 +70,7 @@
         "抽選会"
       ],
       "name": "Competitions & Events",
-      "posts": 3
+      "posts": 5
     },
     {
       "id": "environment",
@@ -93,7 +93,7 @@
         "コピー取引"
       ],
       "name": "Trading Environment",
-      "posts": 78
+      "posts": 83
     },
     {
       "id": "deposit_withdrawal",
@@ -111,7 +111,7 @@
         "ウォレット"
       ],
       "name": "Deposit & Withdrawal",
-      "posts": 96
+      "posts": 108
     },
     {
       "id": "account_types",
@@ -135,7 +135,7 @@
         "口座"
       ],
       "name": "Account Types",
-      "posts": 79
+      "posts": 86
     }
   ],
   "weeks": [
@@ -213,26 +213,26 @@
     },
     {
       "file": "weeks/2026-W51.json",
-      "max_date": "2026-12-20T05:05:01Z",
+      "max_date": "2026-12-20T14:24:49Z",
       "min_date": "2026-12-13T15:29:32Z",
-      "posts": 1975,
-      "relevant_posts": 76,
+      "posts": 2056,
+      "relevant_posts": 84,
       "week": "2026-W51"
     },
     {
       "file": "weeks/2026-W52.json",
-      "max_date": "2026-12-23T03:58:03Z",
-      "min_date": "2026-12-20T22:33:00Z",
-      "posts": 27,
-      "relevant_posts": 9,
+      "max_date": "2026-12-27T14:35:32Z",
+      "min_date": "2026-12-20T15:05:25Z",
+      "posts": 136,
+      "relevant_posts": 11,
       "week": "2026-W52"
     },
     {
       "file": "weeks/2026-W53.json",
-      "max_date": "2026-12-28T07:55:07Z",
-      "min_date": "2026-12-28T06:39:27Z",
-      "posts": 13,
-      "relevant_posts": 1,
+      "max_date": "2026-12-29T08:02:00Z",
+      "min_date": "2026-12-27T15:00:51Z",
+      "posts": 425,
+      "relevant_posts": 15,
       "week": "2026-W53"
     }
   ]

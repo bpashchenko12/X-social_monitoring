@@ -84,3 +84,5 @@
 {"apify_usd": 0.4525, "held": null, "llm_usd": null, "mode": "sweep", "pending": 111, "status": "degraded", "translated": null, "ts": "2026-12-28T08:23:33Z"}
 {"apify_usd": 0.4312, "held": null, "llm_usd": null, "mode": "incremental", "pending": 123, "status": "degraded", "translated": null, "ts": "2026-12-28T09:01:55Z"}
 {"apify_usd": 0, "held": null, "llm_usd": null, "mode": "incremental", "pending": 0, "status": "degraded", "translated": null, "ts": "2026-12-28T17:00:30Z"}
+{"apify_usd": 0.8979, "held": null, "llm_usd": null, "mode": "incremental", "pending": 416, "status": "degraded", "translated": null, "ts": "2026-12-29T08:07:26Z"}
+{"apify_usd": 0, "held": null, "llm_usd": null, "mode": "incremental", "pending": 452, "status": "degraded", "translated": null, "ts": "2026-12-29T08:30:07Z"}

@@ -216,7 +216,7 @@ def fetch_brand(cfg, comp_brand, args, token):
     official = {h.lower().lstrip("@") for h in comp_brand.get("official_handles", [])}
     since_dt = datetime.combine(args.today - timedelta(days=cfg["window_days"]), time.min, tzinfo=UTC)
     spent = 0.0
-    for q in build_queries(cfg, args.today):
+    for q in build_queries(cfg, args.today, getattr(args, "since", None), getattr(args, "until", None)):
         if args.only and q["id"] not in args.only:
             continue
         inp = dict(q["input"])

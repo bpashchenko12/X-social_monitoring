@@ -177,7 +177,7 @@ def cmd_comp_plan(args, cfg):
     comp, cfgs = _comp_cfgs_args(args, cfg)
     total = 0.0
     for c in cfgs:
-        for q in build_queries(c, args.today):
+        for q in build_queries(c, args.today, args.since, args.until):
             if args.only and q["id"] not in args.only:
                 continue
             inp = dict(q["input"])
@@ -258,6 +258,8 @@ def main(argv=None):
         p.add_argument("--days", type=int, help="override window_days (backfill)")
         p.add_argument("--sort", choices=["Top", "Latest", "Latest + Top"])
         p.add_argument("--today", type=date.fromisoformat, default=now_utc().date())
+        p.add_argument("--since", type=date.fromisoformat, help="slice start (default: today - window_days)")
+        p.add_argument("--until", type=date.fromisoformat, help="slice end (X until: is exclusive)")
         if name == "competitors-fetch":
             p.add_argument("--yes", action="store_true", help="confirm paid API calls")
             p.add_argument("--refresh", action="store_true", help="ignore cache (costs credits)")

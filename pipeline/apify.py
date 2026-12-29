@@ -68,7 +68,14 @@ def cache_path(actor, inp, raw_dir=RAW_DIR):
     return os.path.join(raw_dir, f"{input_hash(actor, inp)}.json")
 
 
+# An empty response is far more often an actor/rate-limit hiccup than a real "no posts" (2026-12-19..28: every
+# competitor query came back empty for days and the empties were then trusted forever), so it is only reused briefly.
+EMPTY_RETRY_HOURS = 2
+
+
 def _cache_fresh(cached, max_age_hours, now):
+    if not cached.get("items"):
+        max_age_hours = EMPTY_RETRY_HOURS if max_age_hours is None else min(max_age_hours, EMPTY_RETRY_HOURS)
     if max_age_hours is None:
         return True
     ts = parse_dt(cached.get("fetched_at"))

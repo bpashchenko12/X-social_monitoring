@@ -3,7 +3,7 @@ import os
 import tempfile
 import unittest
 import urllib.error
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 from pipeline import apify, enrich
 from pipeline.llm import LLMBudgetError, LLMError, LLMFatal, OpenRouter
@@ -200,6 +200,7 @@ class CacheTTLTests(unittest.TestCase):
         self.cfg = {"budget_usd": 100, "price_per_1k_usd": 0.4, "min_billed_items": 50, "run_overhead_usd": 0}
         self.inp = {"searchTerms": ["q"], "maxItems": 100}
         self.calls = 0
+        self.payload = b'[{"id": "1"}]'
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -207,7 +208,7 @@ class CacheTTLTests(unittest.TestCase):
     def _open(self, req, timeout=None):
         from tests.support import FakeResp
         self.calls += 1
-        return FakeResp(b"[]")
+        return FakeResp(self.payload)
 
     def fetch(self, **kw):
         return apify.fetch_items("a~b", self.inp, self.cfg, "tok", yes=True, raw_dir=self.raw,
@@ -229,6 +230,16 @@ class CacheTTLTests(unittest.TestCase):
         self.fetch()
         self.assertTrue(self.fetch(max_age_hours=6)[1]["cached"])
         self.assertEqual(self.calls, 1)
+
+    def test_empty_result_is_retried_after_short_window(self):
+        self.payload = b"[]"
+        self.fetch()
+        self.assertTrue(self.fetch(max_age_hours=6)[1]["cached"])
+        self.assertEqual(self.calls, 1)
+        later = datetime.now(timezone.utc) + timedelta(hours=3)
+        self.assertFalse(self.fetch(max_age_hours=6, now=later)[1]["cached"])
+        self.assertFalse(self.fetch(now=later)[1]["cached"])
+        self.assertEqual(self.calls, 3)
 
 
 class KeepExistingTranslationTests(unittest.TestCase):

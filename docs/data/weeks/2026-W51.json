@@ -69092,9 +69092,9 @@
       "impressions": 126,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-29T08:27:59Z",
+      "last_seen": "2026-12-29T08:50:37Z",
       "likes": 2,
-      "metrics_updated_at": "2026-12-29T08:27:59Z",
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
       "quotes": 0,
       "relevant": true,
       "replies": 1,
@@ -69110,6 +69110,117 @@
         "account_types"
       ],
       "url": "https://x.com/taisei_prop3500/status/2134077098801418616",
+      "url_clicks": null
+    },
+    "2134080872441872725": {
+      "account_followers": 320,
+      "account_handle": "SummerFX_sub",
+      "account_name": "✨Summer@1号✨",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "12/18(金) EA運用結果(GOLD)\n\n・花火Night:8,440 / 最大DD:14,586\n・花火Night(耐久):2,262 / 最大DD:4,987\n・ひまわり:18,462 / 最大DD:11,090\n\nFX(XM)での結果です。\n\n利益だけでなくDD込みで見ると、EAごとに性格の違いが出ますね。\n\nちなみに、昨日の稼働画面は↓",
+      "created_at": "2026-12-19T00:18:23Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:41:34Z",
+      "id": "2134080872441872725",
+      "image_url": null,
+      "impressions": 19,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:41:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:41:34Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 2,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "environment": [
+          "EA"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment"
+      ],
+      "url": "https://x.com/SummerFX_sub/status/2134080872441872725",
+      "url_clicks": null
+    },
+    "2134081654666993695": {
+      "account_followers": 119,
+      "account_handle": "SummerFX_sub8",
+      "account_name": "✨Summer@8号✨",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "12/18(金) EA運用結果(GOLD)\n\n・花火Night:8,440 / 最大DD:14,586\n・花火Night(耐久):2,262 / 最大DD:4,987\n・ひまわり:18,462 / 最大DD:11,090\n\nFX(XM)での結果です。\n\n利益だけでなくDD込みで見ると、EAごとに性格の違いが出ますね。\n\nちなみに、昨日の稼働画面は↓",
+      "created_at": "2026-12-19T00:21:30Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:41:34Z",
+      "id": "2134081654666993695",
+      "image_url": null,
+      "impressions": 19,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:41:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:41:34Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 2,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "environment": [
+          "EA"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment"
+      ],
+      "url": "https://x.com/SummerFX_sub8/status/2134081654666993695",
+      "url_clicks": null
+    },
+    "2134081882396799474": {
+      "account_followers": 121,
+      "account_handle": "SummerFXsub6",
+      "account_name": "Summerさん",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "12/18(金) EA運用結果(GOLD)\n\n・花火Night:8,440 / 最大DD:14,586\n・花火Night(耐久):2,262 / 最大DD:4,987\n・ひまわり:18,462 / 最大DD:11,090\n\nFX(XM)での結果です。\n\n利益だけでなくDD込みで見ると、EAごとに性格の違いが出ますね。\n\nちなみに、昨日の稼働画面は↓",
+      "created_at": "2026-12-19T00:22:24Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:41:34Z",
+      "id": "2134081882396799474",
+      "image_url": null,
+      "impressions": 26,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:41:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:41:34Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 2,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "environment": [
+          "EA"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment"
+      ],
+      "url": "https://x.com/SummerFXsub6/status/2134081882396799474",
       "url_clicks": null
     },
     "2134082297632809060": {
@@ -69143,6 +69254,44 @@
       "url": "https://x.com/i/status/2134082297632809060",
       "url_clicks": null
     },
+    "2134082353177993409": {
+      "account_followers": 942,
+      "account_handle": "ryuseisya",
+      "account_name": "隆盛",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "EA/コピトレ \nK-ROCK GOLD   AxisTraderV1D  INNOTRADE  \niroharo 安定資産XM  kanato/ケイ/親父シグナル（先出）  \n\n12/19   6,004円  -56USC　50ドル  \n\n6/1～   1,225,016円  289,272USC   296ドル",
+      "created_at": "2026-12-19T00:24:16Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:41:34Z",
+      "id": "2134082353177993409",
+      "image_url": null,
+      "impressions": 220,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:41:34Z",
+      "likes": 3,
+      "metrics_updated_at": "2026-12-29T08:41:34Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "environment": [
+          "コピトレ",
+          "EA"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment"
+      ],
+      "url": "https://x.com/ryuseisya/status/2134082353177993409",
+      "url_clicks": null
+    },
     "2134082534438822181": {
       "account_followers": 382,
       "account_handle": "lee0521_lee",
@@ -69160,9 +69309,9 @@
       "impressions": 109,
       "is_promo": true,
       "lang": "ja",
-      "last_seen": "2026-12-29T08:27:59Z",
+      "last_seen": "2026-12-29T08:41:34Z",
       "likes": 21,
-      "metrics_updated_at": "2026-12-29T08:27:59Z",
+      "metrics_updated_at": "2026-12-29T08:41:34Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -69180,8 +69329,137 @@
       "url": "https://x.com/lee0521_lee/status/2134082534438822181",
       "url_clicks": null
     },
+    "2134084044673454242": {
+      "account_followers": 2312,
+      "account_handle": "FinalCashBack",
+      "account_name": "FinalCashBack｜海外FXキャッシュバック",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "還元額の上限だけ見て口座を選んでいませんか。XM KIWAMIの還元例は対象取引1ロットあたり$1.80～$9.00です。比べるときは、金額の幅と適用条件もご確認ください。",
+      "created_at": "2026-12-19T00:31:00Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:41:34Z",
+      "id": "2134084044673454242",
+      "image_url": "https://pbs.twimg.com/media/HZd51nKaQAAfOHQ.jpg",
+      "impressions": 72,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 1,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "KIWAMI",
+          "口座"
+        ]
+      },
+      "topics": [
+        "macro",
+        "account_types"
+      ],
+      "url": "https://x.com/FinalCashBack/status/2134084044673454242",
+      "url_clicks": null
+    },
+    "2134087577850241395": {
+      "account_followers": 11,
+      "account_handle": "FX_KAIGAI_1000",
+      "account_name": "PARTNER",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "／\nFXエックスエム\n　　最大1,000倍レバレッジ‼️\n＼\n\n■ ロスカット水準２０%\n■ 日本人ユーザー数NO.1！世界NO.1取引所\n■ 13,000円分の入金不要ボーナス！\n■ 業界最狭スプレッド\n\n海外FXするならXMで✔\n\n口座開設はこちらから📍\n\n🌐 https://t.co/mH7QO8F2SP\n\nドル円 仮想通貨 ユーロ ポンド円",
+      "created_at": "2026-12-19T00:45:02Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:50:37Z",
+      "id": "2134087577850241395",
+      "image_url": null,
+      "impressions": 40,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ],
+        "environment": [
+          "スプレッド",
+          "レバレッジ"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment",
+        "deposit_withdrawal",
+        "account_types"
+      ],
+      "url": "https://x.com/FX_KAIGAI_1000/status/2134087577850241395",
+      "url_clicks": null
+    },
+    "2134092211465941083": {
+      "account_followers": 508,
+      "account_handle": "rei_forex_lab",
+      "account_name": "Rei Forex Lab 編集部｜海外FXスプレッド実測",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "【EA実口座の週間成績｜12/14〜12/18】\n\n◆Gold Fray（HFM）\n今週 +7,513円(+2.1%)｜累計 +44,836円(+12.5%)\n◆令和のEA（XM）\n今週 +3,204円(+3.2%)｜累計 -95,999円(-96.0%)\n\n※実口座の成績（含み損益込み）\n\n#EA #自動売買",
+      "created_at": "2026-12-19T01:03:27Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:41:34Z",
+      "id": "2134092211465941083",
+      "image_url": null,
+      "impressions": 107,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:41:34Z",
+      "likes": 1,
+      "metrics_updated_at": "2026-12-29T08:41:34Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "environment": [
+          "EA"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment",
+        "account_types"
+      ],
+      "url": "https://x.com/rei_forex_lab/status/2134092211465941083",
+      "url_clicks": null
+    },
     "2134098895122710987": {
-      "account_followers": 257,
+      "account_followers": 253,
       "account_handle": "fx_hikaku_note",
       "account_name": "海外FXおすすめランキング",
       "bookmarks": 0,
@@ -69194,12 +69472,12 @@
       "first_seen": "2026-12-20T08:32:17Z",
       "id": "2134098895122710987",
       "image_url": null,
-      "impressions": 44,
+      "impressions": 56,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-20T08:32:17Z",
+      "last_seen": "2026-12-29T08:46:06Z",
       "likes": 0,
-      "metrics_updated_at": "2026-12-20T08:32:17Z",
+      "metrics_updated_at": "2026-12-29T08:46:06Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -69215,6 +69493,49 @@
         "deposit_withdrawal"
       ],
       "url": "https://x.com/fx_hikaku_note/status/2134098895122710987",
+      "url_clicks": null
+    },
+    "2134122297263067521": {
+      "account_followers": 259,
+      "account_handle": "miomio102125",
+      "account_name": "みお🌷",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "IS6のボーナス今日までだよー❣️\nまだの人急げ🏃💦💨\n\n💎初回入金ボーナス100%（最大30万）\n💎新規なら入金なしで最大1万\n\n紹介コード：ssePycxi\nhttps://t.co/CkMCA7DH84\n\n⚠️初回のみ・出金や資金移動でボーナス消失\n#ad FX自動売買 /GOLD/XMボーナス/FX初心者/ドル円",
+      "created_at": "2026-12-19T03:03:00Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:41:34Z",
+      "id": "2134122297263067521",
+      "image_url": "https://pbs.twimg.com/media/HZ3DmiFawAAFb-F.jpg",
+      "impressions": 317,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:46:06Z",
+      "likes": 6,
+      "metrics_updated_at": "2026-12-29T08:46:06Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 5,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "入金ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "出金",
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/miomio102125/status/2134122297263067521",
       "url_clicks": null
     },
     "2134123425384046754": {
@@ -69248,6 +69569,100 @@
       "url": "https://x.com/i/status/2134123425384046754",
       "url_clicks": null
     },
+    "2134131066927755715": {
+      "account_followers": 24,
+      "account_handle": "FxArcadia",
+      "account_name": "ゼウス",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "GOLDの荒れ方、最近すごいですよね\n動く前に、口座の方は準備しときましょ\nIS6タイアップ第2弾、初回入金ボーナス100%（最大30万）\n入金なし開設だけで最大10000分貰える\n紹介コード：pVpMsGNe\n申込はプロフのリンクからどうぞ\n⚠️初回のみ・出金で全ボーナス消失\nFX ゴールド/ドル円/EA/XM",
+      "created_at": "2026-12-19T03:37:51Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:41:34Z",
+      "id": "2134131066927755715",
+      "image_url": "https://pbs.twimg.com/media/HZ3ctk1boAAliu3.jpg",
+      "impressions": 468,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 4,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "campaigns": [
+          "ボーナス",
+          "入金ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "出金",
+          "入金"
+        ],
+        "environment": [
+          "EA"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment",
+        "deposit_withdrawal",
+        "account_types"
+      ],
+      "url": "https://x.com/FxArcadia/status/2134131066927755715",
+      "url_clicks": null
+    },
+    "2134143295190381021": {
+      "account_followers": 6,
+      "account_handle": "maruko2000w9",
+      "account_name": "まるこ",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "前回「やっとけばよかった」ってなった方へ😮‍💨\nIS6タイアップ第2弾、本日12月19日までです❗️\n初回入金ボーナス100%（最大30万）\n入金なし開設だけで最大10000分貰える、本日中、開設だけ急げ💨\n紹介コード：ze48QTD7\nhttps://t.co/eMkO5Gygyl\n⚠️初回のみ・出金で全ボーナス消失\n#ad FX/XM/HFM/XS",
+      "created_at": "2026-12-19T04:26:26Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:32:30Z",
+      "id": "2134143295190381021",
+      "image_url": "https://pbs.twimg.com/media/HZ4AA4wa0AAVYBh.jpg",
+      "impressions": 25,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:46:06Z",
+      "likes": 5,
+      "metrics_updated_at": "2026-12-29T08:46:06Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "入金ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "出金",
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/maruko2000w9/status/2134143295190381021",
+      "url_clicks": null
+    },
     "2134145353180193069": {
       "account_followers": 312,
       "account_handle": "TreasureMound88",
@@ -69265,9 +69680,9 @@
       "impressions": 378,
       "is_promo": true,
       "lang": "ja",
-      "last_seen": "2026-12-29T08:27:59Z",
+      "last_seen": "2026-12-29T08:46:06Z",
       "likes": 4,
-      "metrics_updated_at": "2026-12-29T08:27:59Z",
+      "metrics_updated_at": "2026-12-29T08:46:06Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -69322,7 +69737,7 @@
       "url_clicks": null
     },
     "2134146294818197653": {
-      "account_followers": 93,
+      "account_followers": 98,
       "account_handle": "georgesato1980",
       "account_name": "Forex Ape 🐒🌎",
       "bookmarks": 0,
@@ -69335,12 +69750,12 @@
       "first_seen": "2026-12-19T16:34:40Z",
       "id": "2134146294818197653",
       "image_url": null,
-      "impressions": 120,
+      "impressions": 346,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-19T16:34:40Z",
+      "last_seen": "2026-12-29T08:46:06Z",
       "likes": 0,
-      "metrics_updated_at": "2026-12-19T16:34:40Z",
+      "metrics_updated_at": "2026-12-29T08:46:06Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -69395,6 +69810,123 @@
       "url": "https://x.com/i/status/2134151064199065951",
       "url_clicks": null
     },
+    "2134153250526068745": {
+      "account_followers": 29,
+      "account_handle": "ea_michael83",
+      "account_name": "ミカエル｜単ポジ放置型ゴールドEA",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "━✦━✦━✦━✦━✦━✦━\n✨ 最大30万のボーナス\n     もらえるのは今日まで ✨\n━✦━✦━✦━✦━✦━✦━\n\nIS6で紹介コード【ssePycxi】\nを入力して口座開設するだけ❣️\nhttps://t.co/RclgEFCBX4\n\n⚠️初回のみ・出金や資金移動でボーナス消失\n#ad FX自動売買 /GOLD/XMボーナス/FX初心者/ドル円",
+      "created_at": "2026-12-19T05:06:00Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:41:34Z",
+      "id": "2134153250526068745",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2134077999150686208/img/bLY1k-EScdOPdCSf.jpg",
+      "impressions": 323,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 5,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 5,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "出金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal",
+        "account_types"
+      ],
+      "url": "https://x.com/ea_michael83/status/2134153250526068745",
+      "url_clicks": null
+    },
+    "2134172711815692616": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-19T06:23:20Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no brand token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-29T08:41:34Z",
+      "id": "2134172711815692616",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-29T08:41:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:41:34Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "environment"
+      ],
+      "url": "https://x.com/i/status/2134172711815692616",
+      "url_clicks": null
+    },
+    "2134172844888310212": {
+      "account_followers": 1,
+      "account_handle": "XMtradingview",
+      "account_name": "XMTRADINGパートナーコード⇨ 927HP",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "このリンクから登録、またはパートナーコード入力でXMTRADING口座開設ボーナス最大分獲得できます！！\n\nhttps://t.co/RW1DgZIznn\n\n#FX #為替 #株 #投資 #XM #ポイ活 #節約　#FIRE #口座",
+      "created_at": "2026-12-19T06:23:51Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:32:30Z",
+      "id": "2134172844888310212",
+      "image_url": null,
+      "impressions": 119,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "campaigns": [
+          "ボーナス"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "account_types"
+      ],
+      "url": "https://x.com/XMtradingview/status/2134172844888310212",
+      "url_clicks": null
+    },
     "2134177010557874443": {
       "account_followers": 24,
       "account_handle": "FxArcadia",
@@ -69412,9 +69944,9 @@
       "impressions": 381,
       "is_promo": true,
       "lang": "ja",
-      "last_seen": "2026-12-29T08:27:59Z",
+      "last_seen": "2026-12-29T08:46:06Z",
       "likes": 4,
-      "metrics_updated_at": "2026-12-29T08:27:59Z",
+      "metrics_updated_at": "2026-12-29T08:46:06Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -69480,7 +70012,7 @@
       "url_clicks": null
     },
     "2134178185818603567": {
-      "account_followers": 767,
+      "account_followers": 766,
       "account_handle": "PengenTraders",
       "account_name": "Traders pengen",
       "bookmarks": 0,
@@ -69496,9 +70028,9 @@
       "impressions": 1027,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-29T08:27:59Z",
+      "last_seen": "2026-12-29T08:50:37Z",
       "likes": 7,
-      "metrics_updated_at": "2026-12-29T08:27:59Z",
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -69529,7 +70061,7 @@
       "url_clicks": null
     },
     "2134197048308343111": {
-      "account_followers": 45902,
+      "account_followers": 45903,
       "account_handle": "rMarriottSuiRit",
       "account_name": "SUIさん❤️マリオットボンヴォイ❤️ 翠嵐、紫翠イラフ、リッツ大好き❤️美味しいもの＆ホテル大好き",
       "bookmarks": 0,
@@ -69542,12 +70074,12 @@
       "first_seen": "2026-12-29T08:27:59Z",
       "id": "2134197048308343111",
       "image_url": null,
-      "impressions": 11044,
+      "impressions": 11046,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-29T08:27:59Z",
+      "last_seen": "2026-12-29T08:50:37Z",
       "likes": 10,
-      "metrics_updated_at": "2026-12-29T08:27:59Z",
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
       "quotes": 0,
       "relevant": true,
       "replies": 1,
@@ -69587,9 +70119,9 @@
       "impressions": 2560,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-29T08:27:59Z",
+      "last_seen": "2026-12-29T08:50:37Z",
       "likes": 16,
-      "metrics_updated_at": "2026-12-29T08:27:59Z",
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
       "quotes": 1,
       "relevant": true,
       "replies": 0,
@@ -69605,6 +70137,37 @@
         "account_types"
       ],
       "url": "https://x.com/kz110506/status/2134198270671134972",
+      "url_clicks": null
+    },
+    "2134199487732339113": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-19T08:09:44Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "bare 'XM' without trading context (other meaning, e.g. product code)",
+      "first_seen": "2026-12-29T08:37:03Z",
+      "id": "2134199487732339113",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-29T08:37:03Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:37:03Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "competitions"
+      ],
+      "url": "https://x.com/i/status/2134199487732339113",
       "url_clicks": null
     },
     "2134200562291818542": {
@@ -69624,9 +70187,9 @@
       "impressions": 525,
       "is_promo": true,
       "lang": "ja",
-      "last_seen": "2026-12-29T08:27:59Z",
+      "last_seen": "2026-12-29T08:46:06Z",
       "likes": 6,
-      "metrics_updated_at": "2026-12-29T08:27:59Z",
+      "metrics_updated_at": "2026-12-29T08:46:06Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -69680,6 +70243,37 @@
       "url": "https://x.com/i/status/2134205733382316371",
       "url_clicks": null
     },
+    "2134210000600064474": {
+      "account_followers": null,
+      "account_handle": "",
+      "account_name": "",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "",
+      "created_at": "2026-12-19T08:51:30Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": "no brand token in post text (match was on author name/handle or a different word)",
+      "first_seen": "2026-12-29T08:41:34Z",
+      "id": "2134210000600064474",
+      "image_url": null,
+      "impressions": null,
+      "is_promo": false,
+      "lang": null,
+      "last_seen": "2026-12-29T08:41:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:41:34Z",
+      "quotes": 0,
+      "relevant": false,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topics": [
+        "environment"
+      ],
+      "url": "https://x.com/i/status/2134210000600064474",
+      "url_clicks": null
+    },
     "2134212344419152032": {
       "account_followers": null,
       "account_handle": "",
@@ -69711,6 +70305,142 @@
       "url": "https://x.com/i/status/2134212344419152032",
       "url_clicks": null
     },
+    "2134227791617142957": {
+      "account_followers": 312,
+      "account_handle": "TreasureMound88",
+      "account_name": "自動売買Treasure Mound管理人 ルネ/相互フォロー",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "前回「やっとけばよかった」ってなった方へ\nIS6タイアップ第2弾、今回は12月19日までです\n初回入金ボーナス100%（最大30万）\n入金なし開設だけで最大10000分貰える、開設だけでOKです\n紹介コード：pVpMsGNe\nhttps://t.co/wvNRxCLmVq\n⚠️初回のみ・出金で全ボーナス消失\n#ad FX/XM/HFM/XS",
+      "created_at": "2026-12-19T10:02:12Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:32:30Z",
+      "id": "2134227791617142957",
+      "image_url": "https://pbs.twimg.com/media/HZ5M2vuaMAAhxVG.jpg",
+      "impressions": 618,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:46:06Z",
+      "likes": 5,
+      "metrics_updated_at": "2026-12-29T08:46:06Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "入金ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "出金",
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/TreasureMound88/status/2134227791617142957",
+      "url_clicks": null
+    },
+    "2134230109997728138": {
+      "account_followers": 1626,
+      "account_handle": "Q02824",
+      "account_name": "JEA｜FX・資産運用 ドル円 ゴールド",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "EAチェックついでに\nIS6は入金なし開設だけで最大10000分貰えるので、口座だけ作っとく人も多いみたいです\n初回入金ボーナス100%（最大30万）\n\nAI搭載ゴールドEA SERENAも対象\n\n紹介コード：blOkDNjN\nhttps://t.co/GSdSG0k5w7\n\n⚠️初回のみ・出金で全ボーナス消失\n#ad ドル円/FX/自動売買/XM/HFM/XS",
+      "created_at": "2026-12-19T10:11:24Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:50:37Z",
+      "id": "2134230109997728138",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2134230089776934912/img/K-mmQPd1dPO4-stm.jpg",
+      "impressions": 523,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "campaigns": [
+          "ボーナス",
+          "入金ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "出金",
+          "入金"
+        ],
+        "environment": [
+          "EA"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment",
+        "deposit_withdrawal",
+        "account_types"
+      ],
+      "url": "https://x.com/Q02824/status/2134230109997728138",
+      "url_clicks": null
+    },
+    "2134230801567174922": {
+      "account_followers": 7292,
+      "account_handle": "karen211813",
+      "account_name": "🍉うぉーたーめろんFX GOLD 毎日分析中📈ドル円",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "置いときますね\nIS6のタイアップキャンペーン\n\n入金なし開設だけで最大10000分貰える\n\n初回入金はボーナス100%（最大30万）\n\n紹介コード：oqdf7xA8\n\n申込はプロフから\n⚠️初回のみ・出金で全ボーナス消失\n#ad FX自動売買 /GOLD/XMボーナス/FX初心者/ドル円/スワップ/トルコリラ/ポンドル/ユロドル/デイトレ/ロスカ/日経先物/ビットコイン/仮想通貨/暗号資産/出金/入金/VPS/ETH/ステーブルコイン/ウォレット/XRP",
+      "created_at": "2026-12-19T10:14:09Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:32:30Z",
+      "id": "2134230801567174922",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2134230790221533185/img/_fQpLPi0rvz-lc1K.jpg",
+      "impressions": 1055,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:46:06Z",
+      "likes": 3,
+      "metrics_updated_at": "2026-12-29T08:46:06Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "出金",
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/karen211813/status/2134230801567174922",
+      "url_clicks": null
+    },
     "2134239571303116955": {
       "account_followers": null,
       "account_handle": "",
@@ -69740,6 +70470,56 @@
         "macro"
       ],
       "url": "https://x.com/i/status/2134239571303116955",
+      "url_clicks": null
+    },
+    "2134241114693435769": {
+      "account_followers": 274,
+      "account_handle": "kaigaiFX010",
+      "account_name": "broker",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "／\nFXエックスエム\n　　最大1,000倍レバレッジ‼️\n＼\n\n■ ロスカット水準２０%\n■ 日本人ユーザー数NO.1！世界NO.1取引所\n■ 13,000円分の入金不要ボーナス！\n■ 業界最狭スプレッド\n\n海外FXするならXMで✔\n\n口座開設はこちらから📍\n\n🌐 https://t.co/dVniMx88dM\n\nドル円 仮想通貨 ユーロ ポンド円",
+      "created_at": "2026-12-19T10:55:08Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:50:37Z",
+      "id": "2134241114693435769",
+      "image_url": null,
+      "impressions": 304,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ],
+        "environment": [
+          "スプレッド",
+          "レバレッジ"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment",
+        "deposit_withdrawal",
+        "account_types"
+      ],
+      "url": "https://x.com/kaigaiFX010/status/2134241114693435769",
       "url_clicks": null
     },
     "2134241673723183369": {
@@ -69804,8 +70584,54 @@
       "url": "https://x.com/i/status/2134245551109808161",
       "url_clicks": null
     },
+    "2134246307980333184": {
+      "account_followers": 70,
+      "account_handle": "cocoa24958",
+      "account_name": "ここあ@ご褒美だいすきFXゴールドとドル円",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "ご褒美作り、口座から始めます笑\nIS6は入金なし開設だけで最大10000分貰える\nボーナス100%（最大30万）\n最終日、今日までで終了です\n\n紹介コード：oqdf7xA8\n\n申込はプロフからどうぞ\n⚠️初回のみ・出金で全ボーナス消失\n#ad ドル円/ゴールド/ロング/ショート/FX/自動売買/ロスカ/原油/XM/HFM/XS",
+      "created_at": "2026-12-19T11:15:46Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:50:37Z",
+      "id": "2134246307980333184",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2134246295162462208/img/ApuSvbmp-2K_jATg.jpg",
+      "impressions": 653,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "出金",
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal",
+        "account_types"
+      ],
+      "url": "https://x.com/cocoa24958/status/2134246307980333184",
+      "url_clicks": null
+    },
     "2134247629441630413": {
-      "account_followers": 4797,
+      "account_followers": 4794,
       "account_handle": "k_gdp_cpi_fx",
       "account_name": "📊経済指標予定&結果速報📢 FX/日経225/日本株/NYダウ",
       "bookmarks": 0,
@@ -69818,12 +70644,12 @@
       "first_seen": "2026-12-19T16:34:40Z",
       "id": "2134247629441630413",
       "image_url": null,
-      "impressions": 348,
+      "impressions": 417,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-20T08:32:17Z",
+      "last_seen": "2026-12-29T08:50:37Z",
       "likes": 1,
-      "metrics_updated_at": "2026-12-20T08:32:17Z",
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -69843,6 +70669,88 @@
         "account_types"
       ],
       "url": "https://x.com/k_gdp_cpi_fx/status/2134247629441630413",
+      "url_clicks": null
+    },
+    "2134249443939778867": {
+      "account_followers": 895,
+      "account_handle": "MOfxgold",
+      "account_name": "Mog_bond",
+      "bookmarks": 1,
+      "content_en": null,
+      "content_original": "前回のスレッドの続きです。唯一残ったNR7＋50日線（為替8ペア＋金、XMのコストを入れたPythonの計算）が本物なのか、運や偏りで説明できないかをさらに確かめました。",
+      "created_at": "2026-12-19T11:28:14Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:46:06Z",
+      "id": "2134249443939778867",
+      "image_url": null,
+      "impressions": 567,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:46:06Z",
+      "likes": 4,
+      "metrics_updated_at": "2026-12-29T08:46:06Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {},
+      "topics": [
+        "macro"
+      ],
+      "url": "https://x.com/MOfxgold/status/2134249443939778867",
+      "url_clicks": null
+    },
+    "2134252844371046751": {
+      "account_followers": 811,
+      "account_handle": "f4rXUSenD787572",
+      "account_name": "💫スターダストラボ💫AI搭載EA",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "明日まで第2弾キャンペーンも終了間近🚨\n\nIS6コラボのAI搭載ゴールドEAも対象です🔥\n\n🎁 初回入金ボーナス100％（上限30万）\n🎁 口座開設のみ・入金不要で最大10,000分\n\n紹介コード：hjZveD7n\n\nhttps://t.co/UdZZUtM1iJ\n\n#ad FX 自動売買/日銀/ロング/ショート/デイトレ／ゴールド／ドル円/XMボーナス",
+      "created_at": "2026-12-19T11:41:45Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:32:30Z",
+      "id": "2134252844371046751",
+      "image_url": "https://pbs.twimg.com/amplify_video_thumb/2134252832429899777/img/0kJ3MQRJw1usUciR.jpg",
+      "impressions": 551,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 2,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "campaigns": [
+          "ボーナス",
+          "入金ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ],
+        "environment": [
+          "EA"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment",
+        "deposit_withdrawal",
+        "account_types"
+      ],
+      "url": "https://x.com/f4rXUSenD787572/status/2134252844371046751",
       "url_clicks": null
     },
     "2134254591978209630": {
@@ -69939,7 +70847,7 @@
       "url_clicks": null
     },
     "2134274073551323169": {
-      "account_followers": 762,
+      "account_followers": 763,
       "account_handle": "Mrsenkouchldit",
       "account_name": "未完",
       "bookmarks": 0,
@@ -69955,9 +70863,9 @@
       "impressions": 484,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-29T08:27:59Z",
+      "last_seen": "2026-12-29T08:46:06Z",
       "likes": 2,
-      "metrics_updated_at": "2026-12-29T08:27:59Z",
+      "metrics_updated_at": "2026-12-29T08:46:06Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -69978,6 +70886,48 @@
         "deposit_withdrawal"
       ],
       "url": "https://x.com/Mrsenkouchldit/status/2134274073551323169",
+      "url_clicks": null
+    },
+    "2134281357832413651": {
+      "account_followers": 569,
+      "account_handle": "iFOREX_KAIGAI",
+      "account_name": "NANAトレーダー",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "今ならXMで口座開設すると最大🎁13,000円🎁がもらえるよ！😍\n\n未入金ボーナスの受け取り方と注意点はこの記事に詳しく書いてあるからチェックしてね👇\nhttps://t.co/qzKCKh6tHP\n\nドル 円 ユーロ ポンド FX初心者",
+      "created_at": "2026-12-19T13:35:03Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:50:37Z",
+      "id": "2134281357832413651",
+      "image_url": null,
+      "impressions": 366,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "campaigns": [
+          "ボーナス",
+          "入金ボーナス"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "account_types"
+      ],
+      "url": "https://x.com/iFOREX_KAIGAI/status/2134281357832413651",
       "url_clicks": null
     },
     "2134285027215397165": {
@@ -70009,6 +70959,47 @@
         "macro"
       ],
       "url": "https://x.com/i/status/2134285027215397165",
+      "url_clicks": null
+    },
+    "2134302740985806872": {
+      "account_followers": 2312,
+      "account_handle": "FinalCashBack",
+      "account_name": "FinalCashBack｜海外FXキャッシュバック",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "Axioryもキャッシュバックの対応業者です。XM、HFMarketsのほか、Bigboss、FXPrimusにも対応しています。使い慣れた業者が見つかったら、開設予定の口座タイプが還元対象かをご確認ください。",
+      "created_at": "2026-12-19T15:00:01Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:50:37Z",
+      "id": "2134302740985806872",
+      "image_url": "https://pbs.twimg.com/media/HZeEXURacAA_CL0.jpg",
+      "impressions": 71,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "campaigns": [
+          "キャッシュバック"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "account_types"
+      ],
+      "url": "https://x.com/FinalCashBack/status/2134302740985806872",
       "url_clicks": null
     },
     "2134316920317059534": {
@@ -70075,7 +71066,7 @@
       "url_clicks": null
     },
     "2134368426294391175": {
-      "account_followers": 4797,
+      "account_followers": 4794,
       "account_handle": "k_gdp_cpi_fx",
       "account_name": "📊経済指標予定&結果速報📢 FX/日経225/日本株/NYダウ",
       "bookmarks": 0,
@@ -70088,12 +71079,12 @@
       "first_seen": "2026-12-20T08:32:17Z",
       "id": "2134368426294391175",
       "image_url": null,
-      "impressions": 359,
+      "impressions": 462,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-20T08:32:17Z",
+      "last_seen": "2026-12-29T08:50:37Z",
       "likes": 0,
-      "metrics_updated_at": "2026-12-20T08:32:17Z",
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -70132,9 +71123,9 @@
       "impressions": 2693,
       "is_promo": true,
       "lang": "ja",
-      "last_seen": "2026-12-29T08:27:59Z",
+      "last_seen": "2026-12-29T08:41:34Z",
       "likes": 19,
-      "metrics_updated_at": "2026-12-29T08:27:59Z",
+      "metrics_updated_at": "2026-12-29T08:41:34Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -70145,6 +71136,47 @@
         "macro"
       ],
       "url": "https://x.com/animal2432/status/2134390743150317751",
+      "url_clicks": null
+    },
+    "2134416776721310054": {
+      "account_followers": 508,
+      "account_handle": "rei_forex_lab",
+      "account_name": "Rei Forex Lab 編集部｜海外FXスプレッド実測",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "XSのゴールド、本当にスプレッドが狭いのか実口座で1週間計測しました。\n\n平均1.9pipsで、計測した5口座の中で一番狭い結果に。\n週末の取引終了直前、XMが14.9pipsまで広がった時間もXSは1.9pipsのままでした。\n\n#海外FX #FX",
+      "created_at": "2026-12-19T22:33:09Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:41:34Z",
+      "id": "2134416776721310054",
+      "image_url": null,
+      "impressions": 74,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "environment": [
+          "スプレッド"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment",
+        "account_types"
+      ],
+      "url": "https://x.com/rei_forex_lab/status/2134416776721310054",
       "url_clicks": null
     },
     "2134422880289181729": {
@@ -70180,7 +71212,7 @@
       "url_clicks": null
     },
     "2134423594944082393": {
-      "account_followers": 3966,
+      "account_followers": 3954,
       "account_handle": "gemgem_fx",
       "account_name": "ゲムゲム@海外FXの自動売買EAを検証",
       "bookmarks": 0,
@@ -70193,12 +71225,12 @@
       "first_seen": "2026-12-20T08:32:17Z",
       "id": "2134423594944082393",
       "image_url": null,
-      "impressions": 190,
+      "impressions": 428,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-20T08:32:17Z",
+      "last_seen": "2026-12-29T08:50:37Z",
       "likes": 0,
-      "metrics_updated_at": "2026-12-20T08:32:17Z",
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -70218,6 +71250,93 @@
         "account_types"
       ],
       "url": "https://x.com/gemgem_fx/status/2134423594944082393",
+      "url_clicks": null
+    },
+    "2134434045270626667": {
+      "account_followers": 1127,
+      "account_handle": "dream_EA7000",
+      "account_name": "ドリーム.ホイール【公式】FX自動売買 無料EA ドル円",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "🔥 SCHUBERT EA｜12/18 運用日報 🔥\n\n💰 合計利益 ＋22,470円\n\nGOLDの下落局面を捉え、SELLポジションで利益を獲得！🚀\n\n今回もトータルでプラス収支！\n\nGOLD専用順張りEA【シュバート】\n\n今週もお疲れ様でした✨\n\n仮想通貨/暗号資産/DOGE/XRP/リップル/ETH/ビットコイン/BTC/銀行 XM XS",
+      "created_at": "2026-12-19T23:41:46Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:41:34Z",
+      "id": "2134434045270626667",
+      "image_url": "https://pbs.twimg.com/media/HZ5o2LfbwAAxPNp.jpg",
+      "impressions": 396,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:46:06Z",
+      "likes": 5,
+      "metrics_updated_at": "2026-12-29T08:46:06Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 2,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "銀行"
+        ],
+        "environment": [
+          "EA"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/dream_EA7000/status/2134434045270626667",
+      "url_clicks": null
+    },
+    "2134436066044371026": {
+      "account_followers": 135,
+      "account_handle": "panda_biyori123",
+      "account_name": "空飛ぶ人",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "XMの口座開設ボーナス13,000円、入金不要でもらえるけど請求は口座開設から30日以内。自動じゃなくて、本人確認後に会員ページから請求が必要なのが落とし穴。出金するとボーナスも同じ割合で消えるし、90日放置でも消える。もらう前に、消える条件まで見ておいた方がいい。",
+      "created_at": "2026-12-19T23:49:48Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:50:37Z",
+      "id": "2134436066044371026",
+      "image_url": null,
+      "impressions": 540,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 1,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "出金",
+          "入金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal",
+        "account_types"
+      ],
+      "url": "https://x.com/panda_biyori123/status/2134436066044371026",
       "url_clicks": null
     },
     "2134442405818724378": {
@@ -70283,6 +71402,48 @@
       "url": "https://x.com/i/status/2134442465709162544",
       "url_clicks": null
     },
+    "2134450004911915403": {
+      "account_followers": 49,
+      "account_handle": "aashindo0305",
+      "account_name": "しんど",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "ひっさびさxmデモコンテストやってみたけどまじでアプリゴミ！トレーディングビュー使うことでマージン的なんあんのかな？まじでMT5に戻せ🤣",
+      "created_at": "2026-12-20T00:45:11Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:37:03Z",
+      "id": "2134450004911915403",
+      "image_url": null,
+      "impressions": 126,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:37:03Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:37:03Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "competitions": [
+          "コンテスト"
+        ],
+        "environment": [
+          "MT5",
+          "アプリ"
+        ]
+      },
+      "topics": [
+        "macro",
+        "competitions",
+        "environment"
+      ],
+      "url": "https://x.com/aashindo0305/status/2134450004911915403",
+      "url_clicks": null
+    },
     "2134467991161229701": {
       "account_followers": 22,
       "account_handle": "vendre23",
@@ -70300,9 +71461,9 @@
       "impressions": 10894,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-29T08:27:59Z",
+      "last_seen": "2026-12-29T08:46:06Z",
       "likes": 24,
-      "metrics_updated_at": "2026-12-29T08:27:59Z",
+      "metrics_updated_at": "2026-12-29T08:46:06Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -70319,6 +71480,43 @@
         "deposit_withdrawal"
       ],
       "url": "https://x.com/vendre23/status/2134467991161229701",
+      "url_clicks": null
+    },
+    "2134483946553672073": {
+      "account_followers": 88,
+      "account_handle": "minatoFX051",
+      "account_name": "minatoFX｜Fintokei・海外FXの実録",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "【XM】お年玉宝くじ、最後の抽選「最終幕」は12/30まで\n\n・当選505名（発表は1/5）\n・賞金はすべて出金できる残高\n・最高$7,000（5名）、$800でも400名\n・第一弾〜第三弾の抽選券も持ち越し\n\n参加には期間中に抽選券を1枚以上追加で獲得する必要があります。\n#PR #XMTrading \nhttps://t.co/y3Ur4WHMk8",
+      "created_at": "2026-12-20T03:00:04Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:46:06Z",
+      "id": "2134483946553672073",
+      "image_url": null,
+      "impressions": 422,
+      "is_promo": true,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:46:06Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:46:06Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/minatoFX051/status/2134483946553672073",
       "url_clicks": null
     },
     "2134535260805505391": {
@@ -70338,9 +71536,9 @@
       "impressions": 1809,
       "is_promo": true,
       "lang": "ja",
-      "last_seen": "2026-12-29T08:27:59Z",
+      "last_seen": "2026-12-29T08:50:37Z",
       "likes": 15,
-      "metrics_updated_at": "2026-12-29T08:27:59Z",
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
       "quotes": 0,
       "relevant": true,
       "replies": 0,
@@ -70368,6 +71566,49 @@
         "account_types"
       ],
       "url": "https://x.com/gtasspondman/status/2134535260805505391",
+      "url_clicks": null
+    },
+    "2134541984962576562": {
+      "account_followers": 98,
+      "account_handle": "georgesato1980",
+      "account_name": "Forex Ape 🐒🌎",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "🎍 XMTrading史上最大級のキャンペーン開催‼️\n\nなんと賞金総額 $5,000,000以上 🔥\n\n🏆 当選者10,000名以上\n💰 出金可能な現金賞金\n🎁 100%入金ボーナス枠\n⭐ XMポイント（XMP）\n\nまずは参加条件と詳細をチェック👇\nhttps://t.co/YxHM7El8XV\n\nコード👉382JV\n\n#XMTrading #トレード #FX初心者 #海外fx",
+      "created_at": "2026-12-20T06:50:41Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:32:30Z",
+      "id": "2134541984962576562",
+      "image_url": null,
+      "impressions": 727,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:46:06Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:46:06Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス",
+          "入金ボーナス",
+          "XMP"
+        ],
+        "deposit_withdrawal": [
+          "出金"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/georgesato1980/status/2134541984962576562",
       "url_clicks": null
     },
     "2134549769335013745": {
@@ -70401,6 +71642,47 @@
       "url": "https://x.com/i/status/2134549769335013745",
       "url_clicks": null
     },
+    "2134570059490378049": {
+      "account_followers": 1,
+      "account_handle": "XMtradingview",
+      "account_name": "XMTRADINGパートナーコード⇨ 927HP",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "このリンクから登録、またはパートナーコード入力でXMTRADING口座開設ボーナス最大分獲得できます！\n\nhttps://t.co/RW1DgZIznn\n\n#FX #為替 #株 #投資 #XM #ポイ活 #節約　#FIRE #口座",
+      "created_at": "2026-12-20T08:42:15Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:50:37Z",
+      "id": "2134570059490378049",
+      "image_url": null,
+      "impressions": 214,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "campaigns": [
+          "ボーナス"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "account_types"
+      ],
+      "url": "https://x.com/XMtradingview/status/2134570059490378049",
+      "url_clicks": null
+    },
     "2134578372219113497": {
       "account_followers": null,
       "account_handle": "",
@@ -70430,6 +71712,137 @@
         "macro"
       ],
       "url": "https://x.com/i/status/2134578372219113497",
+      "url_clicks": null
+    },
+    "2134585870934036857": {
+      "account_followers": 685,
+      "account_handle": "iFOREX_JAPAN",
+      "account_name": "EXNESS公式IBパートナー",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "／\nFXエクスネス\n　　無制限レバレッジ‼️\n＼\n\n■ ロスカット水準０%\n■ 取引量はXMの約１０倍！世界NO.1取引所\n■ 出金手数料無料！出金時間最短当日日\n■ 業界最狭スプレッド\n\n海外FXするならExnessで✔\n\n口座開設はこちらから📍\n\n🌐 https://t.co/gPcU5eoskd\n\nドル円 仮想通貨 ユーロ ポンド円",
+      "created_at": "2026-12-20T09:45:04Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:41:34Z",
+      "id": "2134585870934036857",
+      "image_url": null,
+      "impressions": 461,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "deposit_withdrawal": [
+          "出金"
+        ],
+        "environment": [
+          "スプレッド",
+          "レバレッジ"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment",
+        "deposit_withdrawal",
+        "account_types"
+      ],
+      "url": "https://x.com/iFOREX_JAPAN/status/2134585870934036857",
+      "url_clicks": null
+    },
+    "2134599525125980415": {
+      "account_followers": 235,
+      "account_handle": "kimhejyon111111",
+      "account_name": "こうせい@FX兼業トレーダー",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "仮想通貨で出金してみた。※XM\n１万円を送金と逆のルートで出金\n手数料や半端な小数点以下を換金できないため\n最終入金約9,500円弱\n\nXM→仮想通貨で1万出金申請（初めて顔認証を求められました）→XMから確認メールが届く→Trust Wallet入金→SBI VC：XRBを日本円に換金（成行売り）→出金登録銀行へ🙂",
+      "created_at": "2026-12-20T10:39:20Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:46:06Z",
+      "id": "2134599525125980415",
+      "image_url": null,
+      "impressions": 520,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:46:06Z",
+      "likes": 1,
+      "metrics_updated_at": "2026-12-29T08:46:06Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "deposit_withdrawal": [
+          "出金",
+          "入金",
+          "銀行"
+        ]
+      },
+      "topics": [
+        "macro",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/kimhejyon111111/status/2134599525125980415",
+      "url_clicks": null
+    },
+    "2134603489179213932": {
+      "account_followers": 274,
+      "account_handle": "kaigaiFX010",
+      "account_name": "broker",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "無制限レバレッジでトレードするなら\n\n【 XM 】\n\n■ ロスカット水準２０%\n■ 日本人ユーザー数NO.1！世界NO.1取引所\n■ 13,000円分の入金不要ボーナス！\n■ 業界最狭スプレッド\n\n📍開設はこちら\n\n🌐 https://t.co/dVniMx88dM\n\n#ドル円 #仮想通貨 #ゴールド #ユーロ",
+      "created_at": "2026-12-20T10:55:05Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:41:34Z",
+      "id": "2134603489179213932",
+      "image_url": null,
+      "impressions": 383,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:46:06Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:46:06Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "deposit_withdrawal": [
+          "入金"
+        ],
+        "environment": [
+          "スプレッド",
+          "レバレッジ"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment",
+        "deposit_withdrawal"
+      ],
+      "url": "https://x.com/kaigaiFX010/status/2134603489179213932",
       "url_clicks": null
     },
     "2134605076912021611": {
@@ -70525,6 +71938,173 @@
       "url": "https://x.com/i/status/2134606329755156670",
       "url_clicks": null
     },
+    "2134618601990541781": {
+      "account_followers": 406,
+      "account_handle": "FXde00",
+      "account_name": "あみたん＠FXトレーダー　ドル円 ユーロドル 豪ドル NZドル 日経 FOMC 仮想通貨FX RSI",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "海外FXならXM👍\n\nXMは世界196か国で利用されている信頼できるFX業者です😊\n\nXMの魅力は、低スプレッド、高レバレッジ、豊富なボーナスなど、他にはないメリットがたくさんあること🌟\n\n詳しくはこちらの記事をチェック👇\nhttps://t.co/uNWEz34opc\n\nドル円 ユーロ ポンドドル カナダドル 日経 アメリカ株",
+      "created_at": "2026-12-20T11:55:08Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:41:34Z",
+      "id": "2134618601990541781",
+      "image_url": null,
+      "impressions": 324,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:41:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:41:34Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "environment": [
+          "スプレッド",
+          "レバレッジ"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment"
+      ],
+      "url": "https://x.com/FXde00/status/2134618601990541781",
+      "url_clicks": null
+    },
+    "2134619367484567853": {
+      "account_followers": 56,
+      "account_handle": "ayachi_0711",
+      "account_name": "K◎KI @EA開発",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "⛩️EA紹介｜千歳（ちとせ）⛩️\n\nGOLD専用の短時間稼働型EA🔥\n早朝・深夜の値動きが穏やかな時間帯を狙い、1日わずか1〜2時間稼働。\n\n 稼働時間を絞り、効率的な利益獲得\nを目指します！ \n\n月利想定:100%〜200%\n\nFX 自動売買 ゴールドEA XM HFM\nvantage ボーナス 年末 クリスマス",
+      "created_at": "2026-12-20T11:58:11Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:41:34Z",
+      "id": "2134619367484567853",
+      "image_url": "https://pbs.twimg.com/media/HZ-w9ALbcAAVnfB.jpg",
+      "impressions": 436,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:41:34Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:41:34Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "campaigns": [
+          "ボーナス"
+        ],
+        "environment": [
+          "EA"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "environment"
+      ],
+      "url": "https://x.com/ayachi_0711/status/2134619367484567853",
+      "url_clicks": null
+    },
+    "2134629916549185959": {
+      "account_followers": 80,
+      "account_handle": "kaigaifxlab",
+      "account_name": "海外FXラボ",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "XMで口座開設するだけで13,000円もらえる！\n未入金ボーナスの受け取り方と注意点\n\n詳しくはこちらから👇\nhttps://t.co/hnDt8m16we\n\nポン円/ポンド/NZ/豪/オジドル/カナダ/ユロ/オジ/原油/副業/副収入",
+      "created_at": "2026-12-20T12:40:06Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:46:06Z",
+      "id": "2134629916549185959",
+      "image_url": null,
+      "impressions": 426,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "campaigns": [
+          "ボーナス",
+          "入金ボーナス"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "account_types"
+      ],
+      "url": "https://x.com/kaigaifxlab/status/2134629916549185959",
+      "url_clicks": null
+    },
+    "2134633707029876926": {
+      "account_followers": 612,
+      "account_handle": "fx_ex_",
+      "account_name": "海外FX口座開設キャンペーン実施中🎉【公式】",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "XMで口座開設するだけで13,000円もらえる！\n未入金ボーナスの受け取り方と注意点\n\nhttps://t.co/7byP4wmCpY\n\nドル円 ユーロ ポンドドル カナダドル 日経 アメリカ株",
+      "created_at": "2026-12-20T12:55:09Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:46:06Z",
+      "id": "2134633707029876926",
+      "image_url": null,
+      "impressions": 497,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "口座"
+        ],
+        "campaigns": [
+          "ボーナス",
+          "入金ボーナス"
+        ]
+      },
+      "topics": [
+        "macro",
+        "campaigns",
+        "account_types"
+      ],
+      "url": "https://x.com/fx_ex_/status/2134633707029876926",
+      "url_clicks": null
+    },
     "2134640773438341382": {
       "account_followers": 1324,
       "account_handle": "seigo_xm_trader",
@@ -70542,9 +72122,9 @@
       "impressions": 510,
       "is_promo": true,
       "lang": "ja",
-      "last_seen": "2026-12-29T08:27:59Z",
+      "last_seen": "2026-12-29T08:46:06Z",
       "likes": 2,
-      "metrics_updated_at": "2026-12-29T08:27:59Z",
+      "metrics_updated_at": "2026-12-29T08:46:06Z",
       "quotes": 0,
       "relevant": true,
       "replies": 1,
@@ -70594,6 +72174,52 @@
       "url": "https://x.com/i/status/2134640818208305343",
       "url_clicks": null
     },
+    "2134645854900249071": {
+      "account_followers": 361,
+      "account_handle": "taka_chan_jp",
+      "account_name": "ベンガル",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "XMのKIWAMI口座でスワップアービトラージをする奴はバカだぞ。所得分離課税と総合課税相殺不能ルールにて、利益が税金で飛ぶ。海外MT5口座同士だと、高確率でバレて出金拒否だ。\nEMAXIS海外投信の、円エッジに使うってのはどうだ？ヘッジコストダメージをモロに受けるfunds-iより有利では。\n\n#NISA",
+      "created_at": "2026-12-20T13:43:26Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:46:06Z",
+      "id": "2134645854900249071",
+      "image_url": "https://pbs.twimg.com/media/HZ_JFVvaAAAfVpx.jpg",
+      "impressions": 393,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 1,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 1,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "KIWAMI",
+          "口座"
+        ],
+        "deposit_withdrawal": [
+          "出金"
+        ],
+        "environment": [
+          "MT5"
+        ]
+      },
+      "topics": [
+        "macro",
+        "environment",
+        "deposit_withdrawal",
+        "account_types"
+      ],
+      "url": "https://x.com/taka_chan_jp/status/2134645854900249071",
+      "url_clicks": null
+    },
     "2134653888871715188": {
       "account_followers": 895,
       "account_handle": "MOfxgold",
@@ -70611,9 +72237,9 @@
       "impressions": 6498,
       "is_promo": false,
       "lang": "ja",
-      "last_seen": "2026-12-29T08:27:59Z",
+      "last_seen": "2026-12-29T08:41:34Z",
       "likes": 46,
-      "metrics_updated_at": "2026-12-29T08:27:59Z",
+      "metrics_updated_at": "2026-12-29T08:41:34Z",
       "quotes": 1,
       "relevant": true,
       "replies": 4,
@@ -70660,6 +72286,43 @@
         "macro"
       ],
       "url": "https://x.com/i/status/2134657003998056883",
+      "url_clicks": null
+    },
+    "2134664116610683038": {
+      "account_followers": 2312,
+      "account_handle": "FinalCashBack",
+      "account_name": "FinalCashBack｜海外FXキャッシュバック",
+      "bookmarks": 0,
+      "content_en": null,
+      "content_original": "今週の仮定試算：XMスタンダードで毎月50ロットが還元対象なら、1ロット$6で月$300。12カ月で$3,600です。\n次に還元額を知りたいのは、どの業者ですか？ 業者名だけでもどうぞ。",
+      "created_at": "2026-12-20T14:56:00Z",
+      "enriched_at": null,
+      "enriched_by": null,
+      "exclude_reason": null,
+      "first_seen": "2026-12-29T08:50:37Z",
+      "id": "2134664116610683038",
+      "image_url": "https://pbs.twimg.com/media/HZeEjEHbgAA9qpv.jpg",
+      "impressions": 39,
+      "is_promo": false,
+      "lang": "ja",
+      "last_seen": "2026-12-29T08:50:37Z",
+      "likes": 0,
+      "metrics_updated_at": "2026-12-29T08:50:37Z",
+      "quotes": 0,
+      "relevant": true,
+      "replies": 0,
+      "retweets": 0,
+      "sentiment": null,
+      "topic_hits": {
+        "account_types": [
+          "スタンダード"
+        ]
+      },
+      "topics": [
+        "macro",
+        "account_types"
+      ],
+      "url": "https://x.com/FinalCashBack/status/2134664116610683038",
       "url_clicks": null
     }
   },

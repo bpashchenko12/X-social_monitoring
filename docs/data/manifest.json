@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T12:54:26Z",
+  "generated_at": "2026-12-29T13:02:34Z",
   "latest_post_at": "2026-12-29T07:40:16Z",
-  "pending_enrichment": 381,
+  "pending_enrichment": 0,
   "schema_version": 1,
   "search": {
     "brand": [
@@ -30,7 +30,7 @@
       "id": "macro",
       "keywords": [],
       "name": "Overall Brand Mention",
-      "posts": 1567
+      "posts": 1559
     },
     {
       "id": "campaigns",
@@ -76,7 +76,7 @@
         "IB"
       ],
       "name": "Trading Environment",
-      "posts": 445
+      "posts": 438
     },
     {
       "id": "deposit_withdrawal",
@@ -107,7 +107,7 @@
         "口座"
       ],
       "name": "Account Types",
-      "posts": 615
+      "posts": 612
     }
   ],
   "weeks": [
@@ -220,7 +220,7 @@
       "max_date": "2026-12-20T14:56:00Z",
       "min_date": "2026-12-13T15:03:15Z",
       "posts": 2191,
-      "relevant_posts": 459,
+      "relevant_posts": 457,
       "week": "2026-W51"
     },
     {
@@ -228,7 +228,7 @@
       "max_date": "2026-12-27T14:57:57Z",
       "min_date": "2026-12-20T19:46:15Z",
       "posts": 761,
-      "relevant_posts": 337,
+      "relevant_posts": 333,
       "week": "2026-W52"
     },
     {
@@ -236,7 +236,7 @@
       "max_date": "2026-12-29T07:40:16Z",
       "min_date": "2026-12-27T15:08:47Z",
       "posts": 330,
-      "relevant_posts": 92,
+      "relevant_posts": 90,
       "week": "2026-W53"
     }
   ]

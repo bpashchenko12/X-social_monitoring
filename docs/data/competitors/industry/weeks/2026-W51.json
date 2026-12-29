@@ -9867,10 +9867,10 @@
       "account_handle": "79yuuki",
       "account_name": "紫竹佑騎 Yuki SHICHIKU🧖‍♂️暗号屋LLC",
       "bookmarks": 7,
-      "content_en": "Use for overseas FX is secondary distribution, so please do so within the scope of your own responsibility and your own management. I think what is written here is itself true. We are not involved, and since すてぶるペイ (unclear product name) is, both in essence and in implementation, a self-custody wallet, we hold no funds and cannot choose where funds are sent.",
+      "content_en": "Use for overseas FX is secondary distribution, so please do so within the scope of your own responsibility and your own management. I think what is written here is itself true. We are not involved, and since Suteburu Pay (Stable Pay) is, both in essence and in implementation, a self-custody wallet, we hold no funds and cannot choose where funds are sent.",
       "content_original": "海外FXへの利用は二次流通なので自己責任自己運用の範囲でお願いします。ここに書いてあること自体は事実だと思います。我々は関与してないですし、すてぶるペイは本質的にも実装的にもセルフカストディウォレットなので預かりもなく、資金の送り先を選ぶ事も出来ません。",
       "created_at": "2026-12-15T07:03:26Z",
-      "enriched_at": "2026-12-17T10:12:34Z",
+      "enriched_at": "2026-12-29T13:39:14Z",
       "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-15T08:35:14Z",
@@ -10176,10 +10176,10 @@
       "account_handle": "ATSUUFX",
       "account_name": "ATSUSHI",
       "bookmarks": 9,
-      "content_en": "One of the things I was worried about last week is\n\nthe point that the operator clearly asserts 'use in overseas FX is at the user's own responsibility.'\n\nAs I understand it, the claim was something like this:\n ・Converting a Japanese yen bank transfer into JPYC is handled by JPYC Inc., a funds transfer service provider\n ・Sending JPYC to XS is a transfer signed by the user themselves; they do not hold the funds and cannot send them on their own\n ・Therefore they are not an intermediary that needs to be registered\n\nBut with a self-wallet like Bitget Wallet, it is the user who pays the fee, as payment for using the wallet's functions such as swaps.\n\nOn the other hand, すてぶるペイ (unclear product name) receives fees not from users but from merchants, and is built into XS's deposit screen as a payment method.\n\nI feel the explanation of 'not involved,' the same as for an ordinary self-wallet, is a stretch.\n\nEither way, the risk when using JPYC directly doesn't change, so I'll keep watching developments.\n\nWith it being used this blatantly at XS, I'm also curious about the impact on the JPYC side.",
+      "content_en": "One of the things I was worried about last week is\n\nthe point that the operator clearly asserts 'use in overseas FX is at the user's own responsibility.'\n\nAs I understand it, the claim was something like this:\n ・Converting a Japanese yen bank transfer into JPYC is handled by JPYC Inc., a funds transfer service provider\n ・Sending JPYC to XS is a transfer signed by the user themselves; they do not hold the funds and cannot send them on their own\n ・Therefore they are not an intermediary that needs to be registered\n\nBut with a self-wallet like Bitget Wallet, it is the user who pays the fee, as payment for using the wallet's functions such as swaps.\n\nOn the other hand, Suteburu Pay (Stable Pay) receives fees not from users but from merchants, and is built into XS's deposit screen as a payment method.\n\nI feel the explanation of 'not involved,' the same as for an ordinary self-wallet, is a stretch.\n\nEither way, the risk when using JPYC directly doesn't change, so I'll keep watching developments.\n\nWith it being used this blatantly at XS, I'm also curious about the impact on the JPYC side.",
       "content_original": "先週懸念したことの一つが、\n\n「海外FXでの利用は利用者の自己責任」と 事業者がはっきり断言してしまう点です。\n\n私の理解では、\n ・日本円の振込→JPYCへの交換は、資金移動業者であるJPYC社が担当\n ・JPYCをXSへ送るのは利用者自身の署名による送金で、自分たちは資金を預からず、勝手に送金もできない\n ・だから登録が必要な仲介業者ではない\n\nというような内容の主張だったと思いますが、\n\nBitget Walletなどのセルフウォレットで手数料を払うのは利用者で、スワップなどウォレットの機能を使ったことへの対価です。\n\n一方、すてぶるペイは、利用者ではなく加盟店から手数料を受け取り、XSの入金画面に決済手段として組み込まれています。\n\n一般的なセルフウォレットと同じ 「関与していない」という説明には無理があると感じます。\n\nいずれにしても、JPYCを直接使う場合のリスクは変わらないので推移を見守ります。\n\nここまで露骨にXSで使われていると、 JPYC側への影響も気になるところです。",
       "created_at": "2026-12-15T08:21:02Z",
-      "enriched_at": "2026-12-17T10:12:34Z",
+      "enriched_at": "2026-12-29T13:39:14Z",
       "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-15T08:35:14Z",
@@ -31044,7 +31044,7 @@
       "content_en": "This post really took off\n\nI wonder if everyone's interested?\n\nI'll explain why XM is No. 1 in Japan's share next time\n\nI'll look back on the history of overseas FX and explain\n\nLook forward to it",
       "content_original": "このポストめちゃくちゃ伸びたな\n\nみんな興味あるのかな？\n\nXMがなぜ日本シェアNo.1なのか今度解説しますね\n\n海外FXの歴史を振り返って解説します\n\nお楽しみに",
       "created_at": "2026-12-19T22:57:24Z",
-      "enriched_at": "2026-12-29T13:14:15Z",
+      "enriched_at": "2026-12-29T13:39:14Z",
       "enriched_by": "copilot",
       "exclude_reason": null,
       "first_seen": "2026-12-29T08:46:05Z",
@@ -31060,7 +31060,7 @@
       "relevant": true,
       "replies": 1,
       "retweets": 4,
-      "sentiment": "Positive",
+      "sentiment": "Neutral",
       "topic_hits": {},
       "topics": [
         "macro"
